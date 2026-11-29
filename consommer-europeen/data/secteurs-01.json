@@ -288,8 +288,10 @@
     "siege_pays": "GB",
     "statut": "a_ecarter",
     "sous_categorie": "Marques sous contrôle chinois",
-    "commentaire": "Groupe Geely. Les nouvelles Lotus électriques sont toutes fabriquées en Chine",
-    "sources": [],
+    "commentaire": "Groupe Geely. Les nouvelles Lotus électriques sont toutes fabriquées en Chine [547]",
+    "sources": [
+     547
+    ],
     "lieux_production": [
      "Chine"
     ],

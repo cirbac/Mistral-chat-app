@@ -59,49 +59,57 @@
   "type": "source",
   "gid": "automobile-mg",
   "texte": "Wikipédie — MG — https://fr.wikipedia.org/wiki/MG",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-11-29"
  },
  {
   "type": "source",
   "gid": "automobile-ford",
   "texte": "Wikipédie — Ford — https://fr.wikipedia.org/wiki/Ford",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-11-29"
  },
  {
   "type": "source",
   "gid": "automobile-gm",
   "texte": "Wikipédie — General Motors — https://fr.wikipedia.org/wiki/General_Motors",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-11-29"
  },
  {
   "type": "source",
   "gid": "motos-et-scooters-bmw-motorrad",
   "texte": "Wikipédie — BMW Motorrad — https://fr.wikipedia.org/wiki/BMW_Motorrad",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-11-29"
  },
  {
   "type": "source",
   "gid": "motos-et-scooters-yamaha",
   "texte": "Wikipédie — Yamaha — https://fr.wikipedia.org/wiki/Yamaha",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-11-29"
  },
  {
   "type": "source",
   "gid": "motos-et-scooters-kawasaki",
   "texte": "Wikipédie — Kawasaki — https://fr.wikipedia.org/wiki/Kawasaki",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-11-29"
  },
  {
   "type": "source",
   "gid": "motos-et-scooters-suzuki",
   "texte": "Wikipédie — Suzuki — https://fr.wikipedia.org/wiki/Suzuki",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-11-29"
  },
  {
   "type": "source",
   "gid": "motos-et-scooters-kymco",
   "texte": "Wikipédie — Kymco — https://fr.wikipedia.org/wiki/Kymco",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-11-29"
  },
  {
   "type": "source",

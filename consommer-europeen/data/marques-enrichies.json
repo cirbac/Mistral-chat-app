@@ -1264,5 +1264,29 @@
  "hotellerie-et-hebergement-stayokay": {
   "domaine": "stayokay.com",
   "histoire": "Réseau d'auberges néerlandais fondé en 1929, très présent à Amsterdam."
+ },
+ "hotellerie-et-hebergement-wombat-s": {
+  "domaine": "wombats.com",
+  "histoire": "Chaîne d'auberges fondée à Vienne en 2004, présente dans 7 villes européennes."
+ },
+ "medias-streaming-et-culture-soundcloud": {
+  "domaine": "soundcloud.com",
+  "histoire": "Plateforme berlinoise fondée en 2007, connue pour héberger les artistes indépendants."
+ },
+ "medias-streaming-et-culture-vimeo": {
+  "domaine": "vimeo.com",
+  "histoire": "Plateforme vidéo américaine fondée en 2004, orientée créateurs et professionnels."
+ },
+ "distribution-et-paiement-go-sport": {
+  "domaine": "go-sport.com",
+  "histoire": "Enseigne française de distribution sportive fondée en 1978, environ 150 magasins en France."
+ },
+ "distribution-et-paiement-intersport": {
+  "domaine": "intersport.fr",
+  "histoire": "Coopérative de commerçants sportifs fondée en 1968, plus de 600 magasins en France."
+ },
+ "distribution-et-paiement-cultura": {
+  "domaine": "cultura.com",
+  "histoire": "Enseigne française fondée en 1998, leader des loisirs créatifs (peinture, scrapbooking, déco)."
  }
 }

@@ -1,0 +1,176 @@
+{
+ "12": {
+  "groupes": [
+   {
+    "id": "distribution-et-paiement-go-sport",
+    "groupe": "Go Sport",
+    "marques": [
+     "Go Sport"
+    ],
+    "siege": "France (Sassenage)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "Équipement, maison et commerce en ligne",
+    "commentaire": "Enseigne française de sport (groupe Intersport? non — Euris/HPB). [544]",
+    "sources": [
+     544
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "distribution-et-paiement-go-sport-article-de-sport-go-sport",
+      "nom": "Article de sport Go Sport",
+      "assemblage": "France",
+      "origine_pieces": "France, Europe",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "distribution-et-paiement-intersport",
+    "groupe": "Intersport",
+    "marques": [
+     "Intersport"
+    ],
+    "siege": "France (Longvic)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "Équipement, maison et commerce en ligne",
+    "commentaire": "Coopérative française de magasins de sport fondée en 1968. [545]",
+    "sources": [
+     545
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "distribution-et-paiement-intersport-article-de-sport-intersport",
+      "nom": "Article de sport Intersport",
+      "assemblage": "France",
+      "origine_pieces": "France, Europe",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "distribution-et-paiement-cultura",
+    "groupe": "Cultura",
+    "marques": [
+     "Cultura"
+    ],
+    "siege": "France (Mérignac)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "Équipement, maison et commerce en ligne",
+    "commentaire": "Enseigne française de loisirs créatifs (groupe Mulliez/Auchan). [546]",
+    "sources": [
+     546
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "distribution-et-paiement-cultura-fournitures-loisirs-creatifs-cultura",
+      "nom": "Fournitures loisirs créatifs Cultura",
+      "assemblage": "France",
+      "origine_pieces": "France, Chine",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ "16": {
+  "groupes": [
+   {
+    "id": "hotellerie-et-hebergement-wombat-s",
+    "groupe": "Wombat's",
+    "marques": [
+     "Wombat's"
+    ],
+    "siege": "Autriche (Vienne)",
+    "siege_pays": "AT",
+    "statut": "rang1",
+    "sous_categorie": "Groupes hôteliers",
+    "commentaire": "Auberges urbaines autrichiennes Wombat's (Vienne, Berlin, Londres…). UE. [541]",
+    "sources": [
+     541
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "hotellerie-et-hebergement-wombat-s-nuit-wombat-s-vienne",
+      "nom": "Nuit Wombat's Vienne",
+      "assemblage": "Autriche",
+      "origine_pieces": "Autriche",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ "20": {
+  "groupes": [
+   {
+    "id": "medias-streaming-et-culture-soundcloud",
+    "groupe": "SoundCloud",
+    "marques": [
+     "SoundCloud"
+    ],
+    "siege": "Allemagne (Berlin)",
+    "siege_pays": "DE",
+    "statut": "rang1",
+    "sous_categorie": "Musique, livres audio et radio",
+    "commentaire": "Plateforme allemande de partage musical fondée en 2007. UE. [542]",
+    "sources": [
+     542
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "medias-streaming-et-culture-soundcloud-abonnement-soundcloud-go",
+      "nom": "Abonnement SoundCloud Go+",
+      "assemblage": "Allemagne (service numérique)",
+      "origine_pieces": "Allemagne",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "medias-streaming-et-culture-vimeo",
+    "groupe": "Vimeo",
+    "marques": [
+     "Vimeo"
+    ],
+    "siege": "États-Unis (New York)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "Télévision et vidéo en ligne",
+    "commentaire": "Plateforme vidéo américaine (créateurs). Hors de vos zones. [543]",
+    "sources": [
+     543
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "medias-streaming-et-culture-vimeo-abonnement-vimeo",
+      "nom": "Abonnement Vimeo",
+      "assemblage": "États-Unis (service numérique)",
+      "origine_pieces": "États-Unis",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   }
+  ]
+ }
+}

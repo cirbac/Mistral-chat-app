@@ -7358,5 +7358,48 @@
   "auberge de jeunesse",
   "amsterdam",
   "pays-bas"
+ ],
+ "hotellerie-et-hebergement-wombat-s": [
+  "wombats",
+  "auberge",
+  "vienne",
+  "autriche"
+ ],
+ "medias-streaming-et-culture-soundcloud": [
+  "soundcloud",
+  "musique",
+  "streaming",
+  "artistes independants",
+  "allemagne"
+ ],
+ "medias-streaming-et-culture-vimeo": [
+  "vimeo",
+  "video",
+  "streaming",
+  "createurs",
+  "usa"
+ ],
+ "distribution-et-paiement-go-sport": [
+  "go sport",
+  "sport",
+  "magasin",
+  "france",
+  "running",
+  "fitness"
+ ],
+ "distribution-et-paiement-intersport": [
+  "intersport",
+  "sport",
+  "magasin",
+  "france",
+  "coopérative"
+ ],
+ "distribution-et-paiement-cultura": [
+  "cultura",
+  "loisirs creatifs",
+  "peinture",
+  "dessin",
+  "bricolage",
+  "france"
  ]
 }
