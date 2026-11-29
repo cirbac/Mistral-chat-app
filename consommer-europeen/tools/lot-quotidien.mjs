@@ -10,8 +10,11 @@ const args = process.argv.slice(2);
 const nIdx = args.indexOf('--n');
 const N = nIdx !== -1 ? Math.max(1, parseInt(args[nIdx + 1] ?? '6', 10) || 6) : 6;
 const mIdx = args.indexOf('--m');
-const M = mIdx !== -1 ? Math.max(0, parseInt(args[mIdx + 1] ?? '8', 10) || 0) : 8;
+let M = mIdx !== -1 ? Math.max(0, parseInt(args[mIdx + 1] ?? '8', 10) || 0) : 8;
 const DRY = args.includes('--dry');
+const pIdx = args.indexOf('--phase');
+const PHASE = pIdx !== -1 ? String(args[pIdx + 1] || 'marques') : 'marques';
+const AMEL_TYPES = { produits: ['produits'], motscles: ['motsCles'], fiches: ['fiche', 'enrich', 'source'] }[PHASE] || null;
 
 function slugify(s) {
   return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
@@ -57,12 +60,16 @@ const normTxt0 = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u030
   writeFileSync(planPath, JSON.stringify(plan, null, 1) + '\n');
 }
 const dispo = plan.filter((e) => !e.fait);
-if (!dispo.length) {
-  console.log('Plan épuisé : toutes les entrées sont faites. Ajoute des entrées dans data/plan-ajouts.json.');
+const lot = PHASE === 'marques' ? dispo.slice(0, N) : [];
+if (PHASE === 'marques' && !lot.length) {
+  console.log('Plan-ajouts épuisé pour la phase marques — rien à ajouter.');
   process.exit(0);
 }
-const lot = dispo.slice(0, N);
-console.log(`Lot du jour : ${lot.length} marque(s) sur ${dispo.length} restantes`);
+if (AMEL_TYPES && !existsSync(join(dataDir, 'plan-ameliorations.json'))) {
+  console.log('Pas de plan-ameliorations.json pour la phase ' + PHASE);
+  process.exit(0);
+}
+console.log(`Phase ${PHASE} : ${lot.length} marque(s) (${dispo.length} restantes au plan)`);
 
 
 const ext = {};
@@ -136,10 +143,12 @@ for (const e of lot) {
 const amelPath = join(dataDir, 'plan-ameliorations.json');
 let amelFaites = 0;
 const amelResume = [];
-if (existsSync(amelPath)) {
+if (existsSync(amelPath) && PHASE !== 'marques') {
   const amel = JSON.parse(readFileSync(amelPath, 'utf8'));
-  const dispoAmel = amel.filter((t) => !t.fait);
+  const dispoAmel = amel.filter((t) => !t.fait && (!AMEL_TYPES || AMEL_TYPES.includes(t.type)));
+  if (AMEL_TYPES && mIdx === -1) M = 10;
   const taches = dispoAmel.slice(0, M);
+  if (AMEL_TYPES && !taches.length) { console.log('Aucune tâche ' + PHASE + ' restante.'); process.exit(0); }
   const fileOf = new Map();
   for (const f of readdirSync(dataDir).filter((f) => /^(secteurs|extensions)-.*\.json$/.test(f)).sort()) {
     const data = JSON.parse(readFileSync(join(dataDir, f), 'utf8'));
@@ -151,7 +160,7 @@ if (existsSync(amelPath)) {
     const loc = fileOf.get(t.gid);
     const gg = loc ? loc.gg : null;
     if (!gg) { t.fait = true; t.ignore = 'groupe-introuvable'; continue; }
-    if (t.type === 'source' && t.texte) {
+    if ((t.type === 'source' || t.type === 'fiche') && t.texte) {
       nextSource += 1;
       src[String(nextSource)] = String(t.texte).slice(0, 500);
       gg.sources = [...(gg.sources ?? []), nextSource];
@@ -165,7 +174,7 @@ if (existsSync(amelPath)) {
         gg.aliases = [...new Set([...(gg.aliases ?? []), ...add])];
         amelResume.push('mots-clés +' + add.length + ' → ' + gg.groupe);
       }
-    } else if (t.type === 'enrich' && t.domaine) {
+    } else if ((t.type === 'enrich' || t.type === 'fiche') && t.domaine) {
       enr[t.gid] = { domaine: String(t.domaine).slice(0, 60), histoire: String(t.histoire ?? '').slice(0, 400) };
       amelResume.push('enrich → ' + gg.groupe);
     } else if (t.type === 'produits' && Array.isArray(t.produits)) {
@@ -194,8 +203,8 @@ if (existsSync(amelPath)) {
   for (const r of amelResume.slice(0, 20)) console.log('  - ' + r);
 }
 
-writeFileSync(join(dataDir, `extensions-lot${lotTag}.json`), JSON.stringify(ext, null, 1) + '\n');
-writeFileSync(join(dataDir, `sources-lot${lotTag}.json`), JSON.stringify(src, null, 1) + '\n');
+if (Object.keys(ext).length) writeFileSync(join(dataDir, `extensions-lot${lotTag}.json`), JSON.stringify(ext, null, 1) + '\n');
+if (Object.keys(src).length) writeFileSync(join(dataDir, `sources-lot${lotTag}.json`), JSON.stringify(src, null, 1) + '\n');
 if (Object.keys(prod).length) writeFileSync(join(dataDir, `produits-lot${lotTag}.json`), JSON.stringify(prod, null, 1) + '\n');
 writeFileSync(join(dataDir, 'mots-cles-marques.json'), JSON.stringify(mots, null, 1) + '\n');
 writeFileSync(join(dataDir, 'marques-enrichies.json'), JSON.stringify(enr, null, 1) + '\n');
@@ -216,7 +225,7 @@ if (DRY) {
 
 const dateTag = new Date().toISOString().slice(0, 10).replace(/-/g, '');
 let branch = `bot/lot-auto-${dateTag}`;
-const titre = `Lot auto ${new Date().toISOString().slice(0, 10)} : ${lot.length} marques depuis le plan (${[...new Set(lot.map((e) => e.num))].join(', ')})`;
+const titre = ('Travail auto ' + PHASE + ' ' + new Date().toISOString().slice(0, 10) + ' : ' + (lot.length ? lot.length + ' marques' : '') + (typeof amelFaites !== 'undefined' && amelFaites ? ' + ' + amelFaites + ' améliorations' : '')).replace(/\s+/g, ' ').trim();
 const body = `## Lot automatique du ${aujourdhui}
 
 ${lot.length} marque(s) piochées dans \`data/plan-ajouts.json\` (${dispo.length - lot.length} restantes) :
@@ -238,6 +247,8 @@ if (process.env.LOT_DIRECT_MAIN === '1') {
 } else {
   execSync(`git checkout -B ${branch}`, { cwd: join(root, '..'), stdio: 'inherit' });
 }
-execSync('git add consommer-europeen/data && git commit --no-gpg-sign -m ' + JSON.stringify(titre + `\n\nGénéré automatiquement par tools/lot-quotidien.mjs (plan-ajouts.json).\n\nCo-authored-by: vibe-bot <vibe@mistral.ai>`), { cwd: join(root, '..'), stdio: 'inherit' });
+execSync('git add consommer-europeen/data');
+if (execSync('git status --porcelain -- consommer-europeen/data').toString().trim() === '') { console.log('Aucun changement — rien à committer.'); process.exit(0); }
+execSync('git commit --no-gpg-sign -m ' + JSON.stringify(titre + `\n\nGénéré automatiquement par tools/lot-quotidien.mjs (plan-ajouts.json).\n\nCo-authored-by: vibe-bot <vibe@mistral.ai>`), { cwd: join(root, '..'), stdio: 'inherit' });
 console.log(`Branche prête : ${branch}`);
 console.log(JSON.stringify({ branch, lot: lotTag, n: lot.length, restant: dispo.length - lot.length }));

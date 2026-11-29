@@ -3,6 +3,7 @@ name: Travail quotidien (phases)
 # Séquence quotidienne (heures UTC, décalage GitHub ~+1h) :
 #   06:30 marques   → lot de nouvelles marques (plan-ajouts.json)
 #   11:30 produits  → batch de produits (plan-ameliorations.json, type=produits)
+#   13:30 fiches   → références, logos, sources, lien site des fiches (type=fiche)
 #   15:30 motscles  → batch de mots-clés croisés (type=motsCles)
 #   18:30 analyse   → audit cohérence + auto-fix + régénération des tâches manquantes
 #   20:00 cyber     → audit cybersécurité (npm audit, secrets, headers, 403 admin, rate-limit) + issue si findings
@@ -11,6 +12,7 @@ on:
   schedule:
     - cron: '30 6 * * *'
     - cron: '30 11 * * *'
+    - cron: '30 13 * * *'
     - cron: '30 15 * * *'
     - cron: '30 18 * * *'
     - cron: '0 20 * * *'
@@ -22,7 +24,7 @@ on:
         type: choice
         required: true
         default: marques
-        options: [marques, produits, motscles, analyse, cyber, revue]
+        options: [marques, produits, fiches, motscles, analyse, cyber, revue]
       n:
         description: 'Nombre de marques (phase marques)'
         required: false
@@ -62,6 +64,7 @@ jobs:
             case "${{ github.event.schedule.cron }}" in
               '30 6 * * *')  echo "PHASE=marques"  >> "$GITHUB_ENV"; echo "N=6" >> "$GITHUB_ENV" ;;
               '30 11 * * *') echo "PHASE=produits" >> "$GITHUB_ENV"; echo "N=6" >> "$GITHUB_ENV" ;;
+              '30 13 * * *') echo "PHASE=fiches"  >> "$GITHUB_ENV"; echo "N=6" >> "$GITHUB_ENV" ;;
               '30 15 * * *') echo "PHASE=motscles" >> "$GITHUB_ENV"; echo "N=6" >> "$GITHUB_ENV" ;;
               '30 18 * * *') echo "PHASE=analyse"  >> "$GITHUB_ENV"; echo "N=6" >> "$GITHUB_ENV" ;;
               '0 20 * * *')  echo "PHASE=cyber"    >> "$GITHUB_ENV"; echo "N=6" >> "$GITHUB_ENV" ;;
