@@ -20,6 +20,9 @@ on:
       - 'consommer-europeen/data/grille.json'
       - 'consommer-europeen/tools/apercu.mjs'
 
+permissions:
+  issues: write
+
 jobs:
   apercu:
     runs-on: ubuntu-latest
@@ -46,6 +49,20 @@ jobs:
       - name: Résumé
         if: always()
         run: cat apercu/rapport.md >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Issue UI/UX si écarts détectés
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          {
+            echo "## Écarts UI/UX détectés le $(date -u +%Y-%m-%d) (passe visuelle 22:30)"
+            echo ""
+            echo 'Captures : artefact « apercu-design » du run + apercu/rapport.md.'
+            echo ""
+            cat consommer-europeen/apercu/rapport.md 2>/dev/null || echo "(rapport indisponible)"
+          } > /tmp/ux.md
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "🎨 Écarts UI/UX $(date -u +%Y-%m-%d)" --body-file /tmp/ux.md || true
+
       - uses: actions/upload-artifact@v4
         if: always()
         with:
