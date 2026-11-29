@@ -7324,5 +7324,39 @@
   "discount",
   "cosmetique",
   "danemark"
+ ],
+ "distribution-et-paiement-wish": [
+  "wish",
+  "marketplace",
+  "usa",
+  "pas cher",
+  "en ligne"
+ ],
+ "electromenager-klarstein": [
+  "klarstein",
+  "robot cuisine",
+  "electromenager",
+  "design",
+  "allemagne"
+ ],
+ "hotellerie-et-hebergement-generator-hostels": [
+  "generator",
+  "auberge",
+  "hotel",
+  "londres",
+  "royaume-uni",
+  "design"
+ ],
+ "hotellerie-et-hebergement-safestay": [
+  "safestay",
+  "auberge",
+  "hotel",
+  "londres"
+ ],
+ "hotellerie-et-hebergement-stayokay": [
+  "stayokay",
+  "auberge de jeunesse",
+  "amsterdam",
+  "pays-bas"
  ]
 }

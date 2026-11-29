@@ -1,0 +1,52 @@
+{
+ "distribution-et-paiement-wish": [
+  {
+   "id": "distribution-et-paiement-wish-achat-wish-marketplace",
+   "nom": "Achat Wish (marketplace)",
+   "assemblage": "États-Unis (service numérique)",
+   "origine_pieces": "Chine",
+   "certifications": [],
+   "note": ""
+  }
+ ],
+ "electromenager-klarstein": [
+  {
+   "id": "electromenager-klarstein-robot-de-cuisine-klarstein",
+   "nom": "Robot de cuisine Klarstein",
+   "assemblage": "Allemagne",
+   "origine_pieces": "Chine",
+   "certifications": [],
+   "note": ""
+  }
+ ],
+ "hotellerie-et-hebergement-generator-hostels": [
+  {
+   "id": "hotellerie-et-hebergement-generator-hostels-nuit-generator-auberge-design",
+   "nom": "Nuit Generator (auberge design)",
+   "assemblage": "Royaume-Uni",
+   "origine_pieces": "Royaume-Uni",
+   "certifications": [],
+   "note": ""
+  }
+ ],
+ "hotellerie-et-hebergement-safestay": [
+  {
+   "id": "hotellerie-et-hebergement-safestay-nuit-safestay-auberge",
+   "nom": "Nuit Safestay (auberge)",
+   "assemblage": "Royaume-Uni",
+   "origine_pieces": "Royaume-Uni",
+   "certifications": [],
+   "note": ""
+  }
+ ],
+ "hotellerie-et-hebergement-stayokay": [
+  {
+   "id": "hotellerie-et-hebergement-stayokay-nuit-stayokay-amsterdam",
+   "nom": "Nuit Stayokay Amsterdam",
+   "assemblage": "Pays-Bas",
+   "origine_pieces": "Pays-Bas",
+   "certifications": [],
+   "note": ""
+  }
+ ]
+}

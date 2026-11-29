@@ -1,0 +1,165 @@
+{
+ "12": {
+  "groupes": [
+   {
+    "id": "distribution-et-paiement-sarenza",
+    "groupe": "Sarenza",
+    "marques": [
+     "Sarenza"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "Équipement, maison et commerce en ligne",
+    "commentaire": "E-commerce français de chaussures fondé en 2006.",
+    "sources": [],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "distribution-et-paiement-wish",
+    "groupe": "Wish",
+    "marques": [
+     "Wish"
+    ],
+    "siege": "États-Unis (San Francisco)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "Équipement, maison et commerce en ligne",
+    "commentaire": "Marketplace américain (ContextLogic). Hors de vos zones. [528]",
+    "sources": [
+     528
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "distribution-et-paiement-wish-achat-wish-marketplace",
+      "nom": "Achat Wish (marketplace)",
+      "assemblage": "États-Unis (service numérique)",
+      "origine_pieces": "Chine",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ "16": {
+  "groupes": [
+   {
+    "id": "hotellerie-et-hebergement-generator-hostels",
+    "groupe": "Generator Hostels",
+    "marques": [
+     "Generator"
+    ],
+    "siege": "Royaume-Uni (Londres)",
+    "siege_pays": "GB",
+    "statut": "rang1",
+    "sous_categorie": "Groupes hôteliers",
+    "commentaire": "Chaîne d'hôtels/auberges urbaines design fondée à Londres en 2005. [530]",
+    "sources": [
+     530
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "hotellerie-et-hebergement-generator-hostels-nuit-generator-auberge-design",
+      "nom": "Nuit Generator (auberge design)",
+      "assemblage": "Royaume-Uni",
+      "origine_pieces": "Royaume-Uni",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "hotellerie-et-hebergement-safestay",
+    "groupe": "Safestay",
+    "marques": [
+     "Safestay"
+    ],
+    "siege": "Royaume-Uni (Londres)",
+    "siege_pays": "GB",
+    "statut": "rang1",
+    "sous_categorie": "Groupes hôteliers",
+    "commentaire": "Auberges urbaines britanniques Safestay (Londres, Paris…). [531]",
+    "sources": [
+     531
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "hotellerie-et-hebergement-safestay-nuit-safestay-auberge",
+      "nom": "Nuit Safestay (auberge)",
+      "assemblage": "Royaume-Uni",
+      "origine_pieces": "Royaume-Uni",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "hotellerie-et-hebergement-stayokay",
+    "groupe": "Stayokay",
+    "marques": [
+     "Stayokay"
+    ],
+    "siege": "Pays-Bas (Haarlem)",
+    "siege_pays": "NL",
+    "statut": "rang1",
+    "sous_categorie": "Groupes hôteliers",
+    "commentaire": "Auberges de jeunesse néerlandaises Stayokay (Amsterdam, Haarlem). UE. [532]",
+    "sources": [
+     532
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "hotellerie-et-hebergement-stayokay-nuit-stayokay-amsterdam",
+      "nom": "Nuit Stayokay Amsterdam",
+      "assemblage": "Pays-Bas",
+      "origine_pieces": "Pays-Bas",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ "04": {
+  "groupes": [
+   {
+    "id": "electromenager-klarstein",
+    "groupe": "Klarstein",
+    "marques": [
+     "Klarstein"
+    ],
+    "siege": "Allemagne (Berlin)",
+    "siege_pays": "DE",
+    "statut": "rang1",
+    "sous_categorie": "Petit électroménager",
+    "commentaire": "Marque allemande d'électroménager et cuisine design, vendue en ligne. UE. [529]",
+    "sources": [
+     529
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "electromenager-klarstein-robot-de-cuisine-klarstein",
+      "nom": "Robot de cuisine Klarstein",
+      "assemblage": "Allemagne",
+      "origine_pieces": "Chine",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   }
+  ]
+ }
+}

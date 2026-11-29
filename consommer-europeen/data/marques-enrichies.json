@@ -1244,5 +1244,25 @@
  "distribution-et-paiement-normal": {
   "domaine": "normal.com",
   "histoire": "Chaîne danoise fondée en 2004, spécialisée dans les cosmétiques et articles de maison à prix cassés."
+ },
+ "distribution-et-paiement-wish": {
+  "domaine": "wish.com",
+  "histoire": "Marketplace américain fondé en 2010 à San Francisco, connu pour ses prix très bas."
+ },
+ "electromenager-klarstein": {
+  "domaine": "klarstein.com",
+  "histoire": "Marque berlinoise fondée en 2005, spécialisée dans l'électroménager design vendu en ligne."
+ },
+ "hotellerie-et-hebergement-generator-hostels": {
+  "domaine": "generatorhostels.com",
+  "histoire": "Chaîne fondée à Londres en 2005, une vingtaine d'adresses design en Europe et aux États-Unis."
+ },
+ "hotellerie-et-hebergement-safestay": {
+  "domaine": "safestay.com",
+  "histoire": "Chaîne d'auberges urbaines fondée à Londres en 2011, présente dans plusieurs capitales européennes."
+ },
+ "hotellerie-et-hebergement-stayokay": {
+  "domaine": "stayokay.com",
+  "histoire": "Réseau d'auberges néerlandais fondé en 1929, très présent à Amsterdam."
  }
 }
