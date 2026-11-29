@@ -247,8 +247,8 @@ if (process.env.LOT_DIRECT_MAIN === '1') {
 } else {
   execSync(`git checkout -B ${branch}`, { cwd: join(root, '..'), stdio: 'inherit' });
 }
-execSync('git add consommer-europeen/data');
-if (execSync('git status --porcelain -- consommer-europeen/data').toString().trim() === '') { console.log('Aucun changement — rien à committer.'); process.exit(0); }
+execSync('git add consommer-europeen/data', { cwd: join(root, '..'), stdio: 'inherit' });
+if (execSync('git status --porcelain -- consommer-europeen/data', { cwd: join(root, '..') }).toString().trim() === '') { console.log('Aucun changement — rien à committer.'); process.exit(0); }
 execSync('git commit --no-gpg-sign -m ' + JSON.stringify(titre + `\n\nGénéré automatiquement par tools/lot-quotidien.mjs (plan-ajouts.json).\n\nCo-authored-by: vibe-bot <vibe@mistral.ai>`), { cwd: join(root, '..'), stdio: 'inherit' });
 console.log(`Branche prête : ${branch}`);
 console.log(JSON.stringify({ branch, lot: lotTag, n: lot.length, restant: dispo.length - lot.length }));
