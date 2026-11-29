@@ -2014,5 +2014,201 @@
    }
   ],
   "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "alimentation-et-boissons-danone",
+  "domaine": "danone.com",
+  "histoire": "Groupe français fondé en 1919 à Barcelone, numéro un mondial des produits laitiers frais (Danone, Activia, Evian, Volvic).",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "alimentation-et-boissons-nestle",
+  "domaine": "nestle.com",
+  "histoire": "Groupe suisse fondé en 1866 par Henri Nestlé, géant mondial de l'agroalimentaire (Nescafé, Nespresso, Kit Kat, Perrier).",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "alimentation-et-boissons-unilever",
+  "domaine": "unilever.com",
+  "histoire": "Groupe anglo-néerlandais fondé en 1929, géant des produits d'hygiène et alimentaires (Dove, Signal, Lipton, Ben & Jerry's).",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "alimentation-et-boissons-ferrero",
+  "domaine": "ferrero.com",
+  "histoire": "Groupe italien fondé en 1946 à Alba, célèbre pour Nutella, Ferrero Rocher et Kinder.",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "alimentation-et-boissons-coca-cola",
+  "domaine": "coca-cola.com",
+  "histoire": "Groupe américain fondé en 1886 à Atlanta, leader mondial des boissons sans alcool. Hors zones (US).",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "distribution-paiement-carrefour",
+  "domaine": "carrefour.com",
+  "histoire": "Groupe français de grande distribution fondé en 1959, présent dans une trentaine de pays.",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "banque-assurance-et-epargne-bnp-paribas",
+  "domaine": "bnpparibas.com",
+  "histoire": "Groupe bancaire français fondé en 1848 (fusion BNP-Paribas en 2000), présent dans 65 pays.",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "telecoms-numerique-et-energie-orange",
+  "domaine": "orange.com",
+  "histoire": "Opérateur télécom français, ex-France Télécom (privatisé en 1998), présent dans 26 pays.",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "informatique-et-telephonie-apple",
+  "domaine": "apple.com",
+  "histoire": "Groupe américain fondé en 1976 à Cupertino (iPhone, Mac, iPad, services). Hors zones (US).",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "informatique-et-telephonie-samsung",
+  "domaine": "samsung.com",
+  "histoire": "Conglomérat sud-coréen fondé en 1938, leader mondial des smartphones (Galaxy) et des composants mémoire. Haute démocratie (KR).",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "informatique-et-telephonie-fairphone",
+  "domaine": "fairphone.com",
+  "histoire": "Fabricant néerlandais fondé en 2013, pionnier du smartphone modulaire et équitable.",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "vetements-chaussures-et-sport-decathlon",
+  "domaine": "decathlon.fr",
+  "histoire": "Groupe français de distribution sportive fondé en 1976 à Lille (Quechua, Kalenji, Domyos, B'Twin).",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "vetements-chaussures-et-sport-adidas",
+  "domaine": "adidas.com",
+  "histoire": "Équipementier sportif allemand fondé en 1949 à Herzogenaurach (Stan Smith, Ultraboost, Superstar).",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "vetements-chaussures-et-sport-nike",
+  "domaine": "nike.com",
+  "histoire": "Équipementier américain fondé en 1964 (Air Jordan, Air Max, Pegasus). Hors zones (US).",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "vetements-chaussures-et-sport-veja",
+  "domaine": "veja.fr",
+  "histoire": "Marque française de baskets écologiques fondée en 2005 à Paris, fabriquées au Brésil en coton bio et caoutchouc sauvage.",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "beaute-cosmetiques-l-oreal",
+  "domaine": "loreal.com",
+  "histoire": "Groupe français fondé en 1909 par Eugène Schueller, leader mondial des cosmétiques (L'Oréal Paris, Lancôme, Garnier, Kérastase).",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "hygiene-sante-sanofi",
+  "domaine": "sanofi.com",
+  "histoire": "Laboratoire pharmaceutique français issu de la fusion Sanofi-Synthélabo en 2004, présent dans plus de 100 pays.",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "jouets-et-jeux-video-lego",
+  "domaine": "lego.com",
+  "histoire": "Fabricant danois de briques de construction fondé en 1932 à Billund, leader mondial du jouet de construction.",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "maison-bricolage-et-jardin-leroy-merlin",
+  "domaine": "leroymerlin.fr",
+  "histoire": "Enseigne française de bricolage et jardinage fondée en 1923, leader européen (groupe Adeo).",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "medias-streaming-et-culture-spotify",
+  "domaine": "spotify.com",
+  "histoire": "Service suédois de streaming musical fondé en 2006 à Stockholm, leader mondial (plus de 600 M d'utilisateurs).",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "voyage-et-plein-air-air-france-klm",
+  "domaine": "airfranceklm.com",
+  "histoire": "Groupe aérien franco-néerlandais né de la fusion Air France-KLM en 2004, membre de SkyTeam.",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "automobile-stellantis",
+  "domaine": "stellantis.com",
+  "histoire": "Groupe automobile franco-italo-américain né en 2021 de la fusion PSA-Fiat Chrysler (Peugeot, Citroën, Fiat, Opel, Jeep).",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "automobile-volkswagen-group",
+  "domaine": "volkswagen-group.com",
+  "histoire": "Groupe allemand fondé en 1937 (VW, Audi, Porsche, Škoda, Seat, Lamborghini), leader européen.",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "automobile-renault-group",
+  "domaine": "renaultgroup.com",
+  "histoire": "Constructeur français fondé en 1899, propriétaire de Renault, Dacia et Alpine.",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "automobile-bmw-group",
+  "domaine": "bmwgroup.com",
+  "histoire": "Groupe allemand fondé en 1916 (BMW, Mini, Rolls-Royce), constructeur premium.",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "automobile-mercedes-benz-group",
+  "domaine": "mercedes-benz.com",
+  "histoire": "Constructeur allemand fondé en 1926 (Mercedes-Benz, smart, AMG), leader du premium.",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "hotellerie-et-hebergement-accor",
+  "domaine": "group.accor.com",
+  "histoire": "Groupe hôtelier français fondé en 1967 (Novotel, Ibis, Sofitel, Pullman, Raffles), leader mondial.",
+  "fait": false
+ },
+ {
+  "type": "fiche",
+  "gid": "distribution-et-paiement-cooperative-u",
+  "domaine": "u-commercial.fr",
+  "histoire": "Coopérative française de commerçants indépendants (Hyper U, Super U), fondée en 1894.",
+  "fait": false
  }
 ]
