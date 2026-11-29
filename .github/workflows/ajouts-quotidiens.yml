@@ -1,21 +1,37 @@
-name: Ajouts quotidiens (lot auto)
+name: Travail quotidien (phases)
 
+# Séquence quotidienne (heures UTC, décalage GitHub ~+1h) :
+#   06:30 marques   → lot de nouvelles marques (plan-ajouts.json)
+#   11:30 produits  → batch de produits (plan-ameliorations.json, type=produits)
+#   15:30 motscles  → batch de mots-clés croisés (type=motsCles)
+#   18:30 analyse   → audit cohérence + auto-fix + régénération des tâches manquantes
+#   21:00 revue     → check:data + build + tests 67/67 + issue de synthèse
 on:
   schedule:
     - cron: '30 6 * * *'
+    - cron: '30 11 * * *'
+    - cron: '30 15 * * *'
+    - cron: '30 18 * * *'
+    - cron: '0 21 * * *'
   workflow_dispatch:
     inputs:
+      phase:
+        description: 'Phase à exécuter'
+        type: choice
+        required: true
+        default: marques
+        options: [marques, produits, motscles, analyse, revue]
       n:
-        description: 'Nombre de marques à ajouter (défaut 6)'
+        description: 'Nombre de marques (phase marques)'
         required: false
         default: '6'
 
 permissions:
   contents: write
-  pull-requests: write
+  issues: write
 
 jobs:
-  lot-auto:
+  travail:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -35,21 +51,68 @@ jobs:
         working-directory: consommer-europeen
         run: npm ci
 
-      - name: Générer le lot du jour + valider (check:data, tsc, tests 67/67)
+      - name: Déterminer la phase
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "PHASE=${{ inputs.phase }}" >> "$GITHUB_ENV"
+            echo "N=${{ inputs.n }}" >> "$GITHUB_ENV"
+          else
+            case "${{ github.event.schedule.cron }}" in
+              '30 6 * * *')  echo "PHASE=marques"  >> "$GITHUB_ENV"; echo "N=6" >> "$GITHUB_ENV" ;;
+              '30 11 * * *') echo "PHASE=produits" >> "$GITHUB_ENV"; echo "N=6" >> "$GITHUB_ENV" ;;
+              '30 15 * * *') echo "PHASE=motscles" >> "$GITHUB_ENV"; echo "N=6" >> "$GITHUB_ENV" ;;
+              '30 18 * * *') echo "PHASE=analyse"  >> "$GITHUB_ENV"; echo "N=6" >> "$GITHUB_ENV" ;;
+              '0 21 * * *')  echo "PHASE=revue"    >> "$GITHUB_ENV"; echo "N=6" >> "$GITHUB_ENV" ;;
+            esac
+          fi
+          echo "Phase du jour : $PHASE"
+
+      - name: Exécuter la phase (marques/produits/motscles/analyse)
+        if: env.PHASE != 'revue'
         working-directory: consommer-europeen
         env:
           LOT_DIRECT_MAIN: '1'
-        run: node tools/lot-quotidien.mjs --n "${{ inputs.n || '6' }}"
+        run: |
+          if [ "$PHASE" = "analyse" ]; then
+            node tools/audit-coherence.mjs --fix
+          else
+            node tools/lot-quotidien.mjs --phase "$PHASE" --n "$N"
+          fi
 
-      - name: Push direct sur main (CI tourne sur push)
+      - name: Revue (tests + métriques + issue de synthèse)
+        if: env.PHASE == 'revue'
+        working-directory: consommer-europeen
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node tools/check-data.mjs | tee /tmp/checkdata.txt
+          rm -rf dist && npx tsc
+          PORT=3987 RL_LIMIT=100000 node dist/server.js > /tmp/revue-server.log 2>&1 &
+          sleep 4
+          node tools/test-recherche.mjs http://localhost:3987 --strict | tee /tmp/tests.txt
+          META=$(node -e "fetch('http://localhost:3987/api/meta').then(r=>r.json()).then(m=>console.log(m.nbGroupes+' groupes, '+m.nbProduits+' produits, '+m.nbSources+' sources')).catch(()=>console.log('?'))")
+          kill %1 2>/dev/null || true
+          {
+            echo "## Revue quotidienne du $(date -u +%Y-%m-%d)"
+            echo ""
+            echo "- Métriques : $META"
+            echo "- check:data : $(tail -1 /tmp/checkdata.txt)"
+            echo "- tests recherche : $(tail -1 /tmp/tests.txt)"
+            echo ""
+            echo "Pistes d'amélioration mécaniques/features à creuser : recherche (synonymes, poids), fiche marque (alternatives européennes, historique des statuts), perf (cache, compression), admin (import CSV), accessibilité, PWA, SEO par marque, open data."
+          } > /tmp/revue.md
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "Revue quotidienne $(date -u +%Y-%m-%d) — $META" --body-file /tmp/revue.md || echo "issue non créée (permissions ?)"
+
+      - name: Push direct sur main (sauf revue)
+        if: env.PHASE != 'revue'
         run: |
           if git diff --quiet HEAD origin/main -- consommer-europeen/data; then
-            echo "Aucun ajout aujourd'hui (plan épuisé) — rien à pousser."
+            echo "Aucun changement pour la phase $PHASE — rien à pousser."
             exit 0
           fi
           if git push origin HEAD:main; then
-            echo "Lot poussé directement sur main — CI (push) + Render auto-deploy."
+            echo "Phase $PHASE poussée sur main — CI (push) + Render auto-deploy."
           else
-            echo "Push main refusé (protection de branche ?) — on pousse une branche bot/lot-auto pour merge manuel."
-            git push -u origin HEAD:bot/lot-auto-$(date +%Y%m%d)
+            echo "Push main refusé — branche bot de secours."
+            git push -u origin HEAD:bot/phase-${PHASE}-$(date +%Y%m%d)
           fi
