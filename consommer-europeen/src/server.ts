@@ -332,7 +332,9 @@ app.use(compression());
 app.disable('x-powered-by');
 app.use((_req, res, next) => {
   res.setHeader('X-Frame-Options', 'DENY');
+  res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('Referrer-Policy', 'no-referrer');
+  res.setHeader('Strict-Transport-Security', 'max-age=31536000; includeSubDomains');
   res.setHeader('Content-Security-Policy', "default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self'");
   next();
 });
@@ -356,6 +358,8 @@ app.use('/api/', (req, res, next) => {
   }
   arr.push(now);
   rlHits.set(key, arr);
+  res.setHeader('RateLimit-Limit', String(Number(process.env.RL_LIMIT ?? 120)));
+  res.setHeader('RateLimit-Remaining', String(Math.max(0, Number(process.env.RL_LIMIT ?? 120) - arr.length)));
   next();
 });
 
