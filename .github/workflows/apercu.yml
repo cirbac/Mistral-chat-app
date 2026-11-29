@@ -5,6 +5,8 @@
 name: Aperçu design
 
 on:
+  schedule:
+    - cron: '30 22 * * *'  # aperçu visuel nocturne
   workflow_dispatch:
   pull_request:
     paths:
