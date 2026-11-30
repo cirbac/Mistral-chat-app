@@ -56,6 +56,14 @@
       "certifications": [],
       "note": "Produit phare."
      }
+    ],
+    "aliases": [
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique",
+     "berline"
     ]
    },
    {
@@ -129,6 +137,14 @@
       "certifications": [],
       "note": "Produit phare."
      }
+    ],
+    "aliases": [
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique",
+     "electrique"
     ]
    },
    {
@@ -193,6 +209,14 @@
       "certifications": [],
       "note": "Produit phare."
      }
+    ],
+    "aliases": [
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique",
+     "citadine"
     ]
    },
    {
@@ -254,6 +278,14 @@
       "certifications": [],
       "note": "Produit phare."
      }
+    ],
+    "aliases": [
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique",
+     "citadine"
     ]
    },
    {
@@ -290,6 +322,14 @@
       "certifications": [],
       "note": "Produit phare."
      }
+    ],
+    "aliases": [
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique",
+     "citadine"
     ]
    },
    {
@@ -308,7 +348,15 @@
     ],
     "lieux_production": [],
     "certifications": [],
-    "produits": []
+    "produits": [],
+    "aliases": [
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique",
+     "citadine"
+    ]
    },
    {
     "id": "automobile-mazda",
@@ -326,7 +374,15 @@
     ],
     "lieux_production": [],
     "certifications": [],
-    "produits": []
+    "produits": [],
+    "aliases": [
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique",
+     "electrique"
+    ]
    },
    {
     "id": "automobile-suzuki",
@@ -344,7 +400,15 @@
     ],
     "lieux_production": [],
     "certifications": [],
-    "produits": []
+    "produits": [],
+    "aliases": [
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique",
+     "electrique"
+    ]
    },
    {
     "id": "automobile-subaru",
@@ -362,7 +426,15 @@
     ],
     "lieux_production": [],
     "certifications": [],
-    "produits": []
+    "produits": [],
+    "aliases": [
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique",
+     "electrique"
+    ]
    },
    {
     "id": "automobile-hyundai-motor-group",
@@ -402,6 +474,14 @@
       "certifications": [],
       "note": "Usine européenne."
      }
+    ],
+    "aliases": [
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique",
+     "citadine"
     ]
    },
    {

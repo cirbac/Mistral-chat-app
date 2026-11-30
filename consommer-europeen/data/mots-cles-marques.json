@@ -876,7 +876,13 @@
   "utilitaire",
   "voiture",
   "zoe",
-  "électrique"
+  "électrique",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique",
+  "berline"
  ],
  "automobile-stellantis": [
   "2008",
@@ -889,7 +895,13 @@
   "opel",
   "peugeot",
   "suv",
-  "voiture"
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique",
+  "electrique"
  ],
  "automobile-volkswagen-group": [
   "audi",
@@ -902,7 +914,13 @@
   "tiguan",
   "voiture",
   "électrique",
-  "škoda"
+  "škoda",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique",
+  "citadine"
  ],
  "automobile-bmw-group": [
   "berline",
@@ -913,7 +931,13 @@
   "série 3",
   "voiture",
   "x5",
-  "électrique"
+  "électrique",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique",
+  "citadine"
  ],
  "automobile-mercedes-benz-group": [
   "amg",
@@ -924,7 +948,13 @@
   "gle",
   "suv",
   "voiture",
-  "électrique"
+  "électrique",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique",
+  "citadine"
  ],
  "automobile-nissan": [
   "juke",
@@ -932,13 +962,25 @@
   "micra",
   "qashqai",
   "voiture",
-  "électrique"
+  "électrique",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique",
+  "citadine"
  ],
  "automobile-mazda": [
   "cx-5",
   "hybride",
   "mazda 3",
-  "voiture"
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique",
+  "electrique"
  ],
  "automobile-suzuki": [
   "hybride",
@@ -946,14 +988,26 @@
   "s-cross",
   "swift",
   "vitara",
-  "voiture"
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique",
+  "electrique"
  ],
  "automobile-subaru": [
   "4x4",
   "forester",
   "outback",
   "suv",
-  "voiture"
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique",
+  "electrique"
  ],
  "automobile-hyundai-motor-group": [
   "hyundai",
@@ -963,7 +1017,13 @@
   "suv",
   "tucson",
   "voiture",
-  "électrique"
+  "électrique",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique",
+  "citadine"
  ],
  "automobile-volvo-cars": [
   "ex30",
