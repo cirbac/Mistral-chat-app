@@ -1288,5 +1288,29 @@
  "distribution-et-paiement-cultura": {
   "domaine": "cultura.com",
   "histoire": "Enseigne française fondée en 1998, leader des loisirs créatifs (peinture, scrapbooking, déco)."
+ },
+ "distribution-et-paiement-micromania": {
+  "domaine": "micromania.fr",
+  "histoire": "Enseigne française fondée en 1983, spécialisée dans les jeux vidéo neufs et d'occasion."
+ },
+ "distribution-et-paiement-nature-decouvertes": {
+  "domaine": "natureetdecouvertes.com",
+  "histoire": "Enseigne française fondée en 1990 à Versailles, spécialisée dans les produits naturels et les cadeaux éco-responsables."
+ },
+ "logiciels-et-applications-mailfence": {
+  "domaine": "mailfence.com",
+  "histoire": "Service belge lancé en 2013, messagerie et suite bureautique chiffrée de bout en bout."
+ },
+ "logiciels-et-applications-cryptpad": {
+  "domaine": "cryptpad.org",
+  "histoire": "Projet français lancé en 2016 par XWiki, suite bureautique entièrement chiffrée côté client."
+ },
+ "logiciels-et-applications-duckduckgo": {
+  "domaine": "duckduckgo.com",
+  "histoire": "Moteur américain fondé en 2008, pionnier de la recherche sans tracking."
+ },
+ "logiciels-et-applications-brave": {
+  "domaine": "brave.com",
+  "histoire": "Navigateur lancé en 2016 par Brendan Eich (cofondateur de Mozilla), basé sur Chromium."
  }
 }

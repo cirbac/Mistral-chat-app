@@ -7401,5 +7401,49 @@
   "dessin",
   "bricolage",
   "france"
+ ],
+ "distribution-et-paiement-micromania": [
+  "micromania",
+  "jeu video",
+  "magasin",
+  "france",
+  "gaming"
+ ],
+ "distribution-et-paiement-nature-decouvertes": [
+  "nature et decouvertes",
+  "ecolo",
+  "bio",
+  "jouet ecologique",
+  "bien-etre",
+  "france"
+ ],
+ "logiciels-et-applications-mailfence": [
+  "mailfence",
+  "mail chiffre",
+  "email securise",
+  "belgique",
+  "cloud prive"
+ ],
+ "logiciels-et-applications-cryptpad": [
+  "cryptpad",
+  "documents chiffres",
+  "collaboratif",
+  "france",
+  "xwiki"
+ ],
+ "logiciels-et-applications-duckduckgo": [
+  "duckduckgo",
+  "moteur recherche",
+  "prive",
+  "sans tracking",
+  "usa"
+ ],
+ "logiciels-et-applications-brave": [
+  "brave",
+  "navigateur",
+  "prive",
+  "bloqueur pub",
+  "usa",
+  "chromium"
  ]
 }

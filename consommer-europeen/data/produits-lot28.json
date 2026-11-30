@@ -1,0 +1,62 @@
+{
+ "distribution-et-paiement-micromania": [
+  {
+   "id": "distribution-et-paiement-micromania-jeu-video-neuf-micromania",
+   "nom": "Jeu vidéo neuf Micromania",
+   "assemblage": "France",
+   "origine_pieces": "France",
+   "certifications": [],
+   "note": ""
+  }
+ ],
+ "distribution-et-paiement-nature-decouvertes": [
+  {
+   "id": "distribution-et-paiement-nature-decouvertes-produit-nature-ecolo-nature-decouvertes",
+   "nom": "Produit nature/écolo Nature & Découvertes",
+   "assemblage": "France",
+   "origine_pieces": "France",
+   "certifications": [],
+   "note": ""
+  }
+ ],
+ "logiciels-et-applications-mailfence": [
+  {
+   "id": "logiciels-et-applications-mailfence-compte-mailfence-mail-cloud-chiffre",
+   "nom": "Compte Mailfence (mail + cloud chiffré)",
+   "assemblage": "Belgique (service numérique)",
+   "origine_pieces": "Belgique",
+   "certifications": [],
+   "note": ""
+  }
+ ],
+ "logiciels-et-applications-cryptpad": [
+  {
+   "id": "logiciels-et-applications-cryptpad-suite-collaborative-chiffree-cryptpad",
+   "nom": "Suite collaborative chiffrée CryptPad",
+   "assemblage": "France (service numérique)",
+   "origine_pieces": "France",
+   "certifications": [],
+   "note": ""
+  }
+ ],
+ "logiciels-et-applications-duckduckgo": [
+  {
+   "id": "logiciels-et-applications-duckduckgo-recherche-duckduckgo",
+   "nom": "Recherche DuckDuckGo",
+   "assemblage": "États-Unis (service numérique)",
+   "origine_pieces": "États-Unis",
+   "certifications": [],
+   "note": ""
+  }
+ ],
+ "logiciels-et-applications-brave": [
+  {
+   "id": "logiciels-et-applications-brave-navigateur-brave",
+   "nom": "Navigateur Brave",
+   "assemblage": "États-Unis (service numérique)",
+   "origine_pieces": "États-Unis",
+   "certifications": [],
+   "note": ""
+  }
+ ]
+}

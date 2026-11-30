@@ -1,0 +1,172 @@
+{
+ "12": {
+  "groupes": [
+   {
+    "id": "distribution-et-paiement-micromania",
+    "groupe": "Micromania",
+    "marques": [
+     "Micromania"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "Équipement, maison et commerce en ligne",
+    "commentaire": "Enseigne française de jeux vidéo et produits dérivés (GameStop Group). [555]",
+    "sources": [
+     555
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "distribution-et-paiement-micromania-jeu-video-neuf-micromania",
+      "nom": "Jeu vidéo neuf Micromania",
+      "assemblage": "France",
+      "origine_pieces": "France",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "distribution-et-paiement-nature-decouvertes",
+    "groupe": "Nature & Découvertes",
+    "marques": [
+     "Nature & Découvertes"
+    ],
+    "siege": "France (Versailles)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "Équipement, maison et commerce en ligne",
+    "commentaire": "Enseigne française de produits nature, bien-être et jouets écologiques (groupe Armonia). [556]",
+    "sources": [
+     556
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "distribution-et-paiement-nature-decouvertes-produit-nature-ecolo-nature-decouvertes",
+      "nom": "Produit nature/écolo Nature & Découvertes",
+      "assemblage": "France",
+      "origine_pieces": "France",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ "07": {
+  "groupes": [
+   {
+    "id": "logiciels-et-applications-mailfence",
+    "groupe": "Mailfence",
+    "marques": [
+     "Mailfence"
+    ],
+    "siege": "Belgique (Bruxelles)",
+    "siege_pays": "BE",
+    "statut": "rang1",
+    "sous_categorie": "Courrier, stockage et bureautique",
+    "commentaire": "Messagerie sécurisée belge avec chiffrement de bout en bout. UE. [557]",
+    "sources": [
+     557
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "logiciels-et-applications-mailfence-compte-mailfence-mail-cloud-chiffre",
+      "nom": "Compte Mailfence (mail + cloud chiffré)",
+      "assemblage": "Belgique (service numérique)",
+      "origine_pieces": "Belgique",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "logiciels-et-applications-cryptpad",
+    "groupe": "CryptPad",
+    "marques": [
+     "CryptPad"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "Courrier, stockage et bureautique",
+    "commentaire": "Suite collaborative chiffrée française (XWiki). [558]",
+    "sources": [
+     558
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "logiciels-et-applications-cryptpad-suite-collaborative-chiffree-cryptpad",
+      "nom": "Suite collaborative chiffrée CryptPad",
+      "assemblage": "France (service numérique)",
+      "origine_pieces": "France",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "logiciels-et-applications-duckduckgo",
+    "groupe": "DuckDuckGo",
+    "marques": [
+     "DuckDuckGo"
+    ],
+    "siege": "États-Unis (Paoli, Pennsylvanie)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "Moteurs de recherche",
+    "commentaire": "Moteur de recherche américain privé. Hors de vos zones. [559]",
+    "sources": [
+     559
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "logiciels-et-applications-duckduckgo-recherche-duckduckgo",
+      "nom": "Recherche DuckDuckGo",
+      "assemblage": "États-Unis (service numérique)",
+      "origine_pieces": "États-Unis",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "logiciels-et-applications-brave",
+    "groupe": "Brave",
+    "marques": [
+     "Brave"
+    ],
+    "siege": "États-Unis (San Francisco)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "Navigateurs web",
+    "commentaire": "Navigateur américain privé (Chromium) avec Brave Rewards. Hors de vos zones. [560]",
+    "sources": [
+     560
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "logiciels-et-applications-brave-navigateur-brave",
+      "nom": "Navigateur Brave",
+      "assemblage": "États-Unis (service numérique)",
+      "origine_pieces": "États-Unis",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   }
+  ]
+ }
+}
