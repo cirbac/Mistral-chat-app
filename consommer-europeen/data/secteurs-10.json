@@ -555,7 +555,32 @@
     "sources": [],
     "lieux_production": [],
     "certifications": [],
-    "produits": []
+    "produits": [
+     {
+      "id": "vetements-chaussures-et-sport-decathlon-velo-btwin",
+      "nom": "Vélo BTWIN",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "vetements-chaussures-et-sport-decathlon-tente-quechua-2-places",
+      "nom": "Tente Quechua 2 places",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "vetements-chaussures-et-sport-decathlon-kalenji-running-shoes",
+      "nom": "Kalenji running shoes",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     }
+    ]
    },
    {
     "id": "vetements-chaussures-et-sport-adidas",

@@ -31,6 +31,30 @@
       "origine_pieces": null,
       "certifications": [],
       "note": "Produite en Chine [1]."
+     },
+     {
+      "id": "automobile-renault-group-renault-clio",
+      "nom": "Renault Clio",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "automobile-renault-group-dacia-sandero",
+      "nom": "Dacia Sandero",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "automobile-renault-group-alpine-a110",
+      "nom": "Alpine A110",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
      }
     ]
    },
@@ -56,7 +80,56 @@
     ],
     "lieux_production": [],
     "certifications": [],
-    "produits": []
+    "produits": [
+     {
+      "id": "automobile-stellantis-peugeot-208",
+      "nom": "Peugeot 208",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "automobile-stellantis-peugeot-3008",
+      "nom": "Peugeot 3008",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "automobile-stellantis-renault-clio",
+      "nom": "Renault Clio",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "automobile-stellantis-citroen-c3",
+      "nom": "Citroën C3",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "automobile-stellantis-fiat-500",
+      "nom": "Fiat 500",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "automobile-stellantis-opel-corsa",
+      "nom": "Opel Corsa",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     }
+    ]
    },
    {
     "id": "automobile-volkswagen-group",
@@ -79,7 +152,48 @@
     ],
     "lieux_production": [],
     "certifications": [],
-    "produits": []
+    "produits": [
+     {
+      "id": "automobile-volkswagen-group-vw-golf",
+      "nom": "VW Golf",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "automobile-volkswagen-group-vw-polo",
+      "nom": "VW Polo",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "automobile-volkswagen-group-audi-a3",
+      "nom": "Audi A3",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "automobile-volkswagen-group-skoda-octavia",
+      "nom": "Škoda Octavia",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "automobile-volkswagen-group-seat-ibiza",
+      "nom": "Seat Ibiza",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     }
+    ]
    },
    {
     "id": "automobile-bmw-group",
@@ -115,6 +229,30 @@
       "origine_pieces": null,
       "certifications": [],
       "note": "Assemblées en Chine [2]."
+     },
+     {
+      "id": "automobile-bmw-group-bmw-serie-1",
+      "nom": "BMW Série 1",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "automobile-bmw-group-bmw-serie-3",
+      "nom": "BMW Série 3",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "automobile-bmw-group-mini-cooper",
+      "nom": "Mini Cooper",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
      }
     ]
    },
@@ -135,7 +273,24 @@
     ],
     "lieux_production": [],
     "certifications": [],
-    "produits": []
+    "produits": [
+     {
+      "id": "automobile-mercedes-benz-group-mercedes-classe-a",
+      "nom": "Mercedes Classe A",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "automobile-mercedes-benz-group-mercedes-classe-c",
+      "nom": "Mercedes Classe C",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     }
+    ]
    },
    {
     "id": "automobile-nissan",

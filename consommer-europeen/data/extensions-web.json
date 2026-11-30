@@ -153,7 +153,24 @@
     ],
     "lieux_production": [],
     "certifications": [],
-    "produits": []
+    "produits": [
+     {
+      "id": "distribution-paiement-carrefour-panier-de-courses-carrefour",
+      "nom": "Panier de courses Carrefour",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "distribution-paiement-carrefour-carte-bancaire-carrefour",
+      "nom": "Carte bancaire Carrefour",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     }
+    ]
    },
    {
     "id": "distribution-paiement-leclerc",

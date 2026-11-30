@@ -37,7 +37,32 @@
     "sources": [],
     "lieux_production": [],
     "certifications": [],
-    "produits": []
+    "produits": [
+     {
+      "id": "informatique-et-telephonie-samsung-galaxy-s24",
+      "nom": "Galaxy S24",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "informatique-et-telephonie-samsung-galaxy-z-flip",
+      "nom": "Galaxy Z Flip",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "informatique-et-telephonie-samsung-tv-samsung-crystal-uhd",
+      "nom": "TV Samsung Crystal UHD",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     }
+    ]
    },
    {
     "id": "informatique-et-telephonie-sony",

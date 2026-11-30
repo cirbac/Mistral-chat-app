@@ -85,7 +85,40 @@
     ],
     "lieux_production": [],
     "certifications": [],
-    "produits": [],
+    "produits": [
+     {
+      "id": "alimentation-et-boissons-nestle-nescafe",
+      "nom": "Nescafé",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "alimentation-et-boissons-nestle-nespresso-capsules",
+      "nom": "Nespresso (capsules)",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "alimentation-et-boissons-nestle-kit-kat",
+      "nom": "Kit Kat",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "alimentation-et-boissons-nestle-perrier-eau",
+      "nom": "Perrier (eau)",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     }
+    ],
     "openfoodfacts": "https://fr.openfoodfacts.org/marque/nescafe"
    },
    {
@@ -125,7 +158,32 @@
     ],
     "lieux_production": [],
     "certifications": [],
-    "produits": [],
+    "produits": [
+     {
+      "id": "alimentation-et-boissons-unilever-dove-savon",
+      "nom": "Dove (savon)",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "alimentation-et-boissons-unilever-signal-dentifrice",
+      "nom": "Signal (dentifrice)",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "alimentation-et-boissons-unilever-lipton-the",
+      "nom": "Lipton (thé)",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     }
+    ],
     "openfoodfacts": "https://fr.openfoodfacts.org/marque/knorr"
    },
    {
