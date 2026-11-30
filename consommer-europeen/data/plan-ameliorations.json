@@ -115,61 +115,71 @@
   "type": "source",
   "gid": "motos-et-scooters-sym",
   "texte": "Wikipédie — SYM — https://fr.wikipedia.org/wiki/SYM",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-11-30"
  },
  {
   "type": "source",
   "gid": "motos-et-scooters-brp",
   "texte": "Wikipédie — BRP — https://fr.wikipedia.org/wiki/BRP",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-11-30"
  },
  {
   "type": "source",
   "gid": "pneumatiques-continental",
   "texte": "Wikipédie — Continental — https://fr.wikipedia.org/wiki/Continental",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-11-30"
  },
  {
   "type": "source",
   "gid": "pneumatiques-nokian-tyres",
   "texte": "Wikipédie — Nokian Tyres — https://fr.wikipedia.org/wiki/Nokian_Tyres",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-11-30"
  },
  {
   "type": "source",
   "gid": "pneumatiques-yokohama",
   "texte": "Wikipédie — Yokohama — https://fr.wikipedia.org/wiki/Yokohama",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-11-30"
  },
  {
   "type": "source",
   "gid": "pneumatiques-toyo-tires",
   "texte": "Wikipédie — Toyo Tires — https://fr.wikipedia.org/wiki/Toyo_Tires",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-11-30"
  },
  {
   "type": "source",
   "gid": "pneumatiques-hankook",
   "texte": "Wikipédie — Hankook — https://fr.wikipedia.org/wiki/Hankook",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-11-30"
  },
  {
   "type": "source",
   "gid": "pneumatiques-nexen-tire",
   "texte": "Wikipédie — Nexen Tire — https://fr.wikipedia.org/wiki/Nexen_Tire",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-11-30"
  },
  {
   "type": "source",
   "gid": "electromenager-bsh-groupe-bosch",
   "texte": "Wikipédie — BSH (groupe Bosch) — https://fr.wikipedia.org/wiki/BSH_(groupe_Bosch)",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-11-30"
  },
  {
   "type": "source",
   "gid": "electromenager-miele",
   "texte": "Wikipédie — Miele — https://fr.wikipedia.org/wiki/Miele",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-11-30"
  },
  {
   "type": "source",

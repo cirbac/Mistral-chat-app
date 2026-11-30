@@ -328,8 +328,10 @@
     "siege_pays": "TW",
     "statut": "rang2",
     "sous_categorie": "Marques japonaises, taïwanaises et canadiennes",
-    "commentaire": "",
-    "sources": [],
+    "commentaire": "[561]",
+    "sources": [
+     561
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -347,8 +349,10 @@
     "siege_pays": "CA",
     "statut": "rang2",
     "sous_categorie": "Marques japonaises, taïwanaises et canadiennes",
-    "commentaire": "Siège à Valcourt (Québec) selon mes informations. Lieu d'assemblage des véhicules à trois roues à vérifier sur la fiche produit. Non revérifié.",
-    "sources": [],
+    "commentaire": "Siège à Valcourt (Québec) selon mes informations. Lieu d'assemblage des véhicules à trois roues à vérifier sur la fiche produit. Non revérifié. [562]",
+    "sources": [
+     562
+    ],
     "lieux_production": [
      "Canada (Valcourt, Québec)"
     ],
