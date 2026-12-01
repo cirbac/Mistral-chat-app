@@ -1927,6 +1927,22 @@
       "origine_pieces": "Principe actif (paracétamol) produit en France et en Inde selon les références",
       "certifications": [],
       "note": "Médicament de référence fabriqué sur les sites français du groupe."
+     },
+     {
+      "id": "hygiene-sante-sanofi-doliprane-1000",
+      "nom": "Doliprane 1000",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "hygiene-sante-sanofi-maalox",
+      "nom": "Maalox",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
      }
     ]
    },

@@ -596,7 +596,32 @@
     "sources": [],
     "lieux_production": [],
     "certifications": [],
-    "produits": []
+    "produits": [
+     {
+      "id": "vetements-chaussures-et-sport-adidas-stan-smith",
+      "nom": "Stan Smith",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "vetements-chaussures-et-sport-adidas-ultraboost",
+      "nom": "Ultraboost",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     },
+     {
+      "id": "vetements-chaussures-et-sport-adidas-superstar",
+      "nom": "Superstar",
+      "assemblage": null,
+      "origine_pieces": null,
+      "certifications": [],
+      "note": "Produit phare."
+     }
+    ]
    },
    {
     "id": "vetements-chaussures-et-sport-puma",

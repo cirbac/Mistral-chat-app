@@ -2028,7 +2028,8 @@
     "note": "Produit phare."
    }
   ],
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-01"
  },
  {
   "type": "produits",
@@ -2043,7 +2044,8 @@
     "note": "Produit phare."
    }
   ],
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-01"
  },
  {
   "type": "fiche",
