@@ -1034,14 +1034,26 @@
   "xc40",
   "xc60",
   "xc90",
-  "électrique"
+  "électrique",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique",
+  "citadine"
  ],
  "automobile-mg": [
   "mg4",
   "pas cher",
   "suv",
   "voiture",
-  "électrique"
+  "électrique",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique",
+  "citadine"
  ],
  "automobile-toyota": [
   "corolla",
@@ -2818,34 +2830,82 @@
   "tv"
  ],
  "automobile-porsche": [
-  "porsche"
+  "porsche",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "automobile-ferrari": [
-  "ferrari"
+  "ferrari",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "automobile-lamborghini": [
   "audi",
   "ducati",
-  "lamborghini"
+  "lamborghini",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "automobile-maserati": [
-  "maserati"
+  "maserati",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "automobile-alfa-romeo": [
-  "alfa romeo"
+  "alfa romeo",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "automobile-nio": [
-  "nio"
+  "nio",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "automobile-xpeng": [
-  "xpeng"
+  "xpeng",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "automobile-geely": [
   "geely",
   "lotus",
   "polestar",
   "volvo",
-  "zeekr"
+  "zeekr",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "motos-sherco": [
   "sherco"

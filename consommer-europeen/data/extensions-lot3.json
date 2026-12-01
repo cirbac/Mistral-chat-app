@@ -1,1378 +1,4 @@
 {
- "01": {
-  "groupes": [
-   {
-    "id": "automobile-porsche",
-    "groupe": "Porsche",
-    "marques": [
-     "Porsche"
-    ],
-    "siege": "Allemagne (Stuttgart)",
-    "siege_pays": "DE",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Marque de sport allemande, filiale de Volkswagen. 911 icône. [331]",
-    "sources": [
-     331
-    ],
-    "lieux_production": [
-     "Allemagne"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "automobile-ferrari",
-    "groupe": "Ferrari",
-    "marques": [
-     "Ferrari"
-    ],
-    "siege": "Italie (Maranello)",
-    "siege_pays": "IT",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Constructor italien de supercars, filiale d'Exor. [331]",
-    "sources": [
-     331
-    ],
-    "lieux_production": [
-     "Italie"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "automobile-lamborghini",
-    "groupe": "Lamborghini",
-    "marques": [
-     "Lamborghini",
-     "Audi",
-     "Ducati"
-    ],
-    "siege": "Italie (Sant'Agata)",
-    "siege_pays": "IT",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Filiale d'Audi (groupe VW). Urus, Huracán. [331]",
-    "sources": [
-     331
-    ],
-    "lieux_production": [
-     "Italie"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "automobile-maserati",
-    "groupe": "Maserati",
-    "marques": [
-     "Maserati"
-    ],
-    "siege": "Italie (Modène)",
-    "siege_pays": "IT",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Marque du Trident, filiale de Stellantis. [331]",
-    "sources": [
-     331
-    ],
-    "lieux_production": [
-     "Italie"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "automobile-alfa-romeo",
-    "groupe": "Alfa Romeo",
-    "marques": [
-     "Alfa Romeo"
-    ],
-    "siege": "Italie (Turin)",
-    "siege_pays": "IT",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Filiale de Stellantis, icône italienne (Giulia, Stelvio). [331]",
-    "sources": [
-     331
-    ],
-    "lieux_production": [
-     "Italie",
-     "Pologne"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "automobile-nio",
-    "groupe": "NIO",
-    "marques": [
-     "NIO"
-    ],
-    "siege": "Chine (Shanghai)",
-    "siege_pays": "CN",
-    "statut": "a_ecarter",
-    "sous_categorie": "",
-    "commentaire": "Leader chinois du VE premium, batteries échangeables. [331]",
-    "sources": [
-     331
-    ],
-    "lieux_production": [
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "automobile-xpeng",
-    "groupe": "XPeng",
-    "marques": [
-     "XPeng"
-    ],
-    "siege": "Chine (Guangzhou)",
-    "siege_pays": "CN",
-    "statut": "a_ecarter",
-    "sous_categorie": "",
-    "commentaire": "Constructeur chinois de VE intelligents. [331]",
-    "sources": [
-     331
-    ],
-    "lieux_production": [
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "automobile-geely",
-    "groupe": "Geely",
-    "marques": [
-     "Geely",
-     "Volvo",
-     "Polestar",
-     "Zeekr",
-     "Lotus"
-    ],
-    "siege": "Chine (Hangzhou)",
-    "siege_pays": "CN",
-    "statut": "a_ecarter",
-    "sous_categorie": "",
-    "commentaire": "Groupe chinois propriétaire de Volvo, Polestar, Lotus. [331]",
-    "sources": [
-     331
-    ],
-    "lieux_production": [
-     "Chine",
-     "Suède"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "02": {
-  "groupes": [
-   {
-    "id": "motos-sherco",
-    "groupe": "Sherco",
-    "marques": [
-     "Sherco"
-    ],
-    "siege": "France (Nîmes)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Spécialiste français de motos trial et enduro. [332]",
-    "sources": [
-     332
-    ],
-    "lieux_production": [
-     "France",
-     "Espagne"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "motos-scorpa",
-    "groupe": "Scorpa",
-    "marques": [
-     "Scorpa"
-    ],
-    "siege": "France (Alès)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Marque française de motos trial. [332]",
-    "sources": [
-     332
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "motos-beta",
-    "groupe": "Beta",
-    "marques": [
-     "Beta"
-    ],
-    "siege": "Italie (Florence)",
-    "siege_pays": "IT",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Fabricant italien de motos tout-terrain. [332]",
-    "sources": [
-     332
-    ],
-    "lieux_production": [
-     "Italie"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "motos-rieju",
-    "groupe": "Rieju",
-    "marques": [
-     "Rieju"
-    ],
-    "siege": "Espagne (Figueres)",
-    "siege_pays": "ES",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Fabricant espagnol de petites cylindrées et off-road. [332]",
-    "sources": [
-     332
-    ],
-    "lieux_production": [
-     "Espagne"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "motos-cake",
-    "groupe": "Cake",
-    "marques": [
-     "Cake"
-    ],
-    "siege": "Suède (Stockholm)",
-    "siege_pays": "SE",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Motos et scooters électriques design scandinave. [332]",
-    "sources": [
-     332
-    ],
-    "lieux_production": [
-     "Suède",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "motos-zero",
-    "groupe": "Zero Motorcycles",
-    "marques": [
-     "Zero"
-    ],
-    "siege": "États-Unis (Santa Cruz)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Pionnier américain de la moto électrique. [332]",
-    "sources": [
-     332
-    ],
-    "lieux_production": [
-     "USA",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "motos-cfmoto",
-    "groupe": "CFMoto",
-    "marques": [
-     "CFMoto",
-     "Zontes",
-     "Voge"
-    ],
-    "siege": "Chine (Hangzhou)",
-    "siege_pays": "CN",
-    "statut": "a_ecarter",
-    "sous_categorie": "",
-    "commentaire": "Leader chinois des motos de moyenne cylindrée. [332]",
-    "sources": [
-     332
-    ],
-    "lieux_production": [
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "03": {
-  "groupes": [
-   {
-    "id": "pneumatiques-bridgestone",
-    "groupe": "Bridgestone",
-    "marques": [
-     "Bridgestone"
-    ],
-    "siege": "Japon (Tokyo)",
-    "siege_pays": "JP",
-    "statut": "rang2",
-    "sous_categorie": "",
-    "commentaire": "N°2 mondial du pneu. [333]",
-    "sources": [
-     333
-    ],
-    "lieux_production": [
-     "Japon",
-     "Thaïlande"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "pneumatiques-goodyear",
-    "groupe": "Goodyear",
-    "marques": [
-     "Goodyear",
-     "Dunlop"
-    ],
-    "siege": "États-Unis (Akron)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Géant américain du pneu (Dunlop Europe). [333]",
-    "sources": [
-     333
-    ],
-    "lieux_production": [
-     "USA",
-     "Europe"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "pneumatiques-falken",
-    "groupe": "Falken",
-    "marques": [
-     "Falken"
-    ],
-    "siege": "Japon (Sumitomo)",
-    "siege_pays": "JP",
-    "statut": "rang2",
-    "sous_categorie": "",
-    "commentaire": "Marque du groupe Sumitomo Rubber. [333]",
-    "sources": [
-     333
-    ],
-    "lieux_production": [
-     "Japon"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "pneumatiques-giti",
-    "groupe": "Giti Tire",
-    "marques": [
-     "Giti",
-     "Linglong"
-    ],
-    "siege": "Chine (Shanghai)",
-    "siege_pays": "CN",
-    "statut": "a_ecarter",
-    "sous_categorie": "",
-    "commentaire": "Fabricant chinois de pneus budget. [333]",
-    "sources": [
-     333
-    ],
-    "lieux_production": [
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "04": {
-  "groupes": [
-   {
-    "id": "electromenager-whirlpool",
-    "groupe": "Whirlpool",
-    "marques": [
-     "Whirlpool",
-     "KitchenAid",
-     "Maytag"
-    ],
-    "siege": "États-Unis (Benton Harbor)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Leader américain de l'électroménager (KitchenAid). [334]",
-    "sources": [
-     334
-    ],
-    "lieux_production": [
-     "USA",
-     "Europe"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "electromenager-samsung",
-    "groupe": "Samsung Electronics",
-    "marques": [
-     "Samsung"
-    ],
-    "siege": "Corée du Sud (Suwon)",
-    "siege_pays": "KR",
-    "statut": "rang2",
-    "sous_categorie": "",
-    "commentaire": "Géant coréen, aussi TV et smartphones (Beside, Bespoke). [334]",
-    "sources": [
-     334
-    ],
-    "lieux_production": [
-     "Corée du Sud",
-     "Vietnam"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "electromenager-mitsubishi-electric",
-    "groupe": "Mitsubishi Electric",
-    "marques": [
-     "Mitsubishi Electric"
-    ],
-    "siege": "Japon (Tokyo)",
-    "siege_pays": "JP",
-    "statut": "rang2",
-    "sous_categorie": "",
-    "commentaire": "Climatisation et électroménager. [334]",
-    "sources": [
-     334
-    ],
-    "lieux_production": [
-     "Japon",
-     "Thaïlande"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "electromenager-daikin",
-    "groupe": "Daikin",
-    "marques": [
-     "Daikin"
-    ],
-    "siege": "Japon (Osaka)",
-    "siege_pays": "JP",
-    "statut": "rang2",
-    "sous_categorie": "",
-    "commentaire": "Leader mondial de la climatisation et pompe à chaleur. [334]",
-    "sources": [
-     334
-    ],
-    "lieux_production": [
-     "Japon",
-     "Thaïlande",
-     "Belgique"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "electromenager-sharp",
-    "groupe": "Sharp",
-    "marques": [
-     "Sharp"
-    ],
-    "siege": "Japon (Osaka)",
-    "siege_pays": "JP",
-    "statut": "vigilance",
-    "sous_categorie": "",
-    "commentaire": "Propriété du taïwanais Foxconn (Hon Hai). [334]",
-    "sources": [
-     334
-    ],
-    "lieux_production": [
-     "Japon",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "electromenager-midea",
-    "groupe": "Midea",
-    "marques": [
-     "Midea",
-     "Toshiba (licence)"
-    ],
-    "siege": "Chine (Foshan)",
-    "siege_pays": "CN",
-    "statut": "a_ecarter",
-    "sous_categorie": "",
-    "commentaire": "N°1 mondial des climatiseurs et petit électroménager. [334]",
-    "sources": [
-     334
-    ],
-    "lieux_production": [
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "electromenager-vestel",
-    "groupe": "Vestel",
-    "marques": [
-     "Vestel",
-     "Grundig (licence)"
-    ],
-    "siege": "Turquie (Manisa)",
-    "siege_pays": "TR",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Premier fabricant européen de TV (OEM). [334]",
-    "sources": [
-     334
-    ],
-    "lieux_production": [
-     "Turquie"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "05": {
-  "groupes": [
-   {
-    "id": "televiseurs-bang-olufsen",
-    "groupe": "Bang & Olufsen",
-    "marques": [
-     "Bang & Olufsen",
-     "Beoplay"
-    ],
-    "siege": "Danemark (Struer)",
-    "siege_pays": "DK",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Marque danoise de TV et audio design (BeoVision, Beosound). [335]",
-    "sources": [
-     335
-    ],
-    "lieux_production": [
-     "Danemark",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "televiseurs-metz",
-    "groupe": "Metz",
-    "marques": [
-     "Metz",
-     "Nordmende"
-    ],
-    "siege": "Allemagne (Zirndorf)",
-    "siege_pays": "DE",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Marque allemande historique de TV, propriété de TCL depuis 2020 (licence). [335]",
-    "sources": [
-     335
-    ],
-    "lieux_production": [
-     "Allemagne"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "06": {
-  "groupes": [
-   {
-    "id": "informatique-dell",
-    "groupe": "Dell",
-    "marques": [
-     "Dell",
-     "Alienware"
-    ],
-    "siege": "États-Unis (Round Rock)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "N°1 mondial du PC (XPS, Alienware gaming). [336]",
-    "sources": [
-     336
-    ],
-    "lieux_production": [
-     "USA",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "informatique-hp",
-    "groupe": "HP",
-    "marques": [
-     "HP",
-     "HP Enterprise",
-     "OMEN"
-    ],
-    "siege": "États-Unis (Palo Alto)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Leader mondial PC et imprimantes (Spectre, Omen). [336]",
-    "sources": [
-     336
-    ],
-    "lieux_production": [
-     "USA",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "informatique-asus",
-    "groupe": "Asus",
-    "marques": [
-     "Asus",
-     "ROG"
-    ],
-    "siege": "Taïwan (Taipei)",
-    "siege_pays": "TW",
-    "statut": "rang2",
-    "sous_categorie": "",
-    "commentaire": "Leader taïwanais du PC et du gaming (ROG, Zenbook). [336]",
-    "sources": [
-     336
-    ],
-    "lieux_production": [
-     "Taïwan",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "informatique-huawei",
-    "groupe": "Huawei",
-    "marques": [
-     "Huawei",
-     "Honor"
-    ],
-    "siege": "Chine (Shenzhen)",
-    "siege_pays": "CN",
-    "statut": "a_ecarter",
-    "sous_categorie": "",
-    "commentaire": "Géant chinois des télécoms et smartphones (Mate, Pura). [336]",
-    "sources": [
-     336
-    ],
-    "lieux_production": [
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "informatique-xiaomi",
-    "groupe": "Xiaomi",
-    "marques": [
-     "Xiaomi",
-     "Redmi",
-     "POCO"
-    ],
-    "siege": "Chine (Pékin)",
-    "siege_pays": "CN",
-    "statut": "a_ecarter",
-    "sous_categorie": "",
-    "commentaire": "N°2 mondial du smartphone, écosystème connecté. [336]",
-    "sources": [
-     336
-    ],
-    "lieux_production": [
-     "Chine",
-     "Inde"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "informatique-hmd-nokia",
-    "groupe": "HMD Global (Nokia)",
-    "marques": [
-     "Nokia"
-    ],
-    "siege": "Finlande (Espoo)",
-    "siege_pays": "FI",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Licence Nokia par HMD, smartphones sobres. [336]",
-    "sources": [
-     336
-    ],
-    "lieux_production": [
-     "Finlande",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "informatique-logitech",
-    "groupe": "Logitech",
-    "marques": [
-     "Logitech",
-     "Logitech G"
-    ],
-    "siege": "Suisse (Lausanne) / États-Unis",
-    "siege_pays": "CH",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Leader des périphériques (souris, claviers, webcam, gaming). [336]",
-    "sources": [
-     336
-    ],
-    "lieux_production": [
-     "Suisse",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "informatique-bose",
-    "groupe": "Bose",
-    "marques": [
-     "Bose"
-    ],
-    "siege": "États-Unis (Framingham)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Référence du casque à réduction de bruit (QuietComfort, Home Speaker). [336]",
-    "sources": [
-     336
-    ],
-    "lieux_production": [
-     "USA",
-     "Mexique"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "informatique-microsoft",
-    "groupe": "Microsoft",
-    "marques": [
-     "Microsoft",
-     "Surface",
-     "Xbox"
-    ],
-    "siege": "États-Unis (Redmond)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Éditeur de Windows, Office, Azure, Surface, Xbox. [336]",
-    "sources": [
-     336
-    ],
-    "lieux_production": [
-     "USA",
-     "Irlande"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "07": {
-  "groupes": [
-   {
-    "id": "logiciels-sap",
-    "groupe": "SAP",
-    "marques": [
-     "SAP"
-    ],
-    "siege": "Allemagne (Walldorf)",
-    "siege_pays": "DE",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Leader mondial des ERP. [337]",
-    "sources": [
-     337
-    ],
-    "lieux_production": [
-     "Allemagne"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "logiciels-dassault",
-    "groupe": "Dassault Systèmes",
-    "marques": [
-     "Dassault Systèmes",
-     "SolidWorks",
-     "Catia"
-    ],
-    "siege": "France (Vélizy)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Leader des logiciels de CAO/PLM (Catia, SolidWorks). [337]",
-    "sources": [
-     337
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "logiciels-ovhcloud",
-    "groupe": "OVHcloud",
-    "marques": [
-     "OVHcloud"
-    ],
-    "siege": "France (Roubaix)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Leader européen du cloud, hébergeur français. [337]",
-    "sources": [
-     337
-    ],
-    "lieux_production": [
-     "France",
-     "Pologne"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "logiciels-capgemini",
-    "groupe": "Capgemini",
-    "marques": [
-     "Capgemini"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "ESN française, conseil et intégration. [337]",
-    "sources": [
-     337
-    ],
-    "lieux_production": [
-     "France",
-     "Inde"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "logiciels-adobe",
-    "groupe": "Adobe",
-    "marques": [
-     "Adobe",
-     "Photoshop",
-     "Acrobat"
-    ],
-    "siege": "États-Unis (San José)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Suite créative (Photoshop, Premiere, Acrobat). [337]",
-    "sources": [
-     337
-    ],
-    "lieux_production": [
-     "USA",
-     "Irlande"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "logiciels-salesforce",
-    "groupe": "Salesforce",
-    "marques": [
-     "Salesforce"
-    ],
-    "siege": "États-Unis (San Francisco)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Leader mondial du CRM cloud. [337]",
-    "sources": [
-     337
-    ],
-    "lieux_production": [
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "logiciels-oracle",
-    "groupe": "Oracle",
-    "marques": [
-     "Oracle"
-    ],
-    "siege": "États-Unis (Austin)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Bases de données et cloud. [337]",
-    "sources": [
-     337
-    ],
-    "lieux_production": [
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "logiciels-ibm",
-    "groupe": "IBM",
-    "marques": [
-     "IBM",
-     "Red Hat"
-    ],
-    "siege": "États-Unis (Armonk)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Cloud hybride (Red Hat), conseil. [337]",
-    "sources": [
-     337
-    ],
-    "lieux_production": [
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "08": {
-  "groupes": [
-   {
-    "id": "alimentation-mondelez",
-    "groupe": "Mondelez",
-    "marques": [
-     "Mondelez",
-     "Milka",
-     "Côte d'Or",
-     "LU",
-     "Oreo",
-     "Belvita"
-    ],
-    "siege": "États-Unis (Chicago)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "N°2 mondial du snacking (Milka, Côte d'Or, LU, Oreo). [338, 351]",
-    "sources": [
-     338,
-     351
-    ],
-    "lieux_production": [
-     "USA",
-     "Europe"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-kelloggs",
-    "groupe": "Kellogg's",
-    "marques": [
-     "Kellogg's",
-     "Pringles",
-     "Special K"
-    ],
-    "siege": "États-Unis (Battle Creek)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Céréales et Pringles. [338, 351]",
-    "sources": [
-     338,
-     351
-    ],
-    "lieux_production": [
-     "USA",
-     "Europe"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-general-mills",
-    "groupe": "General Mills",
-    "marques": [
-     "General Mills",
-     "Cheerios",
-     "Häagen-Dazs"
-    ],
-    "siege": "États-Unis (Minneapolis)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Céréales et glaces Häagen-Dazs. [338, 351]",
-    "sources": [
-     338,
-     351
-    ],
-    "lieux_production": [
-     "USA",
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-kraftheinz",
-    "groupe": "Kraft Heinz",
-    "marques": [
-     "Kraft",
-     "Heinz"
-    ],
-    "siege": "États-Unis (Chicago)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Ketchup Heinz, sauces. [338, 351]",
-    "sources": [
-     338,
-     351
-    ],
-    "lieux_production": [
-     "USA",
-     "Europe"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-heineken",
-    "groupe": "Heineken",
-    "marques": [
-     "Heineken",
-     "Amstel",
-     "Kronenbourg"
-    ],
-    "siege": "Pays-Bas (Amsterdam)",
-    "siege_pays": "NL",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "N°2 mondial de la bière (Heineken, Amstel). [338, 351]",
-    "sources": [
-     338,
-     351
-    ],
-    "lieux_production": [
-     "Pays-Bas",
-     "Europe"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-carlsberg",
-    "groupe": "Carlsberg",
-    "marques": [
-     "Carlsberg",
-     "Tuborg",
-     "Kronenbourg"
-    ],
-    "siege": "Danemark (Copenhague)",
-    "siege_pays": "DK",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Brasserie danoise (Carlsberg, Tuborg). [338, 351]",
-    "sources": [
-     338,
-     351
-    ],
-    "lieux_production": [
-     "Danemark",
-     "Europe"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-ab-inbev",
-    "groupe": "AB InBev",
-    "marques": [
-     "AB InBev",
-     "Stella Artois",
-     "Leffe",
-     "Budweiser"
-    ],
-    "siege": "Belgique (Louvain)",
-    "siege_pays": "BE",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "N°1 mondial de la bière (Stella Artois, Leffe, Corona). [338, 351]",
-    "sources": [
-     338,
-     351
-    ],
-    "lieux_production": [
-     "Belgique",
-     "Monde"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-lindt",
-    "groupe": "Lindt",
-    "marques": [
-     "Lindt",
-     "Sprüngli"
-    ],
-    "siege": "Suisse (Kilchberg)",
-    "siege_pays": "CH",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Chocolatier suisse (Lindt, Sprüngli). [338, 351]",
-    "sources": [
-     338,
-     351
-    ],
-    "lieux_production": [
-     "Suisse",
-     "Allemagne",
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-ritter-sport",
-    "groupe": "Ritter Sport",
-    "marques": [
-     "Ritter Sport"
-    ],
-    "siege": "Allemagne (Waldenbuch)",
-    "siege_pays": "DE",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Chocolat carré allemand familial. [338, 351]",
-    "sources": [
-     338,
-     351
-    ],
-    "lieux_production": [
-     "Allemagne"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-findus",
-    "groupe": "Findus (Nomad Foods)",
-    "marques": [
-     "Findus",
-     "Iglo"
-    ],
-    "siege": "Royaume-Uni (Londres)",
-    "siege_pays": "GB",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Leader européen des surgelés (Findus, Iglo). [338, 351]",
-    "sources": [
-     338,
-     351
-    ],
-    "lieux_production": [
-     "France",
-     "Europe"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-florette",
-    "groupe": "Florette",
-    "marques": [
-     "Florette"
-    ],
-    "siege": "France (Lessay)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Leader français de la salade en sachet. [338, 351]",
-    "sources": [
-     338,
-     351
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-herta",
-    "groupe": "Herta",
-    "marques": [
-     "Herta"
-    ],
-    "siege": "France (Noisy-le-Grand)",
-    "siege_pays": "FR",
-    "statut": "vigilance",
-    "sous_categorie": "",
-    "commentaire": "Charcuterie/traiteur, propriété du groupe coopératif... (vérifier actionnariat). [338, 351]",
-    "sources": [
-     338,
-     351
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "09": {
-  "groupes": [
-   {
-    "id": "hygiene-johnson-johnson",
-    "groupe": "Johnson & Johnson",
-    "marques": [
-     "J&J",
-     "Band-Aid",
-     "Listerine",
-     "Neutrogena"
-    ],
-    "siege": "États-Unis (New Brunswick)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Géant américain de la santé grand public (Kenvue pour les soins). [339]",
-    "sources": [
-     339
-    ],
-    "lieux_production": [
-     "USA",
-     "Europe"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "09b": {
-  "groupes": [
-   {
-    "id": "beaute-puig",
-    "groupe": "Puig",
-    "marques": [
-     "Puig",
-     "Carolina Herrera",
-     "Paco Rabanne",
-     "Dries Van Noten",
-     "Jean Paul Gaultier"
-    ],
-    "siege": "Espagne (Barcelone)",
-    "siege_pays": "ES",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Groupe familial espagnol de parfums et mode. [339]",
-    "sources": [
-     339
-    ],
-    "lieux_production": [
-     "Espagne",
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "beaute-estee-lauder",
-    "groupe": "Estée Lauder",
-    "marques": [
-     "Estée Lauder",
-     "MAC",
-     "Clinique",
-     "La Mer"
-    ],
-    "siege": "États-Unis (New York)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Leader américain de la beauté de prestige. [339]",
-    "sources": [
-     339
-    ],
-    "lieux_production": [
-     "USA",
-     "Europe"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "beaute-coty",
-    "groupe": "Coty",
-    "marques": [
-     "Coty",
-     "Burberry Beauty",
-     "Gucci Beauty",
-     "Kylie"
-    ],
-    "siege": "États-Unis (New York)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "Parfums",
-    "commentaire": "Parfumeur américain (licences Burberry, Gucci). [339]",
-    "sources": [
-     339
-    ],
-    "lieux_production": [
-     "USA",
-     "Europe"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
  "10": {
   "groupes": [
    {
@@ -3619,6 +2245,1444 @@
     ],
     "lieux_production": [
      "USA"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "01": {
+  "groupes": [
+   {
+    "id": "automobile-porsche",
+    "groupe": "Porsche",
+    "marques": [
+     "Porsche"
+    ],
+    "siege": "Allemagne (Stuttgart)",
+    "siege_pays": "DE",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Marque de sport allemande, filiale de Volkswagen. 911 icône. [331]",
+    "sources": [
+     331
+    ],
+    "lieux_production": [
+     "Allemagne"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   },
+   {
+    "id": "automobile-ferrari",
+    "groupe": "Ferrari",
+    "marques": [
+     "Ferrari"
+    ],
+    "siege": "Italie (Maranello)",
+    "siege_pays": "IT",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Constructor italien de supercars, filiale d'Exor. [331]",
+    "sources": [
+     331
+    ],
+    "lieux_production": [
+     "Italie"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   },
+   {
+    "id": "automobile-lamborghini",
+    "groupe": "Lamborghini",
+    "marques": [
+     "Lamborghini",
+     "Audi",
+     "Ducati"
+    ],
+    "siege": "Italie (Sant'Agata)",
+    "siege_pays": "IT",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Filiale d'Audi (groupe VW). Urus, Huracán. [331]",
+    "sources": [
+     331
+    ],
+    "lieux_production": [
+     "Italie"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   },
+   {
+    "id": "automobile-maserati",
+    "groupe": "Maserati",
+    "marques": [
+     "Maserati"
+    ],
+    "siege": "Italie (Modène)",
+    "siege_pays": "IT",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Marque du Trident, filiale de Stellantis. [331]",
+    "sources": [
+     331
+    ],
+    "lieux_production": [
+     "Italie"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   },
+   {
+    "id": "automobile-alfa-romeo",
+    "groupe": "Alfa Romeo",
+    "marques": [
+     "Alfa Romeo"
+    ],
+    "siege": "Italie (Turin)",
+    "siege_pays": "IT",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Filiale de Stellantis, icône italienne (Giulia, Stelvio). [331]",
+    "sources": [
+     331
+    ],
+    "lieux_production": [
+     "Italie",
+     "Pologne"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   },
+   {
+    "id": "automobile-nio",
+    "groupe": "NIO",
+    "marques": [
+     "NIO"
+    ],
+    "siege": "Chine (Shanghai)",
+    "siege_pays": "CN",
+    "statut": "a_ecarter",
+    "sous_categorie": "",
+    "commentaire": "Leader chinois du VE premium, batteries échangeables. [331]",
+    "sources": [
+     331
+    ],
+    "lieux_production": [
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   },
+   {
+    "id": "automobile-xpeng",
+    "groupe": "XPeng",
+    "marques": [
+     "XPeng"
+    ],
+    "siege": "Chine (Guangzhou)",
+    "siege_pays": "CN",
+    "statut": "a_ecarter",
+    "sous_categorie": "",
+    "commentaire": "Constructeur chinois de VE intelligents. [331]",
+    "sources": [
+     331
+    ],
+    "lieux_production": [
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   },
+   {
+    "id": "automobile-geely",
+    "groupe": "Geely",
+    "marques": [
+     "Geely",
+     "Volvo",
+     "Polestar",
+     "Zeekr",
+     "Lotus"
+    ],
+    "siege": "Chine (Hangzhou)",
+    "siege_pays": "CN",
+    "statut": "a_ecarter",
+    "sous_categorie": "",
+    "commentaire": "Groupe chinois propriétaire de Volvo, Polestar, Lotus. [331]",
+    "sources": [
+     331
+    ],
+    "lieux_production": [
+     "Chine",
+     "Suède"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   }
+  ]
+ },
+ "02": {
+  "groupes": [
+   {
+    "id": "motos-sherco",
+    "groupe": "Sherco",
+    "marques": [
+     "Sherco"
+    ],
+    "siege": "France (Nîmes)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Spécialiste français de motos trial et enduro. [332]",
+    "sources": [
+     332
+    ],
+    "lieux_production": [
+     "France",
+     "Espagne"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "motos-scorpa",
+    "groupe": "Scorpa",
+    "marques": [
+     "Scorpa"
+    ],
+    "siege": "France (Alès)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Marque française de motos trial. [332]",
+    "sources": [
+     332
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "motos-beta",
+    "groupe": "Beta",
+    "marques": [
+     "Beta"
+    ],
+    "siege": "Italie (Florence)",
+    "siege_pays": "IT",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Fabricant italien de motos tout-terrain. [332]",
+    "sources": [
+     332
+    ],
+    "lieux_production": [
+     "Italie"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "motos-rieju",
+    "groupe": "Rieju",
+    "marques": [
+     "Rieju"
+    ],
+    "siege": "Espagne (Figueres)",
+    "siege_pays": "ES",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Fabricant espagnol de petites cylindrées et off-road. [332]",
+    "sources": [
+     332
+    ],
+    "lieux_production": [
+     "Espagne"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "motos-cake",
+    "groupe": "Cake",
+    "marques": [
+     "Cake"
+    ],
+    "siege": "Suède (Stockholm)",
+    "siege_pays": "SE",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Motos et scooters électriques design scandinave. [332]",
+    "sources": [
+     332
+    ],
+    "lieux_production": [
+     "Suède",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "motos-zero",
+    "groupe": "Zero Motorcycles",
+    "marques": [
+     "Zero"
+    ],
+    "siege": "États-Unis (Santa Cruz)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Pionnier américain de la moto électrique. [332]",
+    "sources": [
+     332
+    ],
+    "lieux_production": [
+     "USA",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "motos-cfmoto",
+    "groupe": "CFMoto",
+    "marques": [
+     "CFMoto",
+     "Zontes",
+     "Voge"
+    ],
+    "siege": "Chine (Hangzhou)",
+    "siege_pays": "CN",
+    "statut": "a_ecarter",
+    "sous_categorie": "",
+    "commentaire": "Leader chinois des motos de moyenne cylindrée. [332]",
+    "sources": [
+     332
+    ],
+    "lieux_production": [
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "03": {
+  "groupes": [
+   {
+    "id": "pneumatiques-bridgestone",
+    "groupe": "Bridgestone",
+    "marques": [
+     "Bridgestone"
+    ],
+    "siege": "Japon (Tokyo)",
+    "siege_pays": "JP",
+    "statut": "rang2",
+    "sous_categorie": "",
+    "commentaire": "N°2 mondial du pneu. [333]",
+    "sources": [
+     333
+    ],
+    "lieux_production": [
+     "Japon",
+     "Thaïlande"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "pneumatiques-goodyear",
+    "groupe": "Goodyear",
+    "marques": [
+     "Goodyear",
+     "Dunlop"
+    ],
+    "siege": "États-Unis (Akron)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Géant américain du pneu (Dunlop Europe). [333]",
+    "sources": [
+     333
+    ],
+    "lieux_production": [
+     "USA",
+     "Europe"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "pneumatiques-falken",
+    "groupe": "Falken",
+    "marques": [
+     "Falken"
+    ],
+    "siege": "Japon (Sumitomo)",
+    "siege_pays": "JP",
+    "statut": "rang2",
+    "sous_categorie": "",
+    "commentaire": "Marque du groupe Sumitomo Rubber. [333]",
+    "sources": [
+     333
+    ],
+    "lieux_production": [
+     "Japon"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "pneumatiques-giti",
+    "groupe": "Giti Tire",
+    "marques": [
+     "Giti",
+     "Linglong"
+    ],
+    "siege": "Chine (Shanghai)",
+    "siege_pays": "CN",
+    "statut": "a_ecarter",
+    "sous_categorie": "",
+    "commentaire": "Fabricant chinois de pneus budget. [333]",
+    "sources": [
+     333
+    ],
+    "lieux_production": [
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "04": {
+  "groupes": [
+   {
+    "id": "electromenager-whirlpool",
+    "groupe": "Whirlpool",
+    "marques": [
+     "Whirlpool",
+     "KitchenAid",
+     "Maytag"
+    ],
+    "siege": "États-Unis (Benton Harbor)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Leader américain de l'électroménager (KitchenAid). [334]",
+    "sources": [
+     334
+    ],
+    "lieux_production": [
+     "USA",
+     "Europe"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "electromenager-samsung",
+    "groupe": "Samsung Electronics",
+    "marques": [
+     "Samsung"
+    ],
+    "siege": "Corée du Sud (Suwon)",
+    "siege_pays": "KR",
+    "statut": "rang2",
+    "sous_categorie": "",
+    "commentaire": "Géant coréen, aussi TV et smartphones (Beside, Bespoke). [334]",
+    "sources": [
+     334
+    ],
+    "lieux_production": [
+     "Corée du Sud",
+     "Vietnam"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "electromenager-mitsubishi-electric",
+    "groupe": "Mitsubishi Electric",
+    "marques": [
+     "Mitsubishi Electric"
+    ],
+    "siege": "Japon (Tokyo)",
+    "siege_pays": "JP",
+    "statut": "rang2",
+    "sous_categorie": "",
+    "commentaire": "Climatisation et électroménager. [334]",
+    "sources": [
+     334
+    ],
+    "lieux_production": [
+     "Japon",
+     "Thaïlande"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "electromenager-daikin",
+    "groupe": "Daikin",
+    "marques": [
+     "Daikin"
+    ],
+    "siege": "Japon (Osaka)",
+    "siege_pays": "JP",
+    "statut": "rang2",
+    "sous_categorie": "",
+    "commentaire": "Leader mondial de la climatisation et pompe à chaleur. [334]",
+    "sources": [
+     334
+    ],
+    "lieux_production": [
+     "Japon",
+     "Thaïlande",
+     "Belgique"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "electromenager-sharp",
+    "groupe": "Sharp",
+    "marques": [
+     "Sharp"
+    ],
+    "siege": "Japon (Osaka)",
+    "siege_pays": "JP",
+    "statut": "vigilance",
+    "sous_categorie": "",
+    "commentaire": "Propriété du taïwanais Foxconn (Hon Hai). [334]",
+    "sources": [
+     334
+    ],
+    "lieux_production": [
+     "Japon",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "electromenager-midea",
+    "groupe": "Midea",
+    "marques": [
+     "Midea",
+     "Toshiba (licence)"
+    ],
+    "siege": "Chine (Foshan)",
+    "siege_pays": "CN",
+    "statut": "a_ecarter",
+    "sous_categorie": "",
+    "commentaire": "N°1 mondial des climatiseurs et petit électroménager. [334]",
+    "sources": [
+     334
+    ],
+    "lieux_production": [
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "electromenager-vestel",
+    "groupe": "Vestel",
+    "marques": [
+     "Vestel",
+     "Grundig (licence)"
+    ],
+    "siege": "Turquie (Manisa)",
+    "siege_pays": "TR",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Premier fabricant européen de TV (OEM). [334]",
+    "sources": [
+     334
+    ],
+    "lieux_production": [
+     "Turquie"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "05": {
+  "groupes": [
+   {
+    "id": "televiseurs-bang-olufsen",
+    "groupe": "Bang & Olufsen",
+    "marques": [
+     "Bang & Olufsen",
+     "Beoplay"
+    ],
+    "siege": "Danemark (Struer)",
+    "siege_pays": "DK",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Marque danoise de TV et audio design (BeoVision, Beosound). [335]",
+    "sources": [
+     335
+    ],
+    "lieux_production": [
+     "Danemark",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "televiseurs-metz",
+    "groupe": "Metz",
+    "marques": [
+     "Metz",
+     "Nordmende"
+    ],
+    "siege": "Allemagne (Zirndorf)",
+    "siege_pays": "DE",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Marque allemande historique de TV, propriété de TCL depuis 2020 (licence). [335]",
+    "sources": [
+     335
+    ],
+    "lieux_production": [
+     "Allemagne"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "06": {
+  "groupes": [
+   {
+    "id": "informatique-dell",
+    "groupe": "Dell",
+    "marques": [
+     "Dell",
+     "Alienware"
+    ],
+    "siege": "États-Unis (Round Rock)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "N°1 mondial du PC (XPS, Alienware gaming). [336]",
+    "sources": [
+     336
+    ],
+    "lieux_production": [
+     "USA",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "informatique-hp",
+    "groupe": "HP",
+    "marques": [
+     "HP",
+     "HP Enterprise",
+     "OMEN"
+    ],
+    "siege": "États-Unis (Palo Alto)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Leader mondial PC et imprimantes (Spectre, Omen). [336]",
+    "sources": [
+     336
+    ],
+    "lieux_production": [
+     "USA",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "informatique-asus",
+    "groupe": "Asus",
+    "marques": [
+     "Asus",
+     "ROG"
+    ],
+    "siege": "Taïwan (Taipei)",
+    "siege_pays": "TW",
+    "statut": "rang2",
+    "sous_categorie": "",
+    "commentaire": "Leader taïwanais du PC et du gaming (ROG, Zenbook). [336]",
+    "sources": [
+     336
+    ],
+    "lieux_production": [
+     "Taïwan",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "informatique-huawei",
+    "groupe": "Huawei",
+    "marques": [
+     "Huawei",
+     "Honor"
+    ],
+    "siege": "Chine (Shenzhen)",
+    "siege_pays": "CN",
+    "statut": "a_ecarter",
+    "sous_categorie": "",
+    "commentaire": "Géant chinois des télécoms et smartphones (Mate, Pura). [336]",
+    "sources": [
+     336
+    ],
+    "lieux_production": [
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "informatique-xiaomi",
+    "groupe": "Xiaomi",
+    "marques": [
+     "Xiaomi",
+     "Redmi",
+     "POCO"
+    ],
+    "siege": "Chine (Pékin)",
+    "siege_pays": "CN",
+    "statut": "a_ecarter",
+    "sous_categorie": "",
+    "commentaire": "N°2 mondial du smartphone, écosystème connecté. [336]",
+    "sources": [
+     336
+    ],
+    "lieux_production": [
+     "Chine",
+     "Inde"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "informatique-hmd-nokia",
+    "groupe": "HMD Global (Nokia)",
+    "marques": [
+     "Nokia"
+    ],
+    "siege": "Finlande (Espoo)",
+    "siege_pays": "FI",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Licence Nokia par HMD, smartphones sobres. [336]",
+    "sources": [
+     336
+    ],
+    "lieux_production": [
+     "Finlande",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "informatique-logitech",
+    "groupe": "Logitech",
+    "marques": [
+     "Logitech",
+     "Logitech G"
+    ],
+    "siege": "Suisse (Lausanne) / États-Unis",
+    "siege_pays": "CH",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Leader des périphériques (souris, claviers, webcam, gaming). [336]",
+    "sources": [
+     336
+    ],
+    "lieux_production": [
+     "Suisse",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "informatique-bose",
+    "groupe": "Bose",
+    "marques": [
+     "Bose"
+    ],
+    "siege": "États-Unis (Framingham)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Référence du casque à réduction de bruit (QuietComfort, Home Speaker). [336]",
+    "sources": [
+     336
+    ],
+    "lieux_production": [
+     "USA",
+     "Mexique"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "informatique-microsoft",
+    "groupe": "Microsoft",
+    "marques": [
+     "Microsoft",
+     "Surface",
+     "Xbox"
+    ],
+    "siege": "États-Unis (Redmond)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Éditeur de Windows, Office, Azure, Surface, Xbox. [336]",
+    "sources": [
+     336
+    ],
+    "lieux_production": [
+     "USA",
+     "Irlande"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "07": {
+  "groupes": [
+   {
+    "id": "logiciels-sap",
+    "groupe": "SAP",
+    "marques": [
+     "SAP"
+    ],
+    "siege": "Allemagne (Walldorf)",
+    "siege_pays": "DE",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Leader mondial des ERP. [337]",
+    "sources": [
+     337
+    ],
+    "lieux_production": [
+     "Allemagne"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "logiciels-dassault",
+    "groupe": "Dassault Systèmes",
+    "marques": [
+     "Dassault Systèmes",
+     "SolidWorks",
+     "Catia"
+    ],
+    "siege": "France (Vélizy)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Leader des logiciels de CAO/PLM (Catia, SolidWorks). [337]",
+    "sources": [
+     337
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "logiciels-ovhcloud",
+    "groupe": "OVHcloud",
+    "marques": [
+     "OVHcloud"
+    ],
+    "siege": "France (Roubaix)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Leader européen du cloud, hébergeur français. [337]",
+    "sources": [
+     337
+    ],
+    "lieux_production": [
+     "France",
+     "Pologne"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "logiciels-capgemini",
+    "groupe": "Capgemini",
+    "marques": [
+     "Capgemini"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "ESN française, conseil et intégration. [337]",
+    "sources": [
+     337
+    ],
+    "lieux_production": [
+     "France",
+     "Inde"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "logiciels-adobe",
+    "groupe": "Adobe",
+    "marques": [
+     "Adobe",
+     "Photoshop",
+     "Acrobat"
+    ],
+    "siege": "États-Unis (San José)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Suite créative (Photoshop, Premiere, Acrobat). [337]",
+    "sources": [
+     337
+    ],
+    "lieux_production": [
+     "USA",
+     "Irlande"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "logiciels-salesforce",
+    "groupe": "Salesforce",
+    "marques": [
+     "Salesforce"
+    ],
+    "siege": "États-Unis (San Francisco)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Leader mondial du CRM cloud. [337]",
+    "sources": [
+     337
+    ],
+    "lieux_production": [
+     "USA"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "logiciels-oracle",
+    "groupe": "Oracle",
+    "marques": [
+     "Oracle"
+    ],
+    "siege": "États-Unis (Austin)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Bases de données et cloud. [337]",
+    "sources": [
+     337
+    ],
+    "lieux_production": [
+     "USA"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "logiciels-ibm",
+    "groupe": "IBM",
+    "marques": [
+     "IBM",
+     "Red Hat"
+    ],
+    "siege": "États-Unis (Armonk)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Cloud hybride (Red Hat), conseil. [337]",
+    "sources": [
+     337
+    ],
+    "lieux_production": [
+     "USA"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "08": {
+  "groupes": [
+   {
+    "id": "alimentation-mondelez",
+    "groupe": "Mondelez",
+    "marques": [
+     "Mondelez",
+     "Milka",
+     "Côte d'Or",
+     "LU",
+     "Oreo",
+     "Belvita"
+    ],
+    "siege": "États-Unis (Chicago)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "N°2 mondial du snacking (Milka, Côte d'Or, LU, Oreo). [338, 351]",
+    "sources": [
+     338,
+     351
+    ],
+    "lieux_production": [
+     "USA",
+     "Europe"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-kelloggs",
+    "groupe": "Kellogg's",
+    "marques": [
+     "Kellogg's",
+     "Pringles",
+     "Special K"
+    ],
+    "siege": "États-Unis (Battle Creek)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Céréales et Pringles. [338, 351]",
+    "sources": [
+     338,
+     351
+    ],
+    "lieux_production": [
+     "USA",
+     "Europe"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-general-mills",
+    "groupe": "General Mills",
+    "marques": [
+     "General Mills",
+     "Cheerios",
+     "Häagen-Dazs"
+    ],
+    "siege": "États-Unis (Minneapolis)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Céréales et glaces Häagen-Dazs. [338, 351]",
+    "sources": [
+     338,
+     351
+    ],
+    "lieux_production": [
+     "USA",
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-kraftheinz",
+    "groupe": "Kraft Heinz",
+    "marques": [
+     "Kraft",
+     "Heinz"
+    ],
+    "siege": "États-Unis (Chicago)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Ketchup Heinz, sauces. [338, 351]",
+    "sources": [
+     338,
+     351
+    ],
+    "lieux_production": [
+     "USA",
+     "Europe"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-heineken",
+    "groupe": "Heineken",
+    "marques": [
+     "Heineken",
+     "Amstel",
+     "Kronenbourg"
+    ],
+    "siege": "Pays-Bas (Amsterdam)",
+    "siege_pays": "NL",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "N°2 mondial de la bière (Heineken, Amstel). [338, 351]",
+    "sources": [
+     338,
+     351
+    ],
+    "lieux_production": [
+     "Pays-Bas",
+     "Europe"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-carlsberg",
+    "groupe": "Carlsberg",
+    "marques": [
+     "Carlsberg",
+     "Tuborg",
+     "Kronenbourg"
+    ],
+    "siege": "Danemark (Copenhague)",
+    "siege_pays": "DK",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Brasserie danoise (Carlsberg, Tuborg). [338, 351]",
+    "sources": [
+     338,
+     351
+    ],
+    "lieux_production": [
+     "Danemark",
+     "Europe"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-ab-inbev",
+    "groupe": "AB InBev",
+    "marques": [
+     "AB InBev",
+     "Stella Artois",
+     "Leffe",
+     "Budweiser"
+    ],
+    "siege": "Belgique (Louvain)",
+    "siege_pays": "BE",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "N°1 mondial de la bière (Stella Artois, Leffe, Corona). [338, 351]",
+    "sources": [
+     338,
+     351
+    ],
+    "lieux_production": [
+     "Belgique",
+     "Monde"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-lindt",
+    "groupe": "Lindt",
+    "marques": [
+     "Lindt",
+     "Sprüngli"
+    ],
+    "siege": "Suisse (Kilchberg)",
+    "siege_pays": "CH",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Chocolatier suisse (Lindt, Sprüngli). [338, 351]",
+    "sources": [
+     338,
+     351
+    ],
+    "lieux_production": [
+     "Suisse",
+     "Allemagne",
+     "USA"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-ritter-sport",
+    "groupe": "Ritter Sport",
+    "marques": [
+     "Ritter Sport"
+    ],
+    "siege": "Allemagne (Waldenbuch)",
+    "siege_pays": "DE",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Chocolat carré allemand familial. [338, 351]",
+    "sources": [
+     338,
+     351
+    ],
+    "lieux_production": [
+     "Allemagne"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-findus",
+    "groupe": "Findus (Nomad Foods)",
+    "marques": [
+     "Findus",
+     "Iglo"
+    ],
+    "siege": "Royaume-Uni (Londres)",
+    "siege_pays": "GB",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Leader européen des surgelés (Findus, Iglo). [338, 351]",
+    "sources": [
+     338,
+     351
+    ],
+    "lieux_production": [
+     "France",
+     "Europe"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-florette",
+    "groupe": "Florette",
+    "marques": [
+     "Florette"
+    ],
+    "siege": "France (Lessay)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Leader français de la salade en sachet. [338, 351]",
+    "sources": [
+     338,
+     351
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-herta",
+    "groupe": "Herta",
+    "marques": [
+     "Herta"
+    ],
+    "siege": "France (Noisy-le-Grand)",
+    "siege_pays": "FR",
+    "statut": "vigilance",
+    "sous_categorie": "",
+    "commentaire": "Charcuterie/traiteur, propriété du groupe coopératif... (vérifier actionnariat). [338, 351]",
+    "sources": [
+     338,
+     351
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "09": {
+  "groupes": [
+   {
+    "id": "hygiene-johnson-johnson",
+    "groupe": "Johnson & Johnson",
+    "marques": [
+     "J&J",
+     "Band-Aid",
+     "Listerine",
+     "Neutrogena"
+    ],
+    "siege": "États-Unis (New Brunswick)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Géant américain de la santé grand public (Kenvue pour les soins). [339]",
+    "sources": [
+     339
+    ],
+    "lieux_production": [
+     "USA",
+     "Europe"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "09b": {
+  "groupes": [
+   {
+    "id": "beaute-puig",
+    "groupe": "Puig",
+    "marques": [
+     "Puig",
+     "Carolina Herrera",
+     "Paco Rabanne",
+     "Dries Van Noten",
+     "Jean Paul Gaultier"
+    ],
+    "siege": "Espagne (Barcelone)",
+    "siege_pays": "ES",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Groupe familial espagnol de parfums et mode. [339]",
+    "sources": [
+     339
+    ],
+    "lieux_production": [
+     "Espagne",
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "beaute-estee-lauder",
+    "groupe": "Estée Lauder",
+    "marques": [
+     "Estée Lauder",
+     "MAC",
+     "Clinique",
+     "La Mer"
+    ],
+    "siege": "États-Unis (New York)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Leader américain de la beauté de prestige. [339]",
+    "sources": [
+     339
+    ],
+    "lieux_production": [
+     "USA",
+     "Europe"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "beaute-coty",
+    "groupe": "Coty",
+    "marques": [
+     "Coty",
+     "Burberry Beauty",
+     "Gucci Beauty",
+     "Kylie"
+    ],
+    "siege": "États-Unis (New York)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "Parfums",
+    "commentaire": "Parfumeur américain (licences Burberry, Gucci). [339]",
+    "sources": [
+     339
+    ],
+    "lieux_production": [
+     "USA",
+     "Europe"
     ],
     "certifications": [],
     "produits": []
