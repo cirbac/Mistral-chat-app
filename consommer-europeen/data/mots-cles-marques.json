@@ -3561,21 +3561,51 @@
   "zéro déchet"
  ],
  "automobile-mitsubishi": [
-  "mitsubishi"
+  "mitsubishi",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "automobile-rivian": [
-  "rivian"
+  "rivian",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "automobile-lucid": [
-  "lucid air"
+  "lucid air",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "automobile-gwm": [
   "gwm",
   "ora",
-  "tank"
+  "tank",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "automobile-chery": [
-  "chery"
+  "chery",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "motos-honda-motor": [
   "honda"
@@ -4054,20 +4084,50 @@
  "automobile-fiat": [
   "abarth",
   "fiat",
-  "lancia"
+  "lancia",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "automobile-cupra": [
-  "cupra"
+  "cupra",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "automobile-skoda": [
-  "škoda"
+  "škoda",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "automobile-seat": [
-  "seat"
+  "seat",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "automobile-audi": [
   "audi",
-  "audi sport"
+  "audi sport",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "motos-gasgas": [
   "gasgas"

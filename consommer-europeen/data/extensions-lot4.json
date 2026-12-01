@@ -1,1354 +1,4 @@
 {
- "01": {
-  "groupes": [
-   {
-    "id": "automobile-mitsubishi",
-    "groupe": "Mitsubishi Motors",
-    "marques": [
-     "Mitsubishi"
-    ],
-    "siege": "Japon (Tokyo)",
-    "siege_pays": "JP",
-    "statut": "rang2",
-    "sous_categorie": "",
-    "commentaire": "Outlander, Pajero. Alliance Renault-Nissan. [259]",
-    "sources": [
-     259
-    ],
-    "lieux_production": [
-     "Japon",
-     "Thaïlande"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "automobile-rivian",
-    "groupe": "Rivian",
-    "marques": [
-     "Rivian"
-    ],
-    "siege": "États-Unis (Irvine)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "R1T, utilitaires électriques (partenariat Amazon). [259]",
-    "sources": [
-     259
-    ],
-    "lieux_production": [
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "automobile-lucid",
-    "groupe": "Lucid",
-    "marques": [
-     "Lucid Air"
-    ],
-    "siege": "États-Unis (Newark)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Lucid Air, autonomie record. [259]",
-    "sources": [
-     259
-    ],
-    "lieux_production": [
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "automobile-gwm",
-    "groupe": "Great Wall Motor",
-    "marques": [
-     "GWM",
-     "ORA",
-     "Tank"
-    ],
-    "siege": "Chine (Baoding)",
-    "siege_pays": "CN",
-    "statut": "a_ecarter",
-    "sous_categorie": "",
-    "commentaire": "Marque chinoise (ORA électrique). [259]",
-    "sources": [
-     259
-    ],
-    "lieux_production": [
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "automobile-chery",
-    "groupe": "Chery",
-    "marques": [
-     "Chery"
-    ],
-    "siege": "Chine (Wuhu)",
-    "siege_pays": "CN",
-    "statut": "a_ecarter",
-    "sous_categorie": "",
-    "commentaire": "Exportateur chinois n°1. [259]",
-    "sources": [
-     259
-    ],
-    "lieux_production": [
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "02": {
-  "groupes": [
-   {
-    "id": "motos-honda-motor",
-    "groupe": "Honda Motor",
-    "marques": [
-     "Honda"
-    ],
-    "siege": "Japon (Tokyo)",
-    "siege_pays": "JP",
-    "statut": "rang2",
-    "sous_categorie": "",
-    "commentaire": "N°1 mondial (CBR, PCX, Gold Wing). [260]",
-    "sources": [
-     260
-    ],
-    "lieux_production": [
-     "Japon",
-     "Thaïlande"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "motos-bajaj",
-    "groupe": "Bajaj Auto",
-    "marques": [
-     "Bajaj",
-     "Pulsar"
-    ],
-    "siege": "Inde (Pune)",
-    "siege_pays": "IN",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "N°1 indien, partenaire KTM. [260]",
-    "sources": [
-     260
-    ],
-    "lieux_production": [
-     "Inde"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "motos-indian",
-    "groupe": "Indian Motorcycle",
-    "marques": [
-     "Indian"
-    ],
-    "siege": "États-Unis (Stamford)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Chief, Scout (Polaris). [260]",
-    "sources": [
-     260
-    ],
-    "lieux_production": [
-     "USA",
-     "Inde"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "motos-bultaco",
-    "groupe": "Bultaco",
-    "marques": [
-     "Bultaco"
-    ],
-    "siege": "Espagne (Barcelone)",
-    "siege_pays": "ES",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Renaissance espagnole (Rapitan). [260]",
-    "sources": [
-     260
-    ],
-    "lieux_production": [
-     "Espagne"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "motos-montesa",
-    "groupe": "Montesa",
-    "marques": [
-     "Montesa"
-    ],
-    "siege": "Espagne (Barcelone)",
-    "siege_pays": "ES",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Filiale Honda Espagne. [260]",
-    "sources": [
-     260
-    ],
-    "lieux_production": [
-     "Espagne"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "03": {
-  "groupes": [
-   {
-    "id": "pneumatiques-vredestein",
-    "groupe": "Vredestein (Apollo)",
-    "marques": [
-     "Vredestein"
-    ],
-    "siege": "Pays-Bas (Enschede)",
-    "siege_pays": "NL",
-    "statut": "vigilance",
-    "sous_categorie": "",
-    "commentaire": "Marque néerlandaise, groupe indien Apollo. [261]",
-    "sources": [
-     261
-    ],
-    "lieux_production": [
-     "Pays-Bas",
-     "Inde"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "pneumatiques-apollo",
-    "groupe": "Apollo Tyres",
-    "marques": [
-     "Apollo",
-     "Vredestein"
-    ],
-    "siege": "Inde (Gurgaon)",
-    "siege_pays": "IN",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Fabricant indien présent en Europe. [261]",
-    "sources": [
-     261
-    ],
-    "lieux_production": [
-     "Inde",
-     "Europe"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "pneumatiques-mrf",
-    "groupe": "MRF",
-    "marques": [
-     "MRF"
-    ],
-    "siege": "Inde (Chennai)",
-    "siege_pays": "IN",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "N°1 indien du pneu. [261]",
-    "sources": [
-     261
-    ],
-    "lieux_production": [
-     "Inde"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "04": {
-  "groupes": [
-   {
-    "id": "electromenager-teka",
-    "groupe": "Teka",
-    "marques": [
-     "Teka",
-     "Balay",
-     "Constructa"
-    ],
-    "siege": "Espagne (Madrid)",
-    "siege_pays": "ES",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Groupe espagnol (Teka, Balay). [262]",
-    "sources": [
-     262
-    ],
-    "lieux_production": [
-     "Espagne",
-     "Turquie"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "electromenager-fagor",
-    "groupe": "Fagor (Mondragon)",
-    "marques": [
-     "Fagor",
-     "Edesa"
-    ],
-    "siege": "Espagne (Mondragon)",
-    "siege_pays": "ES",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Coopérative basque. [262]",
-    "sources": [
-     262
-    ],
-    "lieux_production": [
-     "Espagne"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "electromenager-fujitsu",
-    "groupe": "Fujitsu General",
-    "marques": [
-     "Fujitsu"
-    ],
-    "siege": "Japon (Kawasaki)",
-    "siege_pays": "JP",
-    "statut": "rang2",
-    "sous_categorie": "",
-    "commentaire": "Clim et pompes à chaleur. [262]",
-    "sources": [
-     262
-    ],
-    "lieux_production": [
-     "Japon",
-     "Thaïlande"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "electromenager-hitachi",
-    "groupe": "Hitachi",
-    "marques": [
-     "Hitachi"
-    ],
-    "siege": "Japon (Tokyo)",
-    "siege_pays": "JP",
-    "statut": "rang2",
-    "sous_categorie": "",
-    "commentaire": "Électroménager et clim. [262]",
-    "sources": [
-     262
-    ],
-    "lieux_production": [
-     "Japon"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "05": {
-  "groupes": [
-   {
-    "id": "televiseurs-skyworth",
-    "groupe": "Skyworth",
-    "marques": [
-     "Skyworth"
-    ],
-    "siege": "Chine (Shenzhen)",
-    "siege_pays": "CN",
-    "statut": "a_ecarter",
-    "sous_categorie": "",
-    "commentaire": "Fabricant chinois de TV (OEM). [263]",
-    "sources": [
-     263
-    ],
-    "lieux_production": [
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "televiseurs-konka",
-    "groupe": "Konka",
-    "marques": [
-     "Konka"
-    ],
-    "siege": "Chine (Shenzhen)",
-    "siege_pays": "CN",
-    "statut": "a_ecarter",
-    "sous_categorie": "",
-    "commentaire": "Fabricant chinois de TV. [263]",
-    "sources": [
-     263
-    ],
-    "lieux_production": [
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "06": {
-  "groupes": [
-   {
-    "id": "informatique-google-pixel",
-    "groupe": "Google Pixel",
-    "marques": [
-     "Pixel"
-    ],
-    "siege": "États-Unis (Mountain View)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Pixel, puce Tensor. [264]",
-    "sources": [
-     264
-    ],
-    "lieux_production": [
-     "USA",
-     "Vietnam"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "informatique-motorola",
-    "groupe": "Motorola (Lenovo)",
-    "marques": [
-     "Motorola",
-     "Moto G"
-    ],
-    "siege": "Chine (Lenovo)",
-    "siege_pays": "CN",
-    "statut": "vigilance",
-    "sous_categorie": "",
-    "commentaire": "Marque américaine, propriété Lenovo. [264]",
-    "sources": [
-     264
-    ],
-    "lieux_production": [
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "informatique-nothing",
-    "groupe": "Nothing",
-    "marques": [
-     "Nothing Phone"
-    ],
-    "siege": "Royaume-Uni (Londres)",
-    "siege_pays": "GB",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Design transparent (Carl Pei, ex-OnePlus). [264]",
-    "sources": [
-     264
-    ],
-    "lieux_production": [
-     "Royaume-Uni",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "informatique-oppo",
-    "groupe": "Oppo (BBK)",
-    "marques": [
-     "Oppo",
-     "OnePlus",
-     "Realme",
-     "Vivo"
-    ],
-    "siege": "Chine (Dongguan)",
-    "siege_pays": "CN",
-    "statut": "a_ecarter",
-    "sous_categorie": "",
-    "commentaire": "Groupe BBK Electronics. [264]",
-    "sources": [
-     264
-    ],
-    "lieux_production": [
-     "Chine",
-     "Inde"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "audio-sonos",
-    "groupe": "Sonos",
-    "marques": [
-     "Sonos"
-    ],
-    "siege": "États-Unis (Santa Barbara)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Enceintes multiroom (Arc, Era). [264]",
-    "sources": [
-     264
-    ],
-    "lieux_production": [
-     "USA",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "audio-naim",
-    "groupe": "Naim Audio",
-    "marques": [
-     "Naim"
-    ],
-    "siege": "Royaume-Uni (Salisbury)",
-    "siege_pays": "GB",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Hi-fi britannique (Uniti). [264]",
-    "sources": [
-     264
-    ],
-    "lieux_production": [
-     "Royaume-Uni"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "audio-dynaudio",
-    "groupe": "Dynaudio",
-    "marques": [
-     "Dynaudio"
-    ],
-    "siege": "Danemark (Skanderborg)",
-    "siege_pays": "DK",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Enceintes acoustiques danoises. [264]",
-    "sources": [
-     264
-    ],
-    "lieux_production": [
-     "Danemark",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "photo-leica",
-    "groupe": "Leica",
-    "marques": [
-     "Leica"
-    ],
-    "siege": "Allemagne (Wetzlar)",
-    "siege_pays": "DE",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Télémétriques (M, Q). [264]",
-    "sources": [
-     264
-    ],
-    "lieux_production": [
-     "Allemagne",
-     "Portugal"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "photo-omsystem",
-    "groupe": "OM System",
-    "marques": [
-     "OM System",
-     "Olympus"
-    ],
-    "siege": "Japon (Tokyo)",
-    "siege_pays": "JP",
-    "statut": "rang2",
-    "sous_categorie": "",
-    "commentaire": "Ex-Olympus (micro 4/3). [264]",
-    "sources": [
-     264
-    ],
-    "lieux_production": [
-     "Japon",
-     "Vietnam"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "imprimante-ricoh",
-    "groupe": "Ricoh",
-    "marques": [
-     "Ricoh",
-     "Kyocera"
-    ],
-    "siege": "Japon (Tokyo)",
-    "siege_pays": "JP",
-    "statut": "rang2",
-    "sous_categorie": "",
-    "commentaire": "Imprimantes et copieurs. [264]",
-    "sources": [
-     264
-    ],
-    "lieux_production": [
-     "Japon"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "imprimante-xerox",
-    "groupe": "Xerox",
-    "marques": [
-     "Xerox"
-    ],
-    "siege": "États-Unis (Norwalk)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Photocopieurs. [264]",
-    "sources": [
-     264
-    ],
-    "lieux_production": [
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "07": {
-  "groupes": [
-   {
-    "id": "logiciels-atos",
-    "groupe": "Atos (Eviden)",
-    "marques": [
-     "Atos",
-     "Eviden"
-    ],
-    "siege": "France (Bezons)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "ESN française (Eviden cloud/HPC). [264]",
-    "sources": [
-     264
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "logiciels-sopra",
-    "groupe": "Sopra Steria",
-    "marques": [
-     "Sopra Steria"
-    ],
-    "siege": "France (Annecy)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "ESN franco-européenne. [264]",
-    "sources": [
-     264
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "logiciels-thales",
-    "groupe": "Thales",
-    "marques": [
-     "Thales",
-     "Gemalto"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Cybersécurité (Gemalto), défense. [264]",
-    "sources": [
-     264
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "logiciels-stormshield",
-    "groupe": "Stormshield (Airbus)",
-    "marques": [
-     "Stormshield"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Pare-feu souverains (Airbus). [264]",
-    "sources": [
-     264
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "logiciels-wallix",
-    "groupe": "Wallix",
-    "marques": [
-     "Wallix"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "PAM (accès privilégiés). [264]",
-    "sources": [
-     264
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "logiciels-vade",
-    "groupe": "Vade",
-    "marques": [
-     "Vade"
-    ],
-    "siege": "France (Lille)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Anti-phishing email (Vade). [264]",
-    "sources": [
-     264
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "jeux-valve",
-    "groupe": "Valve (Steam)",
-    "marques": [
-     "Steam",
-     "Valve"
-    ],
-    "siege": "États-Unis (Bellevue)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Steam, Half-Life, Portal. [264]",
-    "sources": [
-     264
-    ],
-    "lieux_production": [
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "jeux-cdprojekt",
-    "groupe": "CD Projekt (GOG)",
-    "marques": [
-     "CD Projekt",
-     "GOG"
-    ],
-    "siege": "Pologne (Varsovie)",
-    "siege_pays": "PL",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "The Witcher 3, Cyberpunk 2077, GOG. [264]",
-    "sources": [
-     264
-    ],
-    "lieux_production": [
-     "Pologne"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "08": {
-  "groupes": [
-   {
-    "id": "alimentation-mars",
-    "groupe": "Mars",
-    "marques": [
-     "Mars",
-     "M&M's",
-     "Snickers",
-     "Twix",
-     "Pedigree",
-     "Whiskas"
-    ],
-    "siege": "États-Unis (McLean)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Snickers, M&M's, Whiskas. [265, 278]",
-    "sources": [
-     265,
-     278
-    ],
-    "lieux_production": [
-     "USA",
-     "Europe"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-ferrero-lot4",
-    "groupe": "Ferrero",
-    "marques": [
-     "Ferrero",
-     "Nutella",
-     "Kinder",
-     "Tic Tac"
-    ],
-    "siege": "Italie (Alba)",
-    "siege_pays": "IT",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Nutella, Kinder, Ferrero Rocher. [265, 278]",
-    "sources": [
-     265,
-     278
-    ],
-    "lieux_production": [
-     "Italie",
-     "Allemagne",
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-arla",
-    "groupe": "Arla",
-    "marques": [
-     "Arla"
-    ],
-    "siege": "Danemark/Suède (Viby)",
-    "siege_pays": "DK",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Coopérative laitière nordique. [265, 278]",
-    "sources": [
-     265,
-     278
-    ],
-    "lieux_production": [
-     "Danemark",
-     "Suède",
-     "UK"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-valio",
-    "groupe": "Valio",
-    "marques": [
-     "Valio"
-    ],
-    "siege": "Finlande (Helsinki)",
-    "siege_pays": "FI",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Coopérative laitière finlandaise. [265, 278]",
-    "sources": [
-     265,
-     278
-    ],
-    "lieux_production": [
-     "Finlande"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-fazer",
-    "groupe": "Fazer",
-    "marques": [
-     "Fazer"
-    ],
-    "siege": "Finlande (Helsinki)",
-    "siege_pays": "FI",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Chocolats et pain finlandais. [265, 278]",
-    "sources": [
-     265,
-     278
-    ],
-    "lieux_production": [
-     "Finlande"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-cloetta",
-    "groupe": "Cloetta",
-    "marques": [
-     "Cloetta",
-     "Läkerol"
-    ],
-    "siege": "Suède (Sundbyberg)",
-    "siege_pays": "SE",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Bonbons nordiques (Läkerol). [265, 278]",
-    "sources": [
-     265,
-     278
-    ],
-    "lieux_production": [
-     "Suède"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-orkla",
-    "groupe": "Orkla",
-    "marques": [
-     "Orkla"
-    ],
-    "siege": "Norvège (Oslo)",
-    "siege_pays": "NO",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Produits nordiques. [265, 278]",
-    "sources": [
-     265,
-     278
-    ],
-    "lieux_production": [
-     "Norvège"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-sanpellegrino",
-    "groupe": "San Pellegrino (Nestlé)",
-    "marques": [
-     "San Pellegrino",
-     "Acqua Panna",
-     "Perrier"
-    ],
-    "siege": "Italie (Milan)",
-    "siege_pays": "IT",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Eaux italiennes (Nestlé Waters). [265, 278]",
-    "sources": [
-     265,
-     278
-    ],
-    "lieux_production": [
-     "Italie"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-vittel",
-    "groupe": "Vittel (Nestlé)",
-    "marques": [
-     "Vittel",
-     "Contrex"
-    ],
-    "siege": "France (Vittel)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Eaux françaises (Nestlé Waters). [265, 278]",
-    "sources": [
-     265,
-     278
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-britvic",
-    "groupe": "Britvic",
-    "marques": [
-     "Britvic",
-     "Robinsons",
-     "J2O",
-     "Vimto"
-    ],
-    "siege": "Royaume-Uni (Londres)",
-    "siege_pays": "GB",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Jus britanniques. [265, 278]",
-    "sources": [
-     265,
-     278
-    ],
-    "lieux_production": [
-     "Royaume-Uni",
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "cafe-starbucks",
-    "groupe": "Starbucks",
-    "marques": [
-     "Starbucks"
-    ],
-    "siege": "États-Unis (Seattle)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "N°1 mondial du café. [265, 278]",
-    "sources": [
-     265,
-     278
-    ],
-    "lieux_production": [
-     "USA",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "cafe-melitta",
-    "groupe": "Melitta",
-    "marques": [
-     "Melitta"
-    ],
-    "siege": "Allemagne (Minden)",
-    "siege_pays": "DE",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Cafés et filtres. [265, 278]",
-    "sources": [
-     265,
-     278
-    ],
-    "lieux_production": [
-     "Allemagne",
-     "Brésil"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "cafe-dallmayr",
-    "groupe": "Dallmayr",
-    "marques": [
-     "Dallmayr"
-    ],
-    "siege": "Allemagne (Munich)",
-    "siege_pays": "DE",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Café torréfié munichois. [265, 278]",
-    "sources": [
-     265,
-     278
-    ],
-    "lieux_production": [
-     "Allemagne"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "cafe-tchibo",
-    "groupe": "Tchibo",
-    "marques": [
-     "Tchibo"
-    ],
-    "siege": "Allemagne (Hambourg)",
-    "siege_pays": "DE",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Café et magasins. [265, 278]",
-    "sources": [
-     265,
-     278
-    ],
-    "lieux_production": [
-     "Allemagne"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "09": {
-  "groupes": [
-   {
-    "id": "pharma-ipsen",
-    "groupe": "Ipsen",
-    "marques": [
-     "Ipsen"
-    ],
-    "siege": "France (Boulogne)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Oncologie, maladies rares. [266]",
-    "sources": [
-     266
-    ],
-    "lieux_production": [
-     "France",
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "pharma-boehringer",
-    "groupe": "Boehringer Ingelheim",
-    "marques": [
-     "Boehringer Ingelheim"
-    ],
-    "siege": "Allemagne (Ingelheim)",
-    "siege_pays": "DE",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Familial allemand (diabète, cardio). [266]",
-    "sources": [
-     266
-    ],
-    "lieux_production": [
-     "Allemagne"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "pharma-merck-kgaa",
-    "groupe": "Merck KGaA",
-    "marques": [
-     "Merck"
-    ],
-    "siege": "Allemagne (Darmstadt)",
-    "siege_pays": "DE",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Sciences de la vie. [266]",
-    "sources": [
-     266
-    ],
-    "lieux_production": [
-     "Allemagne"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "pharma-lundbeck",
-    "groupe": "Lundbeck",
-    "marques": [
-     "Lundbeck"
-    ],
-    "siege": "Danemark (Valby)",
-    "siege_pays": "DK",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Psychiatrie/neurologie. [266]",
-    "sources": [
-     266
-    ],
-    "lieux_production": [
-     "Danemark"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "pharma-chiesi",
-    "groupe": "Chiesi",
-    "marques": [
-     "Chiesi"
-    ],
-    "siege": "Italie (Parme)",
-    "siege_pays": "IT",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Respiratoire. [266]",
-    "sources": [
-     266
-    ],
-    "lieux_production": [
-     "Italie"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "09b": {
-  "groupes": [
-   {
-    "id": "beaute-occitane",
-    "groupe": "L'Occitane",
-    "marques": [
-     "L'Occitane"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Soins provençaux (karité). [266]",
-    "sources": [
-     266
-    ],
-    "lieux_production": [
-     "France",
-     "Burkina Faso"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "beaute-guerlain",
-    "groupe": "Guerlain (LVMH)",
-    "marques": [
-     "Guerlain"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Parfumeur parisien (LVMH). [266]",
-    "sources": [
-     266
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "beaute-diptyque",
-    "groupe": "Diptyque",
-    "marques": [
-     "Diptyque"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "vigilance",
-    "sous_categorie": "",
-    "commentaire": "Bougies et parfums (actionnaire étranger majoritaire). [266]",
-    "sources": [
-     266
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "beaute-byredo",
-    "groupe": "Byredo (Estée Lauder)",
-    "marques": [
-     "Byredo"
-    ],
-    "siege": "Suède (Stockholm)",
-    "siege_pays": "SE",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Parfums suédois (Estée Lauder). [266]",
-    "sources": [
-     266
-    ],
-    "lieux_production": [
-     "Suède"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "beaute-aveda",
-    "groupe": "Aveda (Estée Lauder)",
-    "marques": [
-     "Aveda"
-    ],
-    "siege": "États-Unis (Blaine)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Produits capillaires (Estée Lauder). [266]",
-    "sources": [
-     266
-    ],
-    "lieux_production": [
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
  "10": {
   "groupes": [
    {
@@ -3191,6 +1841,1396 @@
     "commentaire": "Chaînes FAST. [277]",
     "sources": [
      277
+    ],
+    "lieux_production": [
+     "USA"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "01": {
+  "groupes": [
+   {
+    "id": "automobile-mitsubishi",
+    "groupe": "Mitsubishi Motors",
+    "marques": [
+     "Mitsubishi"
+    ],
+    "siege": "Japon (Tokyo)",
+    "siege_pays": "JP",
+    "statut": "rang2",
+    "sous_categorie": "",
+    "commentaire": "Outlander, Pajero. Alliance Renault-Nissan. [259]",
+    "sources": [
+     259
+    ],
+    "lieux_production": [
+     "Japon",
+     "Thaïlande"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   },
+   {
+    "id": "automobile-rivian",
+    "groupe": "Rivian",
+    "marques": [
+     "Rivian"
+    ],
+    "siege": "États-Unis (Irvine)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "R1T, utilitaires électriques (partenariat Amazon). [259]",
+    "sources": [
+     259
+    ],
+    "lieux_production": [
+     "USA"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   },
+   {
+    "id": "automobile-lucid",
+    "groupe": "Lucid",
+    "marques": [
+     "Lucid Air"
+    ],
+    "siege": "États-Unis (Newark)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Lucid Air, autonomie record. [259]",
+    "sources": [
+     259
+    ],
+    "lieux_production": [
+     "USA"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   },
+   {
+    "id": "automobile-gwm",
+    "groupe": "Great Wall Motor",
+    "marques": [
+     "GWM",
+     "ORA",
+     "Tank"
+    ],
+    "siege": "Chine (Baoding)",
+    "siege_pays": "CN",
+    "statut": "a_ecarter",
+    "sous_categorie": "",
+    "commentaire": "Marque chinoise (ORA électrique). [259]",
+    "sources": [
+     259
+    ],
+    "lieux_production": [
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   },
+   {
+    "id": "automobile-chery",
+    "groupe": "Chery",
+    "marques": [
+     "Chery"
+    ],
+    "siege": "Chine (Wuhu)",
+    "siege_pays": "CN",
+    "statut": "a_ecarter",
+    "sous_categorie": "",
+    "commentaire": "Exportateur chinois n°1. [259]",
+    "sources": [
+     259
+    ],
+    "lieux_production": [
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   }
+  ]
+ },
+ "02": {
+  "groupes": [
+   {
+    "id": "motos-honda-motor",
+    "groupe": "Honda Motor",
+    "marques": [
+     "Honda"
+    ],
+    "siege": "Japon (Tokyo)",
+    "siege_pays": "JP",
+    "statut": "rang2",
+    "sous_categorie": "",
+    "commentaire": "N°1 mondial (CBR, PCX, Gold Wing). [260]",
+    "sources": [
+     260
+    ],
+    "lieux_production": [
+     "Japon",
+     "Thaïlande"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "motos-bajaj",
+    "groupe": "Bajaj Auto",
+    "marques": [
+     "Bajaj",
+     "Pulsar"
+    ],
+    "siege": "Inde (Pune)",
+    "siege_pays": "IN",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "N°1 indien, partenaire KTM. [260]",
+    "sources": [
+     260
+    ],
+    "lieux_production": [
+     "Inde"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "motos-indian",
+    "groupe": "Indian Motorcycle",
+    "marques": [
+     "Indian"
+    ],
+    "siege": "États-Unis (Stamford)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Chief, Scout (Polaris). [260]",
+    "sources": [
+     260
+    ],
+    "lieux_production": [
+     "USA",
+     "Inde"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "motos-bultaco",
+    "groupe": "Bultaco",
+    "marques": [
+     "Bultaco"
+    ],
+    "siege": "Espagne (Barcelone)",
+    "siege_pays": "ES",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Renaissance espagnole (Rapitan). [260]",
+    "sources": [
+     260
+    ],
+    "lieux_production": [
+     "Espagne"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "motos-montesa",
+    "groupe": "Montesa",
+    "marques": [
+     "Montesa"
+    ],
+    "siege": "Espagne (Barcelone)",
+    "siege_pays": "ES",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Filiale Honda Espagne. [260]",
+    "sources": [
+     260
+    ],
+    "lieux_production": [
+     "Espagne"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "03": {
+  "groupes": [
+   {
+    "id": "pneumatiques-vredestein",
+    "groupe": "Vredestein (Apollo)",
+    "marques": [
+     "Vredestein"
+    ],
+    "siege": "Pays-Bas (Enschede)",
+    "siege_pays": "NL",
+    "statut": "vigilance",
+    "sous_categorie": "",
+    "commentaire": "Marque néerlandaise, groupe indien Apollo. [261]",
+    "sources": [
+     261
+    ],
+    "lieux_production": [
+     "Pays-Bas",
+     "Inde"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "pneumatiques-apollo",
+    "groupe": "Apollo Tyres",
+    "marques": [
+     "Apollo",
+     "Vredestein"
+    ],
+    "siege": "Inde (Gurgaon)",
+    "siege_pays": "IN",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Fabricant indien présent en Europe. [261]",
+    "sources": [
+     261
+    ],
+    "lieux_production": [
+     "Inde",
+     "Europe"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "pneumatiques-mrf",
+    "groupe": "MRF",
+    "marques": [
+     "MRF"
+    ],
+    "siege": "Inde (Chennai)",
+    "siege_pays": "IN",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "N°1 indien du pneu. [261]",
+    "sources": [
+     261
+    ],
+    "lieux_production": [
+     "Inde"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "04": {
+  "groupes": [
+   {
+    "id": "electromenager-teka",
+    "groupe": "Teka",
+    "marques": [
+     "Teka",
+     "Balay",
+     "Constructa"
+    ],
+    "siege": "Espagne (Madrid)",
+    "siege_pays": "ES",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Groupe espagnol (Teka, Balay). [262]",
+    "sources": [
+     262
+    ],
+    "lieux_production": [
+     "Espagne",
+     "Turquie"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "electromenager-fagor",
+    "groupe": "Fagor (Mondragon)",
+    "marques": [
+     "Fagor",
+     "Edesa"
+    ],
+    "siege": "Espagne (Mondragon)",
+    "siege_pays": "ES",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Coopérative basque. [262]",
+    "sources": [
+     262
+    ],
+    "lieux_production": [
+     "Espagne"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "electromenager-fujitsu",
+    "groupe": "Fujitsu General",
+    "marques": [
+     "Fujitsu"
+    ],
+    "siege": "Japon (Kawasaki)",
+    "siege_pays": "JP",
+    "statut": "rang2",
+    "sous_categorie": "",
+    "commentaire": "Clim et pompes à chaleur. [262]",
+    "sources": [
+     262
+    ],
+    "lieux_production": [
+     "Japon",
+     "Thaïlande"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "electromenager-hitachi",
+    "groupe": "Hitachi",
+    "marques": [
+     "Hitachi"
+    ],
+    "siege": "Japon (Tokyo)",
+    "siege_pays": "JP",
+    "statut": "rang2",
+    "sous_categorie": "",
+    "commentaire": "Électroménager et clim. [262]",
+    "sources": [
+     262
+    ],
+    "lieux_production": [
+     "Japon"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "05": {
+  "groupes": [
+   {
+    "id": "televiseurs-skyworth",
+    "groupe": "Skyworth",
+    "marques": [
+     "Skyworth"
+    ],
+    "siege": "Chine (Shenzhen)",
+    "siege_pays": "CN",
+    "statut": "a_ecarter",
+    "sous_categorie": "",
+    "commentaire": "Fabricant chinois de TV (OEM). [263]",
+    "sources": [
+     263
+    ],
+    "lieux_production": [
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "televiseurs-konka",
+    "groupe": "Konka",
+    "marques": [
+     "Konka"
+    ],
+    "siege": "Chine (Shenzhen)",
+    "siege_pays": "CN",
+    "statut": "a_ecarter",
+    "sous_categorie": "",
+    "commentaire": "Fabricant chinois de TV. [263]",
+    "sources": [
+     263
+    ],
+    "lieux_production": [
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "06": {
+  "groupes": [
+   {
+    "id": "informatique-google-pixel",
+    "groupe": "Google Pixel",
+    "marques": [
+     "Pixel"
+    ],
+    "siege": "États-Unis (Mountain View)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Pixel, puce Tensor. [264]",
+    "sources": [
+     264
+    ],
+    "lieux_production": [
+     "USA",
+     "Vietnam"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "informatique-motorola",
+    "groupe": "Motorola (Lenovo)",
+    "marques": [
+     "Motorola",
+     "Moto G"
+    ],
+    "siege": "Chine (Lenovo)",
+    "siege_pays": "CN",
+    "statut": "vigilance",
+    "sous_categorie": "",
+    "commentaire": "Marque américaine, propriété Lenovo. [264]",
+    "sources": [
+     264
+    ],
+    "lieux_production": [
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "informatique-nothing",
+    "groupe": "Nothing",
+    "marques": [
+     "Nothing Phone"
+    ],
+    "siege": "Royaume-Uni (Londres)",
+    "siege_pays": "GB",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Design transparent (Carl Pei, ex-OnePlus). [264]",
+    "sources": [
+     264
+    ],
+    "lieux_production": [
+     "Royaume-Uni",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "informatique-oppo",
+    "groupe": "Oppo (BBK)",
+    "marques": [
+     "Oppo",
+     "OnePlus",
+     "Realme",
+     "Vivo"
+    ],
+    "siege": "Chine (Dongguan)",
+    "siege_pays": "CN",
+    "statut": "a_ecarter",
+    "sous_categorie": "",
+    "commentaire": "Groupe BBK Electronics. [264]",
+    "sources": [
+     264
+    ],
+    "lieux_production": [
+     "Chine",
+     "Inde"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "audio-sonos",
+    "groupe": "Sonos",
+    "marques": [
+     "Sonos"
+    ],
+    "siege": "États-Unis (Santa Barbara)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Enceintes multiroom (Arc, Era). [264]",
+    "sources": [
+     264
+    ],
+    "lieux_production": [
+     "USA",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "audio-naim",
+    "groupe": "Naim Audio",
+    "marques": [
+     "Naim"
+    ],
+    "siege": "Royaume-Uni (Salisbury)",
+    "siege_pays": "GB",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Hi-fi britannique (Uniti). [264]",
+    "sources": [
+     264
+    ],
+    "lieux_production": [
+     "Royaume-Uni"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "audio-dynaudio",
+    "groupe": "Dynaudio",
+    "marques": [
+     "Dynaudio"
+    ],
+    "siege": "Danemark (Skanderborg)",
+    "siege_pays": "DK",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Enceintes acoustiques danoises. [264]",
+    "sources": [
+     264
+    ],
+    "lieux_production": [
+     "Danemark",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "photo-leica",
+    "groupe": "Leica",
+    "marques": [
+     "Leica"
+    ],
+    "siege": "Allemagne (Wetzlar)",
+    "siege_pays": "DE",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Télémétriques (M, Q). [264]",
+    "sources": [
+     264
+    ],
+    "lieux_production": [
+     "Allemagne",
+     "Portugal"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "photo-omsystem",
+    "groupe": "OM System",
+    "marques": [
+     "OM System",
+     "Olympus"
+    ],
+    "siege": "Japon (Tokyo)",
+    "siege_pays": "JP",
+    "statut": "rang2",
+    "sous_categorie": "",
+    "commentaire": "Ex-Olympus (micro 4/3). [264]",
+    "sources": [
+     264
+    ],
+    "lieux_production": [
+     "Japon",
+     "Vietnam"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "imprimante-ricoh",
+    "groupe": "Ricoh",
+    "marques": [
+     "Ricoh",
+     "Kyocera"
+    ],
+    "siege": "Japon (Tokyo)",
+    "siege_pays": "JP",
+    "statut": "rang2",
+    "sous_categorie": "",
+    "commentaire": "Imprimantes et copieurs. [264]",
+    "sources": [
+     264
+    ],
+    "lieux_production": [
+     "Japon"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "imprimante-xerox",
+    "groupe": "Xerox",
+    "marques": [
+     "Xerox"
+    ],
+    "siege": "États-Unis (Norwalk)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Photocopieurs. [264]",
+    "sources": [
+     264
+    ],
+    "lieux_production": [
+     "USA"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "07": {
+  "groupes": [
+   {
+    "id": "logiciels-atos",
+    "groupe": "Atos (Eviden)",
+    "marques": [
+     "Atos",
+     "Eviden"
+    ],
+    "siege": "France (Bezons)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "ESN française (Eviden cloud/HPC). [264]",
+    "sources": [
+     264
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "logiciels-sopra",
+    "groupe": "Sopra Steria",
+    "marques": [
+     "Sopra Steria"
+    ],
+    "siege": "France (Annecy)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "ESN franco-européenne. [264]",
+    "sources": [
+     264
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "logiciels-thales",
+    "groupe": "Thales",
+    "marques": [
+     "Thales",
+     "Gemalto"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Cybersécurité (Gemalto), défense. [264]",
+    "sources": [
+     264
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "logiciels-stormshield",
+    "groupe": "Stormshield (Airbus)",
+    "marques": [
+     "Stormshield"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Pare-feu souverains (Airbus). [264]",
+    "sources": [
+     264
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "logiciels-wallix",
+    "groupe": "Wallix",
+    "marques": [
+     "Wallix"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "PAM (accès privilégiés). [264]",
+    "sources": [
+     264
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "logiciels-vade",
+    "groupe": "Vade",
+    "marques": [
+     "Vade"
+    ],
+    "siege": "France (Lille)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Anti-phishing email (Vade). [264]",
+    "sources": [
+     264
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "jeux-valve",
+    "groupe": "Valve (Steam)",
+    "marques": [
+     "Steam",
+     "Valve"
+    ],
+    "siege": "États-Unis (Bellevue)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Steam, Half-Life, Portal. [264]",
+    "sources": [
+     264
+    ],
+    "lieux_production": [
+     "USA"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "jeux-cdprojekt",
+    "groupe": "CD Projekt (GOG)",
+    "marques": [
+     "CD Projekt",
+     "GOG"
+    ],
+    "siege": "Pologne (Varsovie)",
+    "siege_pays": "PL",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "The Witcher 3, Cyberpunk 2077, GOG. [264]",
+    "sources": [
+     264
+    ],
+    "lieux_production": [
+     "Pologne"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "08": {
+  "groupes": [
+   {
+    "id": "alimentation-mars",
+    "groupe": "Mars",
+    "marques": [
+     "Mars",
+     "M&M's",
+     "Snickers",
+     "Twix",
+     "Pedigree",
+     "Whiskas"
+    ],
+    "siege": "États-Unis (McLean)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Snickers, M&M's, Whiskas. [265, 278]",
+    "sources": [
+     265,
+     278
+    ],
+    "lieux_production": [
+     "USA",
+     "Europe"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-ferrero-lot4",
+    "groupe": "Ferrero",
+    "marques": [
+     "Ferrero",
+     "Nutella",
+     "Kinder",
+     "Tic Tac"
+    ],
+    "siege": "Italie (Alba)",
+    "siege_pays": "IT",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Nutella, Kinder, Ferrero Rocher. [265, 278]",
+    "sources": [
+     265,
+     278
+    ],
+    "lieux_production": [
+     "Italie",
+     "Allemagne",
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-arla",
+    "groupe": "Arla",
+    "marques": [
+     "Arla"
+    ],
+    "siege": "Danemark/Suède (Viby)",
+    "siege_pays": "DK",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Coopérative laitière nordique. [265, 278]",
+    "sources": [
+     265,
+     278
+    ],
+    "lieux_production": [
+     "Danemark",
+     "Suède",
+     "UK"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-valio",
+    "groupe": "Valio",
+    "marques": [
+     "Valio"
+    ],
+    "siege": "Finlande (Helsinki)",
+    "siege_pays": "FI",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Coopérative laitière finlandaise. [265, 278]",
+    "sources": [
+     265,
+     278
+    ],
+    "lieux_production": [
+     "Finlande"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-fazer",
+    "groupe": "Fazer",
+    "marques": [
+     "Fazer"
+    ],
+    "siege": "Finlande (Helsinki)",
+    "siege_pays": "FI",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Chocolats et pain finlandais. [265, 278]",
+    "sources": [
+     265,
+     278
+    ],
+    "lieux_production": [
+     "Finlande"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-cloetta",
+    "groupe": "Cloetta",
+    "marques": [
+     "Cloetta",
+     "Läkerol"
+    ],
+    "siege": "Suède (Sundbyberg)",
+    "siege_pays": "SE",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Bonbons nordiques (Läkerol). [265, 278]",
+    "sources": [
+     265,
+     278
+    ],
+    "lieux_production": [
+     "Suède"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-orkla",
+    "groupe": "Orkla",
+    "marques": [
+     "Orkla"
+    ],
+    "siege": "Norvège (Oslo)",
+    "siege_pays": "NO",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Produits nordiques. [265, 278]",
+    "sources": [
+     265,
+     278
+    ],
+    "lieux_production": [
+     "Norvège"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-sanpellegrino",
+    "groupe": "San Pellegrino (Nestlé)",
+    "marques": [
+     "San Pellegrino",
+     "Acqua Panna",
+     "Perrier"
+    ],
+    "siege": "Italie (Milan)",
+    "siege_pays": "IT",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Eaux italiennes (Nestlé Waters). [265, 278]",
+    "sources": [
+     265,
+     278
+    ],
+    "lieux_production": [
+     "Italie"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-vittel",
+    "groupe": "Vittel (Nestlé)",
+    "marques": [
+     "Vittel",
+     "Contrex"
+    ],
+    "siege": "France (Vittel)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Eaux françaises (Nestlé Waters). [265, 278]",
+    "sources": [
+     265,
+     278
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-britvic",
+    "groupe": "Britvic",
+    "marques": [
+     "Britvic",
+     "Robinsons",
+     "J2O",
+     "Vimto"
+    ],
+    "siege": "Royaume-Uni (Londres)",
+    "siege_pays": "GB",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Jus britanniques. [265, 278]",
+    "sources": [
+     265,
+     278
+    ],
+    "lieux_production": [
+     "Royaume-Uni",
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "cafe-starbucks",
+    "groupe": "Starbucks",
+    "marques": [
+     "Starbucks"
+    ],
+    "siege": "États-Unis (Seattle)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "N°1 mondial du café. [265, 278]",
+    "sources": [
+     265,
+     278
+    ],
+    "lieux_production": [
+     "USA",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "cafe-melitta",
+    "groupe": "Melitta",
+    "marques": [
+     "Melitta"
+    ],
+    "siege": "Allemagne (Minden)",
+    "siege_pays": "DE",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Cafés et filtres. [265, 278]",
+    "sources": [
+     265,
+     278
+    ],
+    "lieux_production": [
+     "Allemagne",
+     "Brésil"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "cafe-dallmayr",
+    "groupe": "Dallmayr",
+    "marques": [
+     "Dallmayr"
+    ],
+    "siege": "Allemagne (Munich)",
+    "siege_pays": "DE",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Café torréfié munichois. [265, 278]",
+    "sources": [
+     265,
+     278
+    ],
+    "lieux_production": [
+     "Allemagne"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "cafe-tchibo",
+    "groupe": "Tchibo",
+    "marques": [
+     "Tchibo"
+    ],
+    "siege": "Allemagne (Hambourg)",
+    "siege_pays": "DE",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Café et magasins. [265, 278]",
+    "sources": [
+     265,
+     278
+    ],
+    "lieux_production": [
+     "Allemagne"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "09": {
+  "groupes": [
+   {
+    "id": "pharma-ipsen",
+    "groupe": "Ipsen",
+    "marques": [
+     "Ipsen"
+    ],
+    "siege": "France (Boulogne)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Oncologie, maladies rares. [266]",
+    "sources": [
+     266
+    ],
+    "lieux_production": [
+     "France",
+     "USA"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "pharma-boehringer",
+    "groupe": "Boehringer Ingelheim",
+    "marques": [
+     "Boehringer Ingelheim"
+    ],
+    "siege": "Allemagne (Ingelheim)",
+    "siege_pays": "DE",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Familial allemand (diabète, cardio). [266]",
+    "sources": [
+     266
+    ],
+    "lieux_production": [
+     "Allemagne"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "pharma-merck-kgaa",
+    "groupe": "Merck KGaA",
+    "marques": [
+     "Merck"
+    ],
+    "siege": "Allemagne (Darmstadt)",
+    "siege_pays": "DE",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Sciences de la vie. [266]",
+    "sources": [
+     266
+    ],
+    "lieux_production": [
+     "Allemagne"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "pharma-lundbeck",
+    "groupe": "Lundbeck",
+    "marques": [
+     "Lundbeck"
+    ],
+    "siege": "Danemark (Valby)",
+    "siege_pays": "DK",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Psychiatrie/neurologie. [266]",
+    "sources": [
+     266
+    ],
+    "lieux_production": [
+     "Danemark"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "pharma-chiesi",
+    "groupe": "Chiesi",
+    "marques": [
+     "Chiesi"
+    ],
+    "siege": "Italie (Parme)",
+    "siege_pays": "IT",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Respiratoire. [266]",
+    "sources": [
+     266
+    ],
+    "lieux_production": [
+     "Italie"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "09b": {
+  "groupes": [
+   {
+    "id": "beaute-occitane",
+    "groupe": "L'Occitane",
+    "marques": [
+     "L'Occitane"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Soins provençaux (karité). [266]",
+    "sources": [
+     266
+    ],
+    "lieux_production": [
+     "France",
+     "Burkina Faso"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "beaute-guerlain",
+    "groupe": "Guerlain (LVMH)",
+    "marques": [
+     "Guerlain"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Parfumeur parisien (LVMH). [266]",
+    "sources": [
+     266
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "beaute-diptyque",
+    "groupe": "Diptyque",
+    "marques": [
+     "Diptyque"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "vigilance",
+    "sous_categorie": "",
+    "commentaire": "Bougies et parfums (actionnaire étranger majoritaire). [266]",
+    "sources": [
+     266
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "beaute-byredo",
+    "groupe": "Byredo (Estée Lauder)",
+    "marques": [
+     "Byredo"
+    ],
+    "siege": "Suède (Stockholm)",
+    "siege_pays": "SE",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Parfums suédois (Estée Lauder). [266]",
+    "sources": [
+     266
+    ],
+    "lieux_production": [
+     "Suède"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "beaute-aveda",
+    "groupe": "Aveda (Estée Lauder)",
+    "marques": [
+     "Aveda"
+    ],
+    "siege": "États-Unis (Blaine)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Produits capillaires (Estée Lauder). [266]",
+    "sources": [
+     266
     ],
     "lieux_production": [
      "USA"

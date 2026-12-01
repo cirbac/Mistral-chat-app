@@ -1276,7 +1276,8 @@
    "constructeur",
    "voiture electrique"
   ],
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-01"
  },
  {
   "type": "motsCles",
@@ -1289,7 +1290,8 @@
    "constructeur",
    "voiture electrique"
   ],
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-01"
  },
  {
   "type": "motsCles",
@@ -1302,7 +1304,8 @@
    "constructeur",
    "voiture electrique"
   ],
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-01"
  },
  {
   "type": "motsCles",
@@ -1315,7 +1318,8 @@
    "constructeur",
    "voiture electrique"
   ],
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-01"
  },
  {
   "type": "motsCles",
@@ -1328,7 +1332,8 @@
    "constructeur",
    "voiture electrique"
   ],
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-01"
  },
  {
   "type": "motsCles",
@@ -1341,7 +1346,8 @@
    "constructeur",
    "voiture electrique"
   ],
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-01"
  },
  {
   "type": "motsCles",
@@ -1354,7 +1360,8 @@
    "constructeur",
    "voiture electrique"
   ],
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-01"
  },
  {
   "type": "motsCles",
@@ -1367,7 +1374,8 @@
    "constructeur",
    "voiture electrique"
   ],
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-01"
  },
  {
   "type": "motsCles",
@@ -1380,7 +1388,8 @@
    "constructeur",
    "voiture electrique"
   ],
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-01"
  },
  {
   "type": "motsCles",
@@ -1393,7 +1402,8 @@
    "constructeur",
    "voiture electrique"
   ],
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-01"
  },
  {
   "type": "motsCles",

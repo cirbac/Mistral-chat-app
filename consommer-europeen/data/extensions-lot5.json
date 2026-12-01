@@ -1,924 +1,4 @@
 {
- "01": {
-  "groupes": [
-   {
-    "id": "automobile-fiat",
-    "groupe": "Fiat (Stellantis)",
-    "marques": [
-     "Fiat",
-     "Abarth",
-     "Lancia"
-    ],
-    "siege": "Italie (Turin)",
-    "siege_pays": "IT",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Filiale Stellantis (Fiat, Abarth, Lancia). Panda, 500. [279]",
-    "sources": [
-     279
-    ],
-    "lieux_production": [
-     "Italie",
-     "Pologne",
-     "Brésil",
-     "Serbie"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "automobile-cupra",
-    "groupe": "Cupra (Seat/VW)",
-    "marques": [
-     "Cupra"
-    ],
-    "siege": "Espagne (Martorell)",
-    "siege_pays": "ES",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Marque sport de Seat (groupe VW). Formentor, Born électrique. [279]",
-    "sources": [
-     279
-    ],
-    "lieux_production": [
-     "Espagne"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "automobile-skoda",
-    "groupe": "Škoda (VW)",
-    "marques": [
-     "Škoda"
-    ],
-    "siege": "Tchéquie (Mladá Boleslav)",
-    "siege_pays": "CZ",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Filiale VW tchèque (Octavia, Fabia). [279]",
-    "sources": [
-     279
-    ],
-    "lieux_production": [
-     "Tchéquie",
-     "Inde",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "automobile-seat",
-    "groupe": "Seat (VW)",
-    "marques": [
-     "Seat"
-    ],
-    "siege": "Espagne (Martorell)",
-    "siege_pays": "ES",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Filiale VW espagnole (Ibiza, Leon). [279]",
-    "sources": [
-     279
-    ],
-    "lieux_production": [
-     "Espagne",
-     "Algérie"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "automobile-audi",
-    "groupe": "Audi (VW)",
-    "marques": [
-     "Audi",
-     "Audi Sport"
-    ],
-    "siege": "Allemagne (Ingolstadt)",
-    "siege_pays": "DE",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Filiale VW premium (A4, Q5, e-tron). [279]",
-    "sources": [
-     279
-    ],
-    "lieux_production": [
-     "Allemagne",
-     "Hongrie",
-     "Chine",
-     "Mexique"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "02": {
-  "groupes": [
-   {
-    "id": "motos-gasgas",
-    "groupe": "GasGas (KTM)",
-    "marques": [
-     "GasGas"
-    ],
-    "siege": "Espagne (Gerona)",
-    "siege_pays": "ES",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Filiale KTM (motos trial/enduro). [280]",
-    "sources": [
-     280
-    ],
-    "lieux_production": [
-     "Espagne",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "motos-derbi",
-    "groupe": "Derbi (Piaggio)",
-    "marques": [
-     "Derbi"
-    ],
-    "siege": "Espagne (Martorell)",
-    "siege_pays": "ES",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Filiale Piaggio (Senda). [280]",
-    "sources": [
-     280
-    ],
-    "lieux_production": [
-     "Espagne",
-     "Italie"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "motos-tvs",
-    "groupe": "TVS Motor",
-    "marques": [
-     "TVS",
-     "Norton"
-    ],
-    "siege": "Inde (Chennai)",
-    "siege_pays": "IN",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "N°3 indien, propriétaire de Norton (UK). [280]",
-    "sources": [
-     280
-    ],
-    "lieux_production": [
-     "Inde",
-     "UK"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "motos-hero",
-    "groupe": "Hero MotoCorp",
-    "marques": [
-     "Hero",
-     "Splendor"
-    ],
-    "siege": "Inde (Delhi)",
-    "siege_pays": "IN",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "N°1 mondial en volume (Splendor). [280]",
-    "sources": [
-     280
-    ],
-    "lieux_production": [
-     "Inde"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "03": {
-  "groupes": [
-   {
-    "id": "pneumatiques-ceat",
-    "groupe": "CEAT",
-    "marques": [
-     "CEAT"
-    ],
-    "siege": "Inde (Mumbai)",
-    "siege_pays": "IN",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Fabricant indien. [281]",
-    "sources": [
-     281
-    ],
-    "lieux_production": [
-     "Inde"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "04": {
-  "groupes": [
-   {
-    "id": "electromenager-grundig",
-    "groupe": "Grundig (Arcelik)",
-    "marques": [
-     "Grundig"
-    ],
-    "siege": "Turquie (Istanbul)",
-    "siege_pays": "TR",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Marque allemande historique, groupe turc Arcelik. [282]",
-    "sources": [
-     282
-    ],
-    "lieux_production": [
-     "Turquie"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "electromenager-toshiba",
-    "groupe": "Toshiba",
-    "marques": [
-     "Toshiba"
-    ],
-    "siege": "Japon (Tokyo)",
-    "siege_pays": "JP",
-    "statut": "vigilance",
-    "sous_categorie": "",
-    "commentaire": "Licence/marque (Midea pour l'électroménager). [282]",
-    "sources": [
-     282
-    ],
-    "lieux_production": [
-     "Japon",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "05": {
-  "groupes": [
-   {
-    "id": "televiseurs-blaupunkt",
-    "groupe": "Blaupunkt",
-    "marques": [
-     "Blaupunkt"
-    ],
-    "siege": "Allemagne (Hildesheim)",
-    "siege_pays": "DE",
-    "statut": "vigilance",
-    "sous_categorie": "",
-    "commentaire": "Marque allemande historique (licence). [283]",
-    "sources": [
-     283
-    ],
-    "lieux_production": [
-     "Allemagne"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "06": {
-  "groupes": [
-   {
-    "id": "informatique-honor",
-    "groupe": "Honor",
-    "marques": [
-     "Honor"
-    ],
-    "siege": "Chine (Shenzhen)",
-    "siege_pays": "CN",
-    "statut": "a_ecarter",
-    "sous_categorie": "",
-    "commentaire": "Ex-filiale Huawei, smartphones (Magic). [284]",
-    "sources": [
-     284
-    ],
-    "lieux_production": [
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "informatique-realme",
-    "groupe": "realme",
-    "marques": [
-     "realme"
-    ],
-    "siege": "Chine (Shenzhen)",
-    "siege_pays": "CN",
-    "statut": "a_ecarter",
-    "sous_categorie": "",
-    "commentaire": "Marque jeune du groupe BBK. [284]",
-    "sources": [
-     284
-    ],
-    "lieux_production": [
-     "Chine",
-     "Inde"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "audio-jbl-harman",
-    "groupe": "JBL (Harman)",
-    "marques": [
-     "JBL"
-    ],
-    "siege": "États-Unis (Los Angeles)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Enceintes nomades (Flip, Charge) — Harman/Samsung. [284]",
-    "sources": [
-     284
-    ],
-    "lieux_production": [
-     "USA",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "audio-steelseries",
-    "groupe": "SteelSeries",
-    "marques": [
-     "SteelSeries"
-    ],
-    "siege": "Danemark (Copenhague)",
-    "siege_pays": "DK",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Casques gaming (Arctis) — racheté par GN Store Nord. [284]",
-    "sources": [
-     284
-    ],
-    "lieux_production": [
-     "Danemark",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "audio-corsair",
-    "groupe": "Corsair",
-    "marques": [
-     "Corsair"
-    ],
-    "siege": "États-Unis (Fremont)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Composants PC gaming (claviers, RAM). [284]",
-    "sources": [
-     284
-    ],
-    "lieux_production": [
-     "USA",
-     "Chine",
-     "Taïwan"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "gaming-razer",
-    "groupe": "Razer",
-    "marques": [
-     "Razer"
-    ],
-    "siege": "Singapour/USA",
-    "siege_pays": "SG",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Périphériques gaming (souris, claviers). [284]",
-    "sources": [
-     284
-    ],
-    "lieux_production": [
-     "Chine",
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "photo-pentax",
-    "groupe": "Pentax (Ricoh)",
-    "marques": [
-     "Pentax"
-    ],
-    "siege": "Japon (Tokyo)",
-    "siege_pays": "JP",
-    "statut": "rang2",
-    "sous_categorie": "",
-    "commentaire": "Reflex APS-C (K-3) — Ricoh Imaging. [284]",
-    "sources": [
-     284
-    ],
-    "lieux_production": [
-     "Japon",
-     "Vietnam"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "07": {
-  "groupes": [
-   {
-    "id": "logiciels-orange-cyber",
-    "groupe": "Orange Cyberdefense",
-    "marques": [
-     "Orange Cyberdefense"
-    ],
-    "siege": "France",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Cybersécurité du groupe Orange. [284]",
-    "sources": [
-     284
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "logiciels-harfanglab",
-    "groupe": "HarfangLab",
-    "marques": [
-     "HarfangLab"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "EDR français souverain. [284]",
-    "sources": [
-     284
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "logiciels-huggingface",
-    "groupe": "Hugging Face",
-    "marques": [
-     "Hugging Face"
-    ],
-    "siege": "États-Unis/France",
-    "siege_pays": "FR",
-    "statut": "vigilance",
-    "sous_categorie": "",
-    "commentaire": "Plateforme de modèles open source (co-fondateur français, siège Paris/USA). [284]",
-    "sources": [
-     284
-    ],
-    "lieux_production": [
-     "France",
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "logiciels-aleph",
-    "groupe": "Aleph Alpha",
-    "marques": [
-     "Aleph Alpha"
-    ],
-    "siege": "Allemagne (Heidelberg)",
-    "siege_pays": "DE",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Modèles IA européens (luminous). [284]",
-    "sources": [
-     284
-    ],
-    "lieux_production": [
-     "Allemagne"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "08": {
-  "groupes": [
-   {
-    "id": "alimentation-monoprix",
-    "groupe": "Monoprix (Casino)",
-    "marques": [
-     "Monoprix",
-     "Monoprix Gourmet"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Enseigne alimentaire urbaine (Casino). [285, 300]",
-    "sources": [
-     285,
-     300
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-franprix",
-    "groupe": "Franprix (Casino)",
-    "marques": [
-     "Franprix"
-    ],
-    "siege": "France",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Proximité urbaine (Casino). [285, 300]",
-    "sources": [
-     285,
-     300
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-picard",
-    "groupe": "Picard",
-    "marques": [
-     "Picard"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "N°1 français du surgelé. [285, 300]",
-    "sources": [
-     285,
-     300
-    ],
-    "lieux_production": [
-     "France",
-     "Italie"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-nicolas",
-    "groupe": "Nicolas",
-    "marques": [
-     "Nicolas"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Caviste français (vin en bouteille). [285, 300]",
-    "sources": [
-     285,
-     300
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-biocoop",
-    "groupe": "Biocoop",
-    "marques": [
-     "Biocoop"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Coopérative de magasins bio. [285, 300]",
-    "sources": [
-     285,
-     300
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-naturalia",
-    "groupe": "Naturalia",
-    "marques": [
-     "Naturalia"
-    ],
-    "siege": "France",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Chaîne de magasins bio historique. [285, 300]",
-    "sources": [
-     285,
-     300
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "alimentation-la-vie-claire",
-    "groupe": "La Vie Claire",
-    "marques": [
-     "La Vie Claire"
-    ],
-    "siege": "France",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Pionnier du bio en France. [285, 300]",
-    "sources": [
-     285,
-     300
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "boissons-innocent",
-    "groupe": "Innocent",
-    "marques": [
-     "Innocent"
-    ],
-    "siege": "Royaume-Uni (Londres)",
-    "siege_pays": "GB",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Jus innocent (racheté par Coca-Cola). [285, 300]",
-    "sources": [
-     285,
-     300
-    ],
-    "lieux_production": [
-     "Royaume-Uni"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "boissons-oasis",
-    "groupe": "Oasis (Suntory)",
-    "marques": [
-     "Oasis"
-    ],
-    "siege": "France",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Jus Oasis (Suntory). [285, 300]",
-    "sources": [
-     285,
-     300
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "cafe-costacoffee",
-    "groupe": "Costa Coffee (Whitbread)",
-    "marques": [
-     "Costa"
-    ],
-    "siege": "Royaume-Uni (Loughton)",
-    "siege_pays": "GB",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "N°2 européen du café (Whitbread). [285, 300]",
-    "sources": [
-     285,
-     300
-    ],
-    "lieux_production": [
-     "Royaume-Uni",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "cafe-nerpresso",
-    "groupe": "Nespresso (Nestlé)",
-    "marques": [
-     "Nespresso"
-    ],
-    "siege": "Suisse (Vevey)",
-    "siege_pays": "CH",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Machines et capsules Nespresso (Nestlé). [285, 300]",
-    "sources": [
-     285,
-     300
-    ],
-    "lieux_production": [
-     "Suisse"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "09": {
-  "groupes": [
-   {
-    "id": "pharma-recordati",
-    "groupe": "Recordati",
-    "marques": [
-     "Recordati"
-    ],
-    "siege": "Italie (Milan)",
-    "siege_pays": "IT",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Groupe pharmaceutique italien familial. [286]",
-    "sources": [
-     286
-    ],
-    "lieux_production": [
-     "Italie"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "pharma-menarini",
-    "groupe": "Menarini",
-    "marques": [
-     "Menarini"
-    ],
-    "siege": "Italie (Florence)",
-    "siege_pays": "IT",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Groupe familial italien. [286]",
-    "sources": [
-     286
-    ],
-    "lieux_production": [
-     "Italie"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "pharma-grunenthal",
-    "groupe": "Grünenthal",
-    "marques": [
-     "Grünenthal"
-    ],
-    "siege": "Allemagne (Aix-la-Chapelle)",
-    "siege_pays": "DE",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Familial allemand (antalgiques). [286]",
-    "sources": [
-     286
-    ],
-    "lieux_production": [
-     "Allemagne"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "09b": {
-  "groupes": [
-   {
-    "id": "beaute-lancome",
-    "groupe": "Lancôme (L'Oréal)",
-    "marques": [
-     "Lancôme"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Maquillage et soins de luxe (L'Oréal). [286]",
-    "sources": [
-     286
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "beaute-ysl-beaute",
-    "groupe": "YSL Beauté (LVMH)",
-    "marques": [
-     "Yves Saint Laurent Beauté"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Rouge à lèvres Rouge Pur Couture (LVMH). [286]",
-    "sources": [
-     286
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "beaute-dior-beaute",
-    "groupe": "Dior Beauté (LVMH)",
-    "marques": [
-     "Dior"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Parfums et maquillage Dior (LVMH). [286]",
-    "sources": [
-     286
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "beaute-labo",
-    "groupe": "Le Labo (Estée Lauder)",
-    "marques": [
-     "Le Labo"
-    ],
-    "siege": "États-Unis (New York)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Parfums sur mesure (Estée Lauder). [286]",
-    "sources": [
-     286
-    ],
-    "lieux_production": [
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
  "10": {
   "groupes": [
    {
@@ -2411,6 +1491,966 @@
     ],
     "lieux_production": [
      "France"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "01": {
+  "groupes": [
+   {
+    "id": "automobile-fiat",
+    "groupe": "Fiat (Stellantis)",
+    "marques": [
+     "Fiat",
+     "Abarth",
+     "Lancia"
+    ],
+    "siege": "Italie (Turin)",
+    "siege_pays": "IT",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Filiale Stellantis (Fiat, Abarth, Lancia). Panda, 500. [279]",
+    "sources": [
+     279
+    ],
+    "lieux_production": [
+     "Italie",
+     "Pologne",
+     "Brésil",
+     "Serbie"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   },
+   {
+    "id": "automobile-cupra",
+    "groupe": "Cupra (Seat/VW)",
+    "marques": [
+     "Cupra"
+    ],
+    "siege": "Espagne (Martorell)",
+    "siege_pays": "ES",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Marque sport de Seat (groupe VW). Formentor, Born électrique. [279]",
+    "sources": [
+     279
+    ],
+    "lieux_production": [
+     "Espagne"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   },
+   {
+    "id": "automobile-skoda",
+    "groupe": "Škoda (VW)",
+    "marques": [
+     "Škoda"
+    ],
+    "siege": "Tchéquie (Mladá Boleslav)",
+    "siege_pays": "CZ",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Filiale VW tchèque (Octavia, Fabia). [279]",
+    "sources": [
+     279
+    ],
+    "lieux_production": [
+     "Tchéquie",
+     "Inde",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   },
+   {
+    "id": "automobile-seat",
+    "groupe": "Seat (VW)",
+    "marques": [
+     "Seat"
+    ],
+    "siege": "Espagne (Martorell)",
+    "siege_pays": "ES",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Filiale VW espagnole (Ibiza, Leon). [279]",
+    "sources": [
+     279
+    ],
+    "lieux_production": [
+     "Espagne",
+     "Algérie"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   },
+   {
+    "id": "automobile-audi",
+    "groupe": "Audi (VW)",
+    "marques": [
+     "Audi",
+     "Audi Sport"
+    ],
+    "siege": "Allemagne (Ingolstadt)",
+    "siege_pays": "DE",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Filiale VW premium (A4, Q5, e-tron). [279]",
+    "sources": [
+     279
+    ],
+    "lieux_production": [
+     "Allemagne",
+     "Hongrie",
+     "Chine",
+     "Mexique"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   }
+  ]
+ },
+ "02": {
+  "groupes": [
+   {
+    "id": "motos-gasgas",
+    "groupe": "GasGas (KTM)",
+    "marques": [
+     "GasGas"
+    ],
+    "siege": "Espagne (Gerona)",
+    "siege_pays": "ES",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Filiale KTM (motos trial/enduro). [280]",
+    "sources": [
+     280
+    ],
+    "lieux_production": [
+     "Espagne",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "motos-derbi",
+    "groupe": "Derbi (Piaggio)",
+    "marques": [
+     "Derbi"
+    ],
+    "siege": "Espagne (Martorell)",
+    "siege_pays": "ES",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Filiale Piaggio (Senda). [280]",
+    "sources": [
+     280
+    ],
+    "lieux_production": [
+     "Espagne",
+     "Italie"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "motos-tvs",
+    "groupe": "TVS Motor",
+    "marques": [
+     "TVS",
+     "Norton"
+    ],
+    "siege": "Inde (Chennai)",
+    "siege_pays": "IN",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "N°3 indien, propriétaire de Norton (UK). [280]",
+    "sources": [
+     280
+    ],
+    "lieux_production": [
+     "Inde",
+     "UK"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "motos-hero",
+    "groupe": "Hero MotoCorp",
+    "marques": [
+     "Hero",
+     "Splendor"
+    ],
+    "siege": "Inde (Delhi)",
+    "siege_pays": "IN",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "N°1 mondial en volume (Splendor). [280]",
+    "sources": [
+     280
+    ],
+    "lieux_production": [
+     "Inde"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "03": {
+  "groupes": [
+   {
+    "id": "pneumatiques-ceat",
+    "groupe": "CEAT",
+    "marques": [
+     "CEAT"
+    ],
+    "siege": "Inde (Mumbai)",
+    "siege_pays": "IN",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Fabricant indien. [281]",
+    "sources": [
+     281
+    ],
+    "lieux_production": [
+     "Inde"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "04": {
+  "groupes": [
+   {
+    "id": "electromenager-grundig",
+    "groupe": "Grundig (Arcelik)",
+    "marques": [
+     "Grundig"
+    ],
+    "siege": "Turquie (Istanbul)",
+    "siege_pays": "TR",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Marque allemande historique, groupe turc Arcelik. [282]",
+    "sources": [
+     282
+    ],
+    "lieux_production": [
+     "Turquie"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "electromenager-toshiba",
+    "groupe": "Toshiba",
+    "marques": [
+     "Toshiba"
+    ],
+    "siege": "Japon (Tokyo)",
+    "siege_pays": "JP",
+    "statut": "vigilance",
+    "sous_categorie": "",
+    "commentaire": "Licence/marque (Midea pour l'électroménager). [282]",
+    "sources": [
+     282
+    ],
+    "lieux_production": [
+     "Japon",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "05": {
+  "groupes": [
+   {
+    "id": "televiseurs-blaupunkt",
+    "groupe": "Blaupunkt",
+    "marques": [
+     "Blaupunkt"
+    ],
+    "siege": "Allemagne (Hildesheim)",
+    "siege_pays": "DE",
+    "statut": "vigilance",
+    "sous_categorie": "",
+    "commentaire": "Marque allemande historique (licence). [283]",
+    "sources": [
+     283
+    ],
+    "lieux_production": [
+     "Allemagne"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "06": {
+  "groupes": [
+   {
+    "id": "informatique-honor",
+    "groupe": "Honor",
+    "marques": [
+     "Honor"
+    ],
+    "siege": "Chine (Shenzhen)",
+    "siege_pays": "CN",
+    "statut": "a_ecarter",
+    "sous_categorie": "",
+    "commentaire": "Ex-filiale Huawei, smartphones (Magic). [284]",
+    "sources": [
+     284
+    ],
+    "lieux_production": [
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "informatique-realme",
+    "groupe": "realme",
+    "marques": [
+     "realme"
+    ],
+    "siege": "Chine (Shenzhen)",
+    "siege_pays": "CN",
+    "statut": "a_ecarter",
+    "sous_categorie": "",
+    "commentaire": "Marque jeune du groupe BBK. [284]",
+    "sources": [
+     284
+    ],
+    "lieux_production": [
+     "Chine",
+     "Inde"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "audio-jbl-harman",
+    "groupe": "JBL (Harman)",
+    "marques": [
+     "JBL"
+    ],
+    "siege": "États-Unis (Los Angeles)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Enceintes nomades (Flip, Charge) — Harman/Samsung. [284]",
+    "sources": [
+     284
+    ],
+    "lieux_production": [
+     "USA",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "audio-steelseries",
+    "groupe": "SteelSeries",
+    "marques": [
+     "SteelSeries"
+    ],
+    "siege": "Danemark (Copenhague)",
+    "siege_pays": "DK",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Casques gaming (Arctis) — racheté par GN Store Nord. [284]",
+    "sources": [
+     284
+    ],
+    "lieux_production": [
+     "Danemark",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "audio-corsair",
+    "groupe": "Corsair",
+    "marques": [
+     "Corsair"
+    ],
+    "siege": "États-Unis (Fremont)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Composants PC gaming (claviers, RAM). [284]",
+    "sources": [
+     284
+    ],
+    "lieux_production": [
+     "USA",
+     "Chine",
+     "Taïwan"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "gaming-razer",
+    "groupe": "Razer",
+    "marques": [
+     "Razer"
+    ],
+    "siege": "Singapour/USA",
+    "siege_pays": "SG",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Périphériques gaming (souris, claviers). [284]",
+    "sources": [
+     284
+    ],
+    "lieux_production": [
+     "Chine",
+     "USA"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "photo-pentax",
+    "groupe": "Pentax (Ricoh)",
+    "marques": [
+     "Pentax"
+    ],
+    "siege": "Japon (Tokyo)",
+    "siege_pays": "JP",
+    "statut": "rang2",
+    "sous_categorie": "",
+    "commentaire": "Reflex APS-C (K-3) — Ricoh Imaging. [284]",
+    "sources": [
+     284
+    ],
+    "lieux_production": [
+     "Japon",
+     "Vietnam"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "07": {
+  "groupes": [
+   {
+    "id": "logiciels-orange-cyber",
+    "groupe": "Orange Cyberdefense",
+    "marques": [
+     "Orange Cyberdefense"
+    ],
+    "siege": "France",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Cybersécurité du groupe Orange. [284]",
+    "sources": [
+     284
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "logiciels-harfanglab",
+    "groupe": "HarfangLab",
+    "marques": [
+     "HarfangLab"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "EDR français souverain. [284]",
+    "sources": [
+     284
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "logiciels-huggingface",
+    "groupe": "Hugging Face",
+    "marques": [
+     "Hugging Face"
+    ],
+    "siege": "États-Unis/France",
+    "siege_pays": "FR",
+    "statut": "vigilance",
+    "sous_categorie": "",
+    "commentaire": "Plateforme de modèles open source (co-fondateur français, siège Paris/USA). [284]",
+    "sources": [
+     284
+    ],
+    "lieux_production": [
+     "France",
+     "USA"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "logiciels-aleph",
+    "groupe": "Aleph Alpha",
+    "marques": [
+     "Aleph Alpha"
+    ],
+    "siege": "Allemagne (Heidelberg)",
+    "siege_pays": "DE",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Modèles IA européens (luminous). [284]",
+    "sources": [
+     284
+    ],
+    "lieux_production": [
+     "Allemagne"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "08": {
+  "groupes": [
+   {
+    "id": "alimentation-monoprix",
+    "groupe": "Monoprix (Casino)",
+    "marques": [
+     "Monoprix",
+     "Monoprix Gourmet"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Enseigne alimentaire urbaine (Casino). [285, 300]",
+    "sources": [
+     285,
+     300
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-franprix",
+    "groupe": "Franprix (Casino)",
+    "marques": [
+     "Franprix"
+    ],
+    "siege": "France",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Proximité urbaine (Casino). [285, 300]",
+    "sources": [
+     285,
+     300
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-picard",
+    "groupe": "Picard",
+    "marques": [
+     "Picard"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "N°1 français du surgelé. [285, 300]",
+    "sources": [
+     285,
+     300
+    ],
+    "lieux_production": [
+     "France",
+     "Italie"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-nicolas",
+    "groupe": "Nicolas",
+    "marques": [
+     "Nicolas"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Caviste français (vin en bouteille). [285, 300]",
+    "sources": [
+     285,
+     300
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-biocoop",
+    "groupe": "Biocoop",
+    "marques": [
+     "Biocoop"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Coopérative de magasins bio. [285, 300]",
+    "sources": [
+     285,
+     300
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-naturalia",
+    "groupe": "Naturalia",
+    "marques": [
+     "Naturalia"
+    ],
+    "siege": "France",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Chaîne de magasins bio historique. [285, 300]",
+    "sources": [
+     285,
+     300
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "alimentation-la-vie-claire",
+    "groupe": "La Vie Claire",
+    "marques": [
+     "La Vie Claire"
+    ],
+    "siege": "France",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Pionnier du bio en France. [285, 300]",
+    "sources": [
+     285,
+     300
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "boissons-innocent",
+    "groupe": "Innocent",
+    "marques": [
+     "Innocent"
+    ],
+    "siege": "Royaume-Uni (Londres)",
+    "siege_pays": "GB",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Jus innocent (racheté par Coca-Cola). [285, 300]",
+    "sources": [
+     285,
+     300
+    ],
+    "lieux_production": [
+     "Royaume-Uni"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "boissons-oasis",
+    "groupe": "Oasis (Suntory)",
+    "marques": [
+     "Oasis"
+    ],
+    "siege": "France",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Jus Oasis (Suntory). [285, 300]",
+    "sources": [
+     285,
+     300
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "cafe-costacoffee",
+    "groupe": "Costa Coffee (Whitbread)",
+    "marques": [
+     "Costa"
+    ],
+    "siege": "Royaume-Uni (Loughton)",
+    "siege_pays": "GB",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "N°2 européen du café (Whitbread). [285, 300]",
+    "sources": [
+     285,
+     300
+    ],
+    "lieux_production": [
+     "Royaume-Uni",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "cafe-nerpresso",
+    "groupe": "Nespresso (Nestlé)",
+    "marques": [
+     "Nespresso"
+    ],
+    "siege": "Suisse (Vevey)",
+    "siege_pays": "CH",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Machines et capsules Nespresso (Nestlé). [285, 300]",
+    "sources": [
+     285,
+     300
+    ],
+    "lieux_production": [
+     "Suisse"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "09": {
+  "groupes": [
+   {
+    "id": "pharma-recordati",
+    "groupe": "Recordati",
+    "marques": [
+     "Recordati"
+    ],
+    "siege": "Italie (Milan)",
+    "siege_pays": "IT",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Groupe pharmaceutique italien familial. [286]",
+    "sources": [
+     286
+    ],
+    "lieux_production": [
+     "Italie"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "pharma-menarini",
+    "groupe": "Menarini",
+    "marques": [
+     "Menarini"
+    ],
+    "siege": "Italie (Florence)",
+    "siege_pays": "IT",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Groupe familial italien. [286]",
+    "sources": [
+     286
+    ],
+    "lieux_production": [
+     "Italie"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "pharma-grunenthal",
+    "groupe": "Grünenthal",
+    "marques": [
+     "Grünenthal"
+    ],
+    "siege": "Allemagne (Aix-la-Chapelle)",
+    "siege_pays": "DE",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Familial allemand (antalgiques). [286]",
+    "sources": [
+     286
+    ],
+    "lieux_production": [
+     "Allemagne"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "09b": {
+  "groupes": [
+   {
+    "id": "beaute-lancome",
+    "groupe": "Lancôme (L'Oréal)",
+    "marques": [
+     "Lancôme"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Maquillage et soins de luxe (L'Oréal). [286]",
+    "sources": [
+     286
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "beaute-ysl-beaute",
+    "groupe": "YSL Beauté (LVMH)",
+    "marques": [
+     "Yves Saint Laurent Beauté"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Rouge à lèvres Rouge Pur Couture (LVMH). [286]",
+    "sources": [
+     286
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "beaute-dior-beaute",
+    "groupe": "Dior Beauté (LVMH)",
+    "marques": [
+     "Dior"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Parfums et maquillage Dior (LVMH). [286]",
+    "sources": [
+     286
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "beaute-labo",
+    "groupe": "Le Labo (Estée Lauder)",
+    "marques": [
+     "Le Labo"
+    ],
+    "siege": "États-Unis (New York)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Parfums sur mesure (Estée Lauder). [286]",
+    "sources": [
+     286
+    ],
+    "lieux_production": [
+     "USA"
     ],
     "certifications": [],
     "produits": []
