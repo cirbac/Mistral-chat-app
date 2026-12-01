@@ -1,0 +1,172 @@
+{
+ "10": {
+  "groupes": [
+   {
+    "id": "vetements-chaussures-et-sport-etam",
+    "groupe": "Etam",
+    "marques": [
+     "Etam"
+    ],
+    "siege": "France (Clichy)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "Prêt-à-porter grand public",
+    "commentaire": "Groupe français de lingerie et prêt-à-porter fondé en 1916. [572]",
+    "sources": [
+     572
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "vetements-chaussures-et-sport-etam-lingerie-etam",
+      "nom": "Lingerie Etam",
+      "assemblage": "France",
+      "origine_pieces": "France, Chine",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "vetements-chaussures-et-sport-princesse-tam-tam",
+    "groupe": "Princesse tam tam",
+    "marques": [
+     "Princesse tam tam"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "Prêt-à-porter grand public",
+    "commentaire": "Marque parisienne de lingerie et maillots de bain fondée en 1985. [573]",
+    "sources": [
+     573
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "vetements-chaussures-et-sport-princesse-tam-tam-maillot-de-bain-princesse-tam-tam",
+      "nom": "Maillot de bain Princesse tam tam",
+      "assemblage": "France",
+      "origine_pieces": "France, Chine",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "vetements-chaussures-et-sport-undiz",
+    "groupe": "Undiz",
+    "marques": [
+     "Undiz"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "Prêt-à-porter grand public",
+    "commentaire": "Marque de lingerie jeune du groupe Etam, fondée en 2007. [574]",
+    "sources": [
+     574
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "vetements-chaussures-et-sport-undiz-lingerie-undiz",
+      "nom": "Lingerie Undiz",
+      "assemblage": "France",
+      "origine_pieces": "France",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "vetements-chaussures-et-sport-camaieu",
+    "groupe": "Camaïeu",
+    "marques": [
+     "Camaïeu"
+    ],
+    "siege": "France (Roubaix)",
+    "siege_pays": "FR",
+    "statut": "vigilance",
+    "sous_categorie": "Prêt-à-porter grand public",
+    "commentaire": "Marque française de prêt-à-porter féminin fondée en 1975 (reprise par HPB/Foncière). Vigilance. [575]",
+    "sources": [
+     575
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "vetements-chaussures-et-sport-camaieu-manteau-camaieu",
+      "nom": "Manteau Camaïeu",
+      "assemblage": "France",
+      "origine_pieces": "Chine, France",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "vetements-chaussures-et-sport-yse",
+    "groupe": "Ysé",
+    "marques": [
+     "Ysé"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "Prêt-à-porter grand public",
+    "commentaire": "Marque parisienne de prêt-à-porter féminin responsable fondée en 2013. [576]",
+    "sources": [
+     576
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "vetements-chaussures-et-sport-yse-robe-yse",
+      "nom": "Robe Ysé",
+      "assemblage": "France",
+      "origine_pieces": "France, Portugal",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ "07": {
+  "groupes": [
+   {
+    "id": "logiciels-et-applications-tor-browser",
+    "groupe": "Tor Browser",
+    "marques": [
+     "Tor"
+    ],
+    "siege": "États-Unis (projet Tor, non lucratif)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "Navigateurs web",
+    "commentaire": "Navigateur anonyme du projet Tor (États-Unis). Hors de vos zones. [571]",
+    "sources": [
+     571
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "logiciels-et-applications-tor-browser-navigateur-tor",
+      "nom": "Navigateur Tor",
+      "assemblage": "États-Unis (service numérique)",
+      "origine_pieces": "États-Unis",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   }
+  ]
+ }
+}

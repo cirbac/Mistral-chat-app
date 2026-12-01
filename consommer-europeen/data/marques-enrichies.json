@@ -1312,5 +1312,29 @@
  "logiciels-et-applications-brave": {
   "domaine": "brave.com",
   "histoire": "Navigateur lancé en 2016 par Brendan Eich (cofondateur de Mozilla), basé sur Chromium."
+ },
+ "logiciels-et-applications-tor-browser": {
+  "domaine": "torproject.org",
+  "histoire": "Navigateur basé sur Firefox développé par le projet Tor (ONG américaine) pour l'anonymat en ligne."
+ },
+ "vetements-chaussures-et-sport-etam": {
+  "domaine": "etam.com",
+  "histoire": "Groupe français fondé en 1916, leader européen de la lingerie, présent dans 50 pays."
+ },
+ "vetements-chaussures-et-sport-princesse-tam-tam": {
+  "domaine": "princessetamtam.com",
+  "histoire": "Marque parisienne fondée en 1985, spécialiste de la lingerie et des maillots de bain colorés."
+ },
+ "vetements-chaussures-et-sport-undiz": {
+  "domaine": "undiz.com",
+  "histoire": "Marque lancée en 2007 par le groupe Etam, lingerie jeune à prix accessibles."
+ },
+ "vetements-chaussures-et-sport-camaieu": {
+  "domaine": "camaieu.com",
+  "histoire": "Marque nordiste fondée en 1975 à Roubaix, connue pour ses basiques féminins."
+ },
+ "vetements-chaussures-et-sport-yse": {
+  "domaine": "yyse.com",
+  "histoire": "Marque parisienne fondée en 2013 par Anna Rose, prêt-à-porter féminin à fabrication majoritairement européenne."
  }
 }

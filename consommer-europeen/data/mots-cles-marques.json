@@ -7505,5 +7505,50 @@
   "bloqueur pub",
   "usa",
   "chromium"
+ ],
+ "logiciels-et-applications-tor-browser": [
+  "tor",
+  "navigateur anonyme",
+  "vie privee",
+  "onion",
+  "usa"
+ ],
+ "vetements-chaussures-et-sport-etam": [
+  "etam",
+  "lingerie",
+  "sous-vetements",
+  "pret a porter",
+  "france",
+  "clichy"
+ ],
+ "vetements-chaussures-et-sport-princesse-tam-tam": [
+  "princesse tam tam",
+  "lingerie",
+  "maillot de bain",
+  "france",
+  "paris"
+ ],
+ "vetements-chaussures-et-sport-undiz": [
+  "undiz",
+  "lingerie",
+  "jeune",
+  "etam",
+  "france"
+ ],
+ "vetements-chaussures-et-sport-camaieu": [
+  "camaieu",
+  "pret a porter",
+  "femme",
+  "manteau",
+  "france",
+  "roubaix"
+ ],
+ "vetements-chaussures-et-sport-yse": [
+  "yse",
+  "robe",
+  "pret a porter feminin",
+  "responsable",
+  "paris",
+  "france"
  ]
 }
