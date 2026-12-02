@@ -1,167 +1,4 @@
 {
- "01": {
-  "groupes": [
-   {
-    "id": "auto-alpine",
-    "groupe": "Alpine (Renault)",
-    "marques": [
-     "Alpine"
-    ],
-    "siege": "France (Dieppe)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Marque sport de Renault (A110). [321, 330]",
-    "sources": [
-     321,
-     330
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "auto-dacia",
-    "groupe": "Dacia (Renault)",
-    "marques": [
-     "Dacia"
-    ],
-    "siege": "Roumanie (Pitești)",
-    "siege_pays": "RO",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Filiale Renault low-cost (Sandero, Duster). [321, 330]",
-    "sources": [
-     321,
-     330
-    ],
-    "lieux_production": [
-     "Roumanie",
-     "Maroc",
-     "Algérie"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "auto-zeekr",
-    "groupe": "Zeekr (Geely)",
-    "marques": [
-     "Zeekr"
-    ],
-    "siege": "Chine (Hangzhou)",
-    "siege_pays": "CN",
-    "statut": "a_ecarter",
-    "sous_categorie": "",
-    "commentaire": "Marque VE premium de Geely. [321, 330]",
-    "sources": [
-     321,
-     330
-    ],
-    "lieux_production": [
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "auto-neta",
-    "groupe": "Neta (Hozone)",
-    "marques": [
-     "Neta"
-    ],
-    "siege": "Chine",
-    "siege_pays": "CN",
-    "statut": "a_ecarter",
-    "sous_categorie": "",
-    "commentaire": "VE chinois abordables. [321, 330]",
-    "sources": [
-     321,
-     330
-    ],
-    "lieux_production": [
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "03": {
-  "groupes": [
-   {
-    "id": "pneus-general-tire",
-    "groupe": "General Tire (Continental)",
-    "marques": [
-     "General Tire"
-    ],
-    "siege": "Allemagne/USA",
-    "siege_pays": "DE",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Marque 4x4 (Continental). [321, 330]",
-    "sources": [
-     321,
-     330
-    ],
-    "lieux_production": [
-     "Allemagne",
-     "USA",
-     "Maroc"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "pneus-bfg",
-    "groupe": "BFGoodrich (Michelin)",
-    "marques": [
-     "BFGoodrich"
-    ],
-    "siege": "USA",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Tout-terrain (Michelin). [321, 330]",
-    "sources": [
-     321,
-     330
-    ],
-    "lieux_production": [
-     "USA",
-     "Mexique"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "pneus-debica",
-    "groupe": "Debica/Sava/Fulda (Goodyear)",
-    "marques": [
-     "Debica",
-     "Sava",
-     "Fulda"
-    ],
-    "siege": "Pologne",
-    "siege_pays": "PL",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Marques budget (Goodyear). [321, 330]",
-    "sources": [
-     321,
-     330
-    ],
-    "lieux_production": [
-     "Pologne",
-     "Turquie"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
  "18": {
   "groupes": [
    {
@@ -293,6 +130,201 @@
     "lieux_production": [
      "Ukraine",
      "Pologne"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "01": {
+  "groupes": [
+   {
+    "id": "auto-alpine",
+    "groupe": "Alpine (Renault)",
+    "marques": [
+     "Alpine"
+    ],
+    "siege": "France (Dieppe)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Marque sport de Renault (A110). [321, 330]",
+    "sources": [
+     321,
+     330
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   },
+   {
+    "id": "auto-dacia",
+    "groupe": "Dacia (Renault)",
+    "marques": [
+     "Dacia"
+    ],
+    "siege": "Roumanie (Pitești)",
+    "siege_pays": "RO",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Filiale Renault low-cost (Sandero, Duster). [321, 330]",
+    "sources": [
+     321,
+     330
+    ],
+    "lieux_production": [
+     "Roumanie",
+     "Maroc",
+     "Algérie"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   },
+   {
+    "id": "auto-zeekr",
+    "groupe": "Zeekr (Geely)",
+    "marques": [
+     "Zeekr"
+    ],
+    "siege": "Chine (Hangzhou)",
+    "siege_pays": "CN",
+    "statut": "a_ecarter",
+    "sous_categorie": "",
+    "commentaire": "Marque VE premium de Geely. [321, 330]",
+    "sources": [
+     321,
+     330
+    ],
+    "lieux_production": [
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   },
+   {
+    "id": "auto-neta",
+    "groupe": "Neta (Hozone)",
+    "marques": [
+     "Neta"
+    ],
+    "siege": "Chine",
+    "siege_pays": "CN",
+    "statut": "a_ecarter",
+    "sous_categorie": "",
+    "commentaire": "VE chinois abordables. [321, 330]",
+    "sources": [
+     321,
+     330
+    ],
+    "lieux_production": [
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": [],
+    "aliases": [
+     "voiture",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique"
+    ]
+   }
+  ]
+ },
+ "03": {
+  "groupes": [
+   {
+    "id": "pneus-general-tire",
+    "groupe": "General Tire (Continental)",
+    "marques": [
+     "General Tire"
+    ],
+    "siege": "Allemagne/USA",
+    "siege_pays": "DE",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Marque 4x4 (Continental). [321, 330]",
+    "sources": [
+     321,
+     330
+    ],
+    "lieux_production": [
+     "Allemagne",
+     "USA",
+     "Maroc"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "pneus-bfg",
+    "groupe": "BFGoodrich (Michelin)",
+    "marques": [
+     "BFGoodrich"
+    ],
+    "siege": "USA",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Tout-terrain (Michelin). [321, 330]",
+    "sources": [
+     321,
+     330
+    ],
+    "lieux_production": [
+     "USA",
+     "Mexique"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "pneus-debica",
+    "groupe": "Debica/Sava/Fulda (Goodyear)",
+    "marques": [
+     "Debica",
+     "Sava",
+     "Fulda"
+    ],
+    "siege": "Pologne",
+    "siege_pays": "PL",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Marques budget (Goodyear). [321, 330]",
+    "sources": [
+     321,
+     330
+    ],
+    "lieux_production": [
+     "Pologne",
+     "Turquie"
     ],
     "certifications": [],
     "produits": []

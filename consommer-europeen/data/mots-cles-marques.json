@@ -1062,7 +1062,13 @@
   "rav4",
   "ravage",
   "voiture",
-  "yaris"
+  "yaris",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique",
+  "electrique"
  ],
  "automobile-honda": [
   "civic",
@@ -1070,7 +1076,13 @@
   "hr-v",
   "hybride",
   "jazz",
-  "voiture"
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique",
+  "electrique"
  ],
  "automobile-ford": [
   "explorer",
@@ -1079,20 +1091,38 @@
   "puma",
   "suv",
   "voiture",
-  "électrique"
+  "électrique",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique",
+  "citadine"
  ],
  "automobile-gm": [
   "cadillac",
   "chevrolet",
   "suv",
-  "voiture"
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique",
+  "electrique"
  ],
  "automobile-byd": [
   "atto",
   "dolphin",
   "seal",
   "voiture",
-  "électrique"
+  "électrique",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique",
+  "citadine"
  ],
  "automobile-tesla": [
   "model 3",
@@ -1100,7 +1130,13 @@
   "model x",
   "model y",
   "voiture",
-  "électrique"
+  "électrique",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique",
+  "citadine"
  ],
  "motos-et-scooters-piaggio-group": [
   "aprilia",
@@ -4874,16 +4910,40 @@
   "pizza hut"
  ],
  "auto-alpine": [
-  "alpine"
+  "alpine",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "auto-dacia": [
-  "dacia"
+  "dacia",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "auto-zeekr": [
-  "zeekr"
+  "zeekr",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "auto-neta": [
-  "neta"
+  "neta",
+  "voiture",
+  "auto",
+  "automobile",
+  "vehicule",
+  "constructeur",
+  "voiture electrique"
  ],
  "pneus-general-tire": [
   "general tire"

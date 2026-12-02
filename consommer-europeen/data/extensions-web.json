@@ -1295,6 +1295,14 @@
       "certifications": [],
       "note": "Produites à Onnaing (TMMF) ; ~1 250 véhicules/jour en 2026 [147][148]."
      }
+    ],
+    "aliases": [
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique",
+     "electrique"
     ]
    },
    {
@@ -1324,6 +1332,14 @@
       "certifications": [],
       "note": "Coentreprise Sony Honda [150]."
      }
+    ],
+    "aliases": [
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique",
+     "electrique"
     ]
    },
    {
@@ -1342,7 +1358,15 @@
     ],
     "lieux_production": [],
     "certifications": [],
-    "produits": []
+    "produits": [],
+    "aliases": [
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique",
+     "citadine"
+    ]
    },
    {
     "id": "automobile-gm",
@@ -1363,7 +1387,15 @@
     ],
     "lieux_production": [],
     "certifications": [],
-    "produits": []
+    "produits": [],
+    "aliases": [
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique",
+     "electrique"
+    ]
    },
    {
     "id": "automobile-byd",
@@ -1379,7 +1411,13 @@
      "byd",
      "dolphin",
      "atto",
-     "seal"
+     "seal",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique",
+     "citadine"
     ],
     "siege": "Chine (Shenzhen)",
     "siege_pays": "CN",
@@ -1414,7 +1452,13 @@
      "tesla",
      "model 3",
      "model y",
-     "cybertruck"
+     "cybertruck",
+     "auto",
+     "automobile",
+     "vehicule",
+     "constructeur",
+     "voiture electrique",
+     "citadine"
     ],
     "siege": "États-Unis (Austin, Texas)",
     "siege_pays": "US",
