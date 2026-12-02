@@ -1,0 +1,62 @@
+{
+ "vetements-chaussures-et-sport-desigual": [
+  {
+   "id": "vetements-chaussures-et-sport-desigual-jean-desigual",
+   "nom": "Jean Desigual",
+   "assemblage": "Espagne",
+   "origine_pieces": "Chine, Espagne",
+   "certifications": [],
+   "note": ""
+  }
+ ],
+ "montres-bijoux-optique-et-objets-connectes-bucherer": [
+  {
+   "id": "montres-bijoux-optique-et-objets-connectes-bucherer-montre-carl-f-bucherer",
+   "nom": "Montre Carl F. Bucherer",
+   "assemblage": "Suisse",
+   "origine_pieces": "Suisse",
+   "certifications": [],
+   "note": ""
+  }
+ ],
+ "transport-et-mobilite-blablabus": [
+  {
+   "id": "transport-et-mobilite-blablabus-billet-de-bus-blablabus",
+   "nom": "Billet de bus BlaBlaBus",
+   "assemblage": "France (service numérique)",
+   "origine_pieces": "France",
+   "certifications": [],
+   "note": ""
+  }
+ ],
+ "transport-et-mobilite-karos": [
+  {
+   "id": "transport-et-mobilite-karos-trajet-covoiturage-karos",
+   "nom": "Trajet covoiturage Karos",
+   "assemblage": "France (service numérique)",
+   "origine_pieces": "France",
+   "certifications": [],
+   "note": ""
+  }
+ ],
+ "transport-et-mobilite-klaxit": [
+  {
+   "id": "transport-et-mobilite-klaxit-trajet-covoiturage-klaxit",
+   "nom": "Trajet covoiturage Klaxit",
+   "assemblage": "France (service numérique)",
+   "origine_pieces": "France",
+   "certifications": [],
+   "note": ""
+  }
+ ],
+ "restauration-et-livraison-de-repas-la-boite-a-pizza": [
+  {
+   "id": "restauration-et-livraison-de-repas-la-boite-a-pizza-pizza-a-emporter-la-boite-a-pizza",
+   "nom": "Pizza à emporter La Boîte à Pizza",
+   "assemblage": "France",
+   "origine_pieces": "France",
+   "certifications": [],
+   "note": ""
+  }
+ ]
+}

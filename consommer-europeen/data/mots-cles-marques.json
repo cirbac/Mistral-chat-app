@@ -7670,5 +7670,51 @@
   "responsable",
   "paris",
   "france"
+ ],
+ "vetements-chaussures-et-sport-desigual": [
+  "desigual",
+  "vetement colore",
+  "patchwork",
+  "espagne",
+  "barcelone"
+ ],
+ "montres-bijoux-optique-et-objets-connectes-bucherer": [
+  "bucherer",
+  "carl f bucherer",
+  "montre",
+  "bijou",
+  "suisse",
+  "lucerne"
+ ],
+ "transport-et-mobilite-blablabus": [
+  "blablabus",
+  "bus",
+  "voyage",
+  "pas cher",
+  "france",
+  "ouibus"
+ ],
+ "transport-et-mobilite-karos": [
+  "karos",
+  "covoiturage",
+  "quotidien",
+  "domicile travail",
+  "france",
+  "app"
+ ],
+ "transport-et-mobilite-klaxit": [
+  "klaxit",
+  "covoiturage",
+  "domicile travail",
+  "france",
+  "app"
+ ],
+ "restauration-et-livraison-de-repas-la-boite-a-pizza": [
+  "la boite a pizza",
+  "pizza",
+  "livraison",
+  "emporter",
+  "france",
+  "nantes"
  ]
 }

@@ -1,0 +1,181 @@
+{
+ "10": {
+  "groupes": [
+   {
+    "id": "vetements-chaussures-et-sport-desigual",
+    "groupe": "Desigual",
+    "marques": [
+     "Desigual"
+    ],
+    "siege": "Espagne (Barcelone)",
+    "siege_pays": "ES",
+    "statut": "rang1",
+    "sous_categorie": "Prêt-à-porter grand public",
+    "commentaire": "Marque espagnole de vêtements colorés fondée en 1984 (designs patchwork). UE. [577]",
+    "sources": [
+     577
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "vetements-chaussures-et-sport-desigual-jean-desigual",
+      "nom": "Jean Desigual",
+      "assemblage": "Espagne",
+      "origine_pieces": "Chine, Espagne",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ "15": {
+  "groupes": [
+   {
+    "id": "transport-et-mobilite-blablabus",
+    "groupe": "BlaBlaBus",
+    "marques": [
+     "BlaBlaBus"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "Rail, autocar et location",
+    "commentaire": "Service de bus longue distance de BlaBlaCar (ex-Ouibus). [579]",
+    "sources": [
+     579
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "transport-et-mobilite-blablabus-billet-de-bus-blablabus",
+      "nom": "Billet de bus BlaBlaBus",
+      "assemblage": "France (service numérique)",
+      "origine_pieces": "France",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "transport-et-mobilite-karos",
+    "groupe": "Karos",
+    "marques": [
+     "Karos"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "Rail, autocar et location",
+    "commentaire": "Application française de covoiturage du quotidien (trajets domicile-travail). [580]",
+    "sources": [
+     580
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "transport-et-mobilite-karos-trajet-covoiturage-karos",
+      "nom": "Trajet covoiturage Karos",
+      "assemblage": "France (service numérique)",
+      "origine_pieces": "France",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "transport-et-mobilite-klaxit",
+    "groupe": "Klaxit",
+    "marques": [
+     "Klaxit"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "Rail, autocar et location",
+    "commentaire": "Application française de covoiturage domicile-travail (rachetée par Blablacar en 2024? non — par...). [581]",
+    "sources": [
+     581
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "transport-et-mobilite-klaxit-trajet-covoiturage-klaxit",
+      "nom": "Trajet covoiturage Klaxit",
+      "assemblage": "France (service numérique)",
+      "origine_pieces": "France",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ "19": {
+  "groupes": [
+   {
+    "id": "montres-bijoux-optique-et-objets-connectes-bucherer",
+    "groupe": "Bucherer",
+    "marques": [
+     "Bucherer",
+     "Carl F. Bucherer"
+    ],
+    "siege": "Suisse (Lucerne)",
+    "siege_pays": "CH",
+    "statut": "rang1",
+    "sous_categorie": "Bijouterie",
+    "commentaire": "Joaillier-horloger suisse familial fondé en 1888 (Carl F. Bucherer, Rolex). UE. [578]",
+    "sources": [
+     578
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "montres-bijoux-optique-et-objets-connectes-bucherer-montre-carl-f-bucherer",
+      "nom": "Montre Carl F. Bucherer",
+      "assemblage": "Suisse",
+      "origine_pieces": "Suisse",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ "21": {
+  "groupes": [
+   {
+    "id": "restauration-et-livraison-de-repas-la-boite-a-pizza",
+    "groupe": "La Boîte à Pizza",
+    "marques": [
+     "La Boîte à Pizza"
+    ],
+    "siege": "France (Nantes)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "Livraison de repas et anti-gaspillage",
+    "commentaire": "Chaîne française de pizzas à emporter/livraison fondée en 1993. [582]",
+    "sources": [
+     582
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "restauration-et-livraison-de-repas-la-boite-a-pizza-pizza-a-emporter-la-boite-a-pizza",
+      "nom": "Pizza à emporter La Boîte à Pizza",
+      "assemblage": "France",
+      "origine_pieces": "France",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   }
+  ]
+ }
+}

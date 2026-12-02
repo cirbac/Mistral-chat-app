@@ -3662,7 +3662,8 @@
    "domaine": "desigual.com",
    "histoire": "Marque barcelonaise fondée en 1984 par Thomas Meyer, célèbre pour ses motifs colorés."
   },
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-02"
  },
  {
   "num": "19",
@@ -3698,7 +3699,8 @@
    "domaine": "bucherer.com",
    "histoire": "Maison suisse fondée en 1888 à Lucerne, joaillier et créateur de la marque horlogère Carl F. Bucherer."
   },
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-02"
  },
  {
   "num": "15",
@@ -3733,7 +3735,8 @@
    "domaine": "blablabus.com",
    "histoire": "Service de bus longue distance lancé par BlaBlaCar en 2019 (reprise d'Ouibus), présent dans une vingtaine de pays."
   },
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-02"
  },
  {
   "num": "15",
@@ -3768,7 +3771,8 @@
    "domaine": "karos.fr",
    "histoire": "Startup française fondée en 2016, spécialisée dans le covoiturage du quotidien avec subventions employeur."
   },
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-02"
  },
  {
   "num": "15",
@@ -3802,7 +3806,8 @@
    "domaine": "klaxit.com",
    "histoire": "Application française de covoiturage du quotidien fondée en 2017, partenaire des collectivités."
   },
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-02"
  },
  {
   "num": "21",
@@ -3837,7 +3842,8 @@
    "domaine": "laboiteapizza.com",
    "histoire": "Chaîne française fondée en 1993 à Nantes, spécialisée dans la pizza à emporter et en livraison."
   },
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-02"
  },
  {
   "num": "21",

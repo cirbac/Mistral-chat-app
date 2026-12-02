@@ -1336,5 +1336,29 @@
  "vetements-chaussures-et-sport-yse": {
   "domaine": "yyse.com",
   "histoire": "Marque parisienne fondée en 2013 par Anna Rose, prêt-à-porter féminin à fabrication majoritairement européenne."
+ },
+ "vetements-chaussures-et-sport-desigual": {
+  "domaine": "desigual.com",
+  "histoire": "Marque barcelonaise fondée en 1984 par Thomas Meyer, célèbre pour ses motifs colorés."
+ },
+ "montres-bijoux-optique-et-objets-connectes-bucherer": {
+  "domaine": "bucherer.com",
+  "histoire": "Maison suisse fondée en 1888 à Lucerne, joaillier et créateur de la marque horlogère Carl F. Bucherer."
+ },
+ "transport-et-mobilite-blablabus": {
+  "domaine": "blablabus.com",
+  "histoire": "Service de bus longue distance lancé par BlaBlaCar en 2019 (reprise d'Ouibus), présent dans une vingtaine de pays."
+ },
+ "transport-et-mobilite-karos": {
+  "domaine": "karos.fr",
+  "histoire": "Startup française fondée en 2016, spécialisée dans le covoiturage du quotidien avec subventions employeur."
+ },
+ "transport-et-mobilite-klaxit": {
+  "domaine": "klaxit.com",
+  "histoire": "Application française de covoiturage du quotidien fondée en 2017, partenaire des collectivités."
+ },
+ "restauration-et-livraison-de-repas-la-boite-a-pizza": {
+  "domaine": "laboiteapizza.com",
+  "histoire": "Chaîne française fondée en 1993 à Nantes, spécialisée dans la pizza à emporter et en livraison."
  }
 }
