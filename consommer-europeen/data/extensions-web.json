@@ -1499,8 +1499,10 @@
     "siege_pays": "KR",
     "statut": "rang2",
     "sous_categorie": "Marques de téléviseurs",
-    "commentaire": "Groupe sud-coréen. TV produites notamment en Slovaquie/Hongrie pour l'Europe.",
-    "sources": [],
+    "commentaire": "Groupe sud-coréen. TV produites notamment en Slovaquie/Hongrie pour l'Europe. [598]",
+    "sources": [
+     598
+    ],
     "lieux_production": [
      "Slovaquie",
      "Hongrie"

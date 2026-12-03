@@ -185,61 +185,71 @@
   "type": "source",
   "gid": "electromenager-liebherr",
   "texte": "Wikipédie — Liebherr — https://fr.wikipedia.org/wiki/Liebherr",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-03"
  },
  {
   "type": "source",
   "gid": "electromenager-electrolux",
   "texte": "Wikipédie — Electrolux — https://fr.wikipedia.org/wiki/Electrolux",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-03"
  },
  {
   "type": "source",
   "gid": "electromenager-smeg",
   "texte": "Wikipédie — Smeg — https://fr.wikipedia.org/wiki/Smeg",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-03"
  },
  {
   "type": "source",
   "gid": "electromenager-amica",
   "texte": "Wikipédie — Amica — https://fr.wikipedia.org/wiki/Amica",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-03"
  },
  {
   "type": "source",
   "gid": "electromenager-lg-electronics",
   "texte": "Wikipédie — LG Electronics — https://fr.wikipedia.org/wiki/LG_Electronics",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-03"
  },
  {
   "type": "source",
   "gid": "electromenager-groupe-seb",
   "texte": "Wikipédie — Groupe SEB — https://fr.wikipedia.org/wiki/Groupe_SEB",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-03"
  },
  {
   "type": "source",
   "gid": "electromenager-de-longhi",
   "texte": "Wikipédie — De'Longhi — https://fr.wikipedia.org/wiki/De%2527Longhi",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-03"
  },
  {
   "type": "source",
   "gid": "electromenager-panasonic",
   "texte": "Wikipédie — Panasonic — https://fr.wikipedia.org/wiki/Panasonic",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-03"
  },
  {
   "type": "source",
   "gid": "televiseurs-lg-electronics",
   "texte": "Wikipédie — LG Electronics — https://fr.wikipedia.org/wiki/LG_Electronics",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-03"
  },
  {
   "type": "source",
   "gid": "televiseurs-samsung",
   "texte": "Wikipédie — Samsung — https://fr.wikipedia.org/wiki/Samsung",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-03"
  },
  {
   "type": "source",
