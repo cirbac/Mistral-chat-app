@@ -7776,5 +7776,54 @@
   "emporter",
   "france",
   "nantes"
+ ],
+ "restauration-et-livraison-de-repas-nyssen": [
+  "nyssen",
+  "boulangerie",
+  "patisserie",
+  "tarte",
+  "lyon",
+  "france"
+ ],
+ "voyage-et-plein-air-simond": [
+  "simond",
+  "alpinisme",
+  "piolet",
+  "corde",
+  "crampon",
+  "chamonix",
+  "france",
+  "escalade"
+ ],
+ "voyage-et-plein-air-alpinestars": [
+  "alpinestars",
+  "casque",
+  "moto",
+  "vtt",
+  "protection",
+  "italie"
+ ],
+ "voyage-et-plein-air-dainese": [
+  "dainese",
+  "blouson moto",
+  "airbag",
+  "casque",
+  "ski",
+  "italie"
+ ],
+ "hygiene-sante-spasfon": [
+  "spasfon",
+  "antispasmodique",
+  "ventre",
+  "douleur",
+  "france",
+  "pharmacie"
+ ],
+ "hygiene-sante-strepsils": [
+  "strepsils",
+  "pastille",
+  "gorge",
+  "mal de gorge",
+  "reckitt"
  ]
 }

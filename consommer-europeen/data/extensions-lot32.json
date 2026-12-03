@@ -1,0 +1,176 @@
+{
+ "11": {
+  "groupes": [
+   {
+    "id": "voyage-et-plein-air-simond",
+    "groupe": "Simond",
+    "marques": [
+     "Simond"
+    ],
+    "siege": "France (Chamonix)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "Sacs à dos et vêtements de montagne",
+    "commentaire": "Fabricant chamoniard d'équipement d'alpinisme (cordes, piolets, crampons) fondé en 1860. [584]",
+    "sources": [
+     584
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "voyage-et-plein-air-simond-piolet-simond",
+      "nom": "Piolet Simond",
+      "assemblage": "France",
+      "origine_pieces": "France, Italie",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "voyage-et-plein-air-alpinestars",
+    "groupe": "Alpinestars",
+    "marques": [
+     "Alpinestars"
+    ],
+    "siege": "Italie (Asolo)",
+    "siege_pays": "IT",
+    "statut": "rang1",
+    "sous_categorie": "Sacs à dos et vêtements de montagne",
+    "commentaire": "Équipementier italien de moto et VTT (casques, bottes, protections) fondé en 1999. UE. [585]",
+    "sources": [
+     585
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "voyage-et-plein-air-alpinestars-casque-alpinestars",
+      "nom": "Casque Alpinestars",
+      "assemblage": "Italie",
+      "origine_pieces": "Italie, Chine",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "voyage-et-plein-air-dainese",
+    "groupe": "Dainese",
+    "marques": [
+     "Dainese"
+    ],
+    "siege": "Italie (Vicenza)",
+    "siege_pays": "IT",
+    "statut": "rang1",
+    "sous_categorie": "Sacs à dos et vêtements de montagne",
+    "commentaire": "Équipementier italien de moto et ski (blousons airbag, casques) fondé en 1972. UE. [586]",
+    "sources": [
+     586
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "voyage-et-plein-air-dainese-blouson-airbag-dainese",
+      "nom": "Blouson airbag Dainese",
+      "assemblage": "Italie",
+      "origine_pieces": "Italie, Roumanie",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ "21": {
+  "groupes": [
+   {
+    "id": "restauration-et-livraison-de-repas-nyssen",
+    "groupe": "Nyssen",
+    "marques": [
+     "Nyssen"
+    ],
+    "siege": "France (Lyon)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "Restauration rapide et cafés",
+    "commentaire": "Boulangerie-pâtisserie française fondée en 1930 à Lyon. [583]",
+    "sources": [
+     583
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "restauration-et-livraison-de-repas-nyssen-tarte-nyssen",
+      "nom": "Tarte Nyssen",
+      "assemblage": "France",
+      "origine_pieces": "France",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ "09": {
+  "groupes": [
+   {
+    "id": "hygiene-sante-spasfon",
+    "groupe": "Spasfon",
+    "marques": [
+     "Spasfon"
+    ],
+    "siege": "France",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "Santé grand public",
+    "commentaire": "Antispasmodique français (phloroglucinol). [587]",
+    "sources": [
+     587
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "hygiene-sante-spasfon-spasfon-comprimes",
+      "nom": "Spasfon (comprimés)",
+      "assemblage": "France",
+      "origine_pieces": "France",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   },
+   {
+    "id": "hygiene-sante-strepsils",
+    "groupe": "Strepsils",
+    "marques": [
+     "Strepsils"
+    ],
+    "siege": "Royaume-Uni (Nottingham)",
+    "siege_pays": "GB",
+    "statut": "rang1",
+    "sous_categorie": "Santé grand public",
+    "commentaire": "Pastilles pour la gorge de Reckitt (GB). [588]",
+    "sources": [
+     588
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "hygiene-sante-strepsils-pastilles-strepsils-miel-citron",
+      "nom": "Pastilles Strepsils miel-citron",
+      "assemblage": "Royaume-Uni",
+      "origine_pieces": "Royaume-Uni",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   }
+  ]
+ }
+}

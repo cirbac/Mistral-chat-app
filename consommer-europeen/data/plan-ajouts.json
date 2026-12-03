@@ -3878,7 +3878,8 @@
    "domaine": "nyssen.fr",
    "histoire": "Maison lyonnaise fondée en 1930, connue pour ses tartes et ses brioches."
   },
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-03"
  },
  {
   "num": "08",
@@ -3953,7 +3954,8 @@
    "domaine": "simond.com",
    "histoire": "Fabricant fondé en 1860 à Chamonix, référence mondiale de l'équipement d'alpinisme."
   },
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-03"
  },
  {
   "num": "11",
@@ -3988,7 +3990,8 @@
    "domaine": "alpinestars.com",
    "histoire": "Équipementier italien fondé en 1999 à Asolo, leader des équipements de protection moto."
   },
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-03"
  },
  {
   "num": "11",
@@ -4023,7 +4026,8 @@
    "domaine": "dainese.com",
    "histoire": "Marque italienne fondée en 1972 à Vicence, pionnière du blouson airbag moto."
   },
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-03"
  },
  {
   "num": "09",
@@ -4058,7 +4062,8 @@
    "domaine": "spasfon.fr",
    "histoire": "Médicament antispasmodique français à base de phloroglucinol, très répandu en pharmacie."
   },
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-03"
  },
  {
   "num": "09",
@@ -4092,7 +4097,8 @@
    "domaine": "strepsils.fr",
    "histoire": "Marque britannique de pastilles pour la gorge, propriété de Reckitt."
   },
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-03"
  },
  {
   "num": "01",
