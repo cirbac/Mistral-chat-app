@@ -255,61 +255,71 @@
   "type": "source",
   "gid": "informatique-et-telephonie-samsung",
   "texte": "Wikipédie — Samsung — https://fr.wikipedia.org/wiki/Samsung",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-04"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-sony",
   "texte": "Wikipédie — Sony — https://fr.wikipedia.org/wiki/Sony",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-04"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-acer",
   "texte": "Wikipédie — Acer — https://fr.wikipedia.org/wiki/Acer",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-04"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-msi",
   "texte": "Wikipédie — MSI — https://fr.wikipedia.org/wiki/MSI",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-04"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-gigabyte",
   "texte": "Wikipédie — Gigabyte — https://fr.wikipedia.org/wiki/Gigabyte",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-04"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-lg-electronics",
   "texte": "Wikipédie — LG Electronics — https://fr.wikipedia.org/wiki/LG_Electronics",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-04"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-lenovo",
   "texte": "Wikipédie — Lenovo — https://fr.wikipedia.org/wiki/Lenovo",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-04"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-kobo",
   "texte": "Wikipédie — Kobo — https://fr.wikipedia.org/wiki/Kobo",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-04"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-amazon",
   "texte": "Wikipédie — Amazon — https://fr.wikipedia.org/wiki/Amazon",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-04"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-onyx-international",
   "texte": "Wikipédie — Onyx International — https://fr.wikipedia.org/wiki/Onyx_International",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-04"
  },
  {
   "type": "source",

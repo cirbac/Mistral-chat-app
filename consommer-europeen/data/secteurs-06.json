@@ -33,8 +33,10 @@
     "siege_pays": "KR",
     "statut": "rang2",
     "sous_categorie": "Smartphones",
-    "commentaire": "",
-    "sources": [],
+    "commentaire": "[600]",
+    "sources": [
+     600
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": [
@@ -74,8 +76,10 @@
     "siege_pays": "JP",
     "statut": "rang2",
     "sous_categorie": "Smartphones",
-    "commentaire": "",
-    "sources": [],
+    "commentaire": "[601]",
+    "sources": [
+     601
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -91,8 +95,10 @@
     "siege_pays": "TW",
     "statut": "rang2",
     "sous_categorie": "Ordinateurs",
-    "commentaire": "",
-    "sources": [],
+    "commentaire": "[602]",
+    "sources": [
+     602
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -107,8 +113,10 @@
     "siege_pays": "TW",
     "statut": "rang2",
     "sous_categorie": "Ordinateurs",
-    "commentaire": "",
-    "sources": [],
+    "commentaire": "[603]",
+    "sources": [
+     603
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -124,8 +132,10 @@
     "siege_pays": "TW",
     "statut": "rang2",
     "sous_categorie": "Ordinateurs",
-    "commentaire": "",
-    "sources": [],
+    "commentaire": "[604]",
+    "sources": [
+     604
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -140,8 +150,10 @@
     "siege_pays": "KR",
     "statut": "rang2",
     "sous_categorie": "Ordinateurs",
-    "commentaire": "",
-    "sources": [],
+    "commentaire": "[605]",
+    "sources": [
+     605
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -175,8 +187,10 @@
     "siege_pays": "CN",
     "statut": "a_ecarter",
     "sous_categorie": "Ordinateurs",
-    "commentaire": "Groupe chinois.",
-    "sources": [],
+    "commentaire": "Groupe chinois. [606]",
+    "sources": [
+     606
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -191,8 +205,10 @@
     "siege_pays": "JP",
     "statut": "rang2",
     "sous_categorie": "Liseuses",
-    "commentaire": "Kobo appartient à Rakuten (Japon) selon mes informations. Non revérifié.",
-    "sources": [],
+    "commentaire": "Kobo appartient à Rakuten (Japon) selon mes informations. Non revérifié. [607]",
+    "sources": [
+     607
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -207,8 +223,10 @@
     "siege_pays": "US",
     "statut": "hors_zones",
     "sous_categorie": "Liseuses",
-    "commentaire": "Hors de vos zones.",
-    "sources": [],
+    "commentaire": "Hors de vos zones. [608]",
+    "sources": [
+     608
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -223,8 +241,10 @@
     "siege_pays": "CN",
     "statut": "a_ecarter",
     "sous_categorie": "Liseuses",
-    "commentaire": "Groupe chinois. Non revérifié.",
-    "sources": [],
+    "commentaire": "Groupe chinois. Non revérifié. [609]",
+    "sources": [
+     609
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
