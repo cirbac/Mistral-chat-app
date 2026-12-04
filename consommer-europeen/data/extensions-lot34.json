@@ -1,0 +1,33 @@
+{
+ "01": {
+  "groupes": [
+   {
+    "id": "automobile-jeep-stellantis",
+    "groupe": "Jeep (Stellantis)",
+    "marques": [
+     "Jeep"
+    ],
+    "siege": "États-Unis (Détroit) — groupe Stellantis",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "Constructeurs européens",
+    "commentaire": "Marque américaine de 4x4, membre du groupe Stellantis (siège US). Hors zones (siège/contrôle US). [599]",
+    "sources": [
+     599
+    ],
+    "lieux_production": [],
+    "certifications": [],
+    "produits": [
+     {
+      "id": "automobile-jeep-stellantis-jeep-wrangler",
+      "nom": "Jeep Wrangler",
+      "assemblage": "États-Unis",
+      "origine_pieces": "États-Unis, Mexique",
+      "certifications": [],
+      "note": ""
+     }
+    ]
+   }
+  ]
+ }
+}
