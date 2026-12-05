@@ -325,61 +325,71 @@
   "type": "source",
   "gid": "informatique-et-telephonie-sennheiser-sonova",
   "texte": "Wikipédie — Sennheiser / Sonova — https://fr.wikipedia.org/wiki/Sennheiser_%2F_Sonova",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-05"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-gn-store-nord",
   "texte": "Wikipédie — GN Store Nord — https://fr.wikipedia.org/wiki/GN_Store_Nord",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-05"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-bang-olufsen",
   "texte": "Wikipédie — Bang & Olufsen — https://fr.wikipedia.org/wiki/Bang_%26_Olufsen",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-05"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-devialet",
   "texte": "Wikipédie — Devialet — https://fr.wikipedia.org/wiki/Devialet",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-05"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-marshall-group",
   "texte": "Wikipédie — Marshall Group — https://fr.wikipedia.org/wiki/Marshall_Group",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-05"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-sony-audio-photo",
   "texte": "Wikipédie — Sony (audio, photo) — https://fr.wikipedia.org/wiki/Sony_(audio%2C_photo)",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-05"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-audio-technica",
   "texte": "Wikipédie — Audio-Technica — https://fr.wikipedia.org/wiki/Audio-Technica",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-05"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-canon",
   "texte": "Wikipédie — Canon — https://fr.wikipedia.org/wiki/Canon",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-05"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-nikon",
   "texte": "Wikipédie — Nikon — https://fr.wikipedia.org/wiki/Nikon",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-05"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-fujifilm",
   "texte": "Wikipédie — Fujifilm — https://fr.wikipedia.org/wiki/Fujifilm",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-05"
  },
  {
   "type": "source",
