@@ -395,61 +395,71 @@
   "type": "source",
   "gid": "informatique-et-telephonie-brother",
   "texte": "Wikipédie — Brother — https://fr.wikipedia.org/wiki/Brother",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-06"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-epson",
   "texte": "Wikipédie — Epson — https://fr.wikipedia.org/wiki/Epson",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-06"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-lexmark",
   "texte": "Wikipédie — Lexmark — https://fr.wikipedia.org/wiki/Lexmark",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-06"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-hasselblad-dji",
   "texte": "Wikipédie — Hasselblad (DJI) — https://fr.wikipedia.org/wiki/Hasselblad_(DJI)",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-06"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-avm",
   "texte": "Wikipédie — AVM — https://fr.wikipedia.org/wiki/AVM",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-06"
  },
  {
   "type": "source",
   "gid": "informatique-et-telephonie-tp-link",
   "texte": "Wikipédie — TP-Link — https://fr.wikipedia.org/wiki/TP-Link",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-06"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-tomtom",
   "texte": "Wikipédie — TomTom — https://fr.wikipedia.org/wiki/TomTom",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-06"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-yandex",
   "texte": "Wikipédie — Yandex — https://fr.wikipedia.org/wiki/Yandex",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-06"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-rakuten",
   "texte": "Wikipédie — Rakuten — https://fr.wikipedia.org/wiki/Rakuten",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-06"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-signal-foundation",
   "texte": "Wikipédie — Signal Foundation — https://fr.wikipedia.org/wiki/Signal_Foundation",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-06"
  },
  {
   "type": "source",

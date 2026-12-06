@@ -34,8 +34,10 @@
     "siege_pays": "NL",
     "statut": "rang1",
     "sous_categorie": "Navigation et cartographie",
-    "commentaire": "Société néerlandaise cotée.",
-    "sources": [],
+    "commentaire": "Société néerlandaise cotée. [626]",
+    "sources": [
+     626
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -123,8 +125,10 @@
     "siege_pays": "RU",
     "statut": "hors_zones",
     "sous_categorie": "Navigation et cartographie",
-    "commentaire": "Hors de vos zones.",
-    "sources": [],
+    "commentaire": "Hors de vos zones. [627]",
+    "sources": [
+     627
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -214,8 +218,10 @@
     "siege_pays": "JP",
     "statut": "rang2",
     "sous_categorie": "Messagerie instantanée",
-    "commentaire": "Viber appartient à Rakuten. Non revérifié.",
-    "sources": [],
+    "commentaire": "Viber appartient à Rakuten. Non revérifié. [628]",
+    "sources": [
+     628
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -266,8 +272,10 @@
     "siege_pays": "US",
     "statut": "hors_zones",
     "sous_categorie": "Messagerie instantanée",
-    "commentaire": "Fondation à but non lucratif américaine. Hors de vos zones.",
-    "sources": [],
+    "commentaire": "Fondation à but non lucratif américaine. Hors de vos zones. [629]",
+    "sources": [
+     629
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
