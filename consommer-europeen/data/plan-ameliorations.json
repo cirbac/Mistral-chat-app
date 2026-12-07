@@ -465,61 +465,71 @@
   "type": "source",
   "gid": "logiciels-et-applications-meta",
   "texte": "Wikipédie — Meta — https://fr.wikipedia.org/wiki/Meta",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-07"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-telegram",
   "texte": "Wikipédie — Telegram — https://fr.wikipedia.org/wiki/Telegram",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-07"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-tencent",
   "texte": "Wikipédie — Tencent — https://fr.wikipedia.org/wiki/Tencent",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-07"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-tixeo",
   "texte": "Wikipédie — Tixeo — https://fr.wikipedia.org/wiki/Tixeo",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-07"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-infomaniak",
   "texte": "Wikipédie — Infomaniak — https://fr.wikipedia.org/wiki/Infomaniak",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-07"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-8x8",
   "texte": "Wikipédie — 8x8 — https://fr.wikipedia.org/wiki/8x8",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-07"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-mullvad",
   "texte": "Wikipédie — Mullvad — https://fr.wikipedia.org/wiki/Mullvad",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-07"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-samsung",
   "texte": "Wikipédie — Samsung — https://fr.wikipedia.org/wiki/Samsung",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-07"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-naver",
   "texte": "Wikipédie — Naver — https://fr.wikipedia.org/wiki/Naver",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-07"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-mozilla",
   "texte": "Wikipédie — Mozilla — https://fr.wikipedia.org/wiki/Mozilla",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-07"
  },
  {
   "type": "source",

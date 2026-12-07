@@ -291,8 +291,10 @@
     "siege_pays": "US",
     "statut": "hors_zones",
     "sous_categorie": "Messagerie instantanée",
-    "commentaire": "Hors de vos zones.",
-    "sources": [],
+    "commentaire": "Hors de vos zones. [630]",
+    "sources": [
+     630
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -307,8 +309,10 @@
     "siege_pays": "AE",
     "statut": "hors_zones",
     "sous_categorie": "Messagerie instantanée",
-    "commentaire": "Siège à Dubaï, non revérifié. Hors de vos zones.",
-    "sources": [],
+    "commentaire": "Siège à Dubaï, non revérifié. Hors de vos zones. [631]",
+    "sources": [
+     631
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -324,8 +328,10 @@
     "siege_pays": "CN",
     "statut": "a_ecarter",
     "sous_categorie": "Messagerie instantanée",
-    "commentaire": "Groupe chinois.",
-    "sources": [],
+    "commentaire": "Groupe chinois. [632]",
+    "sources": [
+     632
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -360,8 +366,10 @@
     "siege_pays": "FR",
     "statut": "rang1",
     "sous_categorie": "Visioconférence et travail collaboratif",
-    "commentaire": "Visioconférence sécurisée. Non revérifié.",
-    "sources": [],
+    "commentaire": "Visioconférence sécurisée. Non revérifié. [633]",
+    "sources": [
+     633
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -377,8 +385,10 @@
     "siege_pays": "CH",
     "statut": "rang1",
     "sous_categorie": "Visioconférence et travail collaboratif",
-    "commentaire": "Non revérifié.",
-    "sources": [],
+    "commentaire": "Non revérifié. [634]",
+    "sources": [
+     634
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -393,8 +403,10 @@
     "siege_pays": "US",
     "statut": "hors_zones",
     "sous_categorie": "Visioconférence et travail collaboratif",
-    "commentaire": "Hors de vos zones.",
-    "sources": [],
+    "commentaire": "Hors de vos zones. [635]",
+    "sources": [
+     635
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -429,8 +441,10 @@
     "siege_pays": "SE",
     "statut": "rang1",
     "sous_categorie": "Navigateurs web",
-    "commentaire": "Navigateur du fournisseur de VPN Mullvad. Non revérifié.",
-    "sources": [],
+    "commentaire": "Navigateur du fournisseur de VPN Mullvad. Non revérifié. [636]",
+    "sources": [
+     636
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -445,8 +459,10 @@
     "siege_pays": "KR",
     "statut": "rang2",
     "sous_categorie": "Navigateurs web",
-    "commentaire": "",
-    "sources": [],
+    "commentaire": "[637]",
+    "sources": [
+     637
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -461,8 +477,10 @@
     "siege_pays": "KR",
     "statut": "rang2",
     "sous_categorie": "Navigateurs web",
-    "commentaire": "",
-    "sources": [],
+    "commentaire": "[638]",
+    "sources": [
+     638
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -477,8 +495,10 @@
     "siege_pays": "US",
     "statut": "hors_zones",
     "sous_categorie": "Navigateurs web",
-    "commentaire": "Hors de vos zones.",
-    "sources": [],
+    "commentaire": "Hors de vos zones. [639]",
+    "sources": [
+     639
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
