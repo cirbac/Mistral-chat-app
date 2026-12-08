@@ -513,8 +513,10 @@
     "siege_pays": "US",
     "statut": "hors_zones",
     "sous_categorie": "Navigateurs web",
-    "commentaire": "Hors de vos zones.",
-    "sources": [],
+    "commentaire": "Hors de vos zones. [640]",
+    "sources": [
+     640
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -550,8 +552,10 @@
     "siege_pays": "CN",
     "statut": "a_ecarter",
     "sous_categorie": "Navigateurs web",
-    "commentaire": "Groupe chinois.",
-    "sources": [],
+    "commentaire": "Groupe chinois. [641]",
+    "sources": [
+     641
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -624,8 +628,10 @@
     "siege_pays": "NL",
     "statut": "hors_zones",
     "sous_categorie": "Moteurs de recherche",
-    "commentaire": "Moteur néerlandais, propriété de System1 (États-Unis) selon mes informations. Non revérifié.",
-    "sources": [],
+    "commentaire": "Moteur néerlandais, propriété de System1 (États-Unis) selon mes informations. Non revérifié. [642]",
+    "sources": [
+     642
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -660,8 +666,10 @@
     "siege_pays": "DE",
     "statut": "rang1",
     "sous_categorie": "Courrier, stockage et bureautique",
-    "commentaire": "Non revérifié.",
-    "sources": [],
+    "commentaire": "Non revérifié. [643]",
+    "sources": [
+     643
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -676,8 +684,10 @@
     "siege_pays": "FR",
     "statut": "rang1",
     "sous_categorie": "Courrier, stockage et bureautique",
-    "commentaire": "Non revérifié.",
-    "sources": [],
+    "commentaire": "Non revérifié. [644]",
+    "sources": [
+     644
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -692,8 +702,10 @@
     "siege_pays": "DE",
     "statut": "rang1",
     "sous_categorie": "Courrier, stockage et bureautique",
-    "commentaire": "Stockage et collaboration. Non revérifié.",
-    "sources": [],
+    "commentaire": "Stockage et collaboration. Non revérifié. [645]",
+    "sources": [
+     645
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -708,8 +720,10 @@
     "siege_pays": "DE",
     "statut": "rang1",
     "sous_categorie": "Courrier, stockage et bureautique",
-    "commentaire": "Suite bureautique libre. Non revérifié.",
-    "sources": [],
+    "commentaire": "Suite bureautique libre. Non revérifié. [646]",
+    "sources": [
+     646
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -724,8 +738,10 @@
     "siege_pays": "GB",
     "statut": "rang1",
     "sous_categorie": "Courrier, stockage et bureautique",
-    "commentaire": "Non revérifié.",
-    "sources": [],
+    "commentaire": "Non revérifié. [647]",
+    "sources": [
+     647
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -740,8 +756,10 @@
     "siege_pays": "KR",
     "statut": "rang2",
     "sous_categorie": "Courrier, stockage et bureautique",
-    "commentaire": "Non revérifié.",
-    "sources": [],
+    "commentaire": "Non revérifié. [648]",
+    "sources": [
+     648
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -756,8 +774,10 @@
     "siege_pays": "US",
     "statut": "hors_zones",
     "sous_categorie": "Courrier, stockage et bureautique",
-    "commentaire": "Hors de vos zones.",
-    "sources": [],
+    "commentaire": "Hors de vos zones. [649]",
+    "sources": [
+     649
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []

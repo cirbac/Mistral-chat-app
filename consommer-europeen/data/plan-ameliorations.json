@@ -535,61 +535,71 @@
   "type": "source",
   "gid": "logiciels-et-applications-brave-software",
   "texte": "Wikipédie — Brave Software — https://fr.wikipedia.org/wiki/Brave_Software",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-08"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-alibaba",
   "texte": "Wikipédie — Alibaba — https://fr.wikipedia.org/wiki/Alibaba",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-08"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-startpage",
   "texte": "Wikipédie — Startpage — https://fr.wikipedia.org/wiki/Startpage",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-08"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-tuta",
   "texte": "Wikipédie — Tuta — https://fr.wikipedia.org/wiki/Tuta",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-08"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-mailo",
   "texte": "Wikipédie — Mailo — https://fr.wikipedia.org/wiki/Mailo",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-08"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-nextcloud",
   "texte": "Wikipédie — Nextcloud — https://fr.wikipedia.org/wiki/Nextcloud",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-08"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-the-document-foundation",
   "texte": "Wikipédie — The Document Foundation — https://fr.wikipedia.org/wiki/The_Document_Foundation",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-08"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-collabora",
   "texte": "Wikipédie — Collabora — https://fr.wikipedia.org/wiki/Collabora",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-08"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-hancom",
   "texte": "Wikipédie — Hancom — https://fr.wikipedia.org/wiki/Hancom",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-08"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-dropbox",
   "texte": "Wikipédie — Dropbox — https://fr.wikipedia.org/wiki/Dropbox",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-08"
  },
  {
   "type": "source",
