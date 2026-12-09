@@ -605,61 +605,71 @@
   "type": "source",
   "gid": "logiciels-et-applications-kingsoft",
   "texte": "Wikipédie — Kingsoft — https://fr.wikipedia.org/wiki/Kingsoft",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-09"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-murena",
   "texte": "Wikipédie — Murena — https://fr.wikipedia.org/wiki/Murena",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-09"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-jolla",
   "texte": "Wikipédie — Jolla — https://fr.wikipedia.org/wiki/Jolla",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-09"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-canonical",
   "texte": "Wikipédie — Canonical — https://fr.wikipedia.org/wiki/Canonical",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-09"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-suse",
   "texte": "Wikipédie — SUSE — https://fr.wikipedia.org/wiki/SUSE",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-09"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-google",
   "texte": "Wikipédie — Google — https://fr.wikipedia.org/wiki/Google",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-09"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-passbolt",
   "texte": "Wikipédie — Passbolt — https://fr.wikipedia.org/wiki/Passbolt",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-09"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-1password",
   "texte": "Wikipédie — 1Password — https://fr.wikipedia.org/wiki/1Password",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-09"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-bitwarden",
   "texte": "Wikipédie — Bitwarden — https://fr.wikipedia.org/wiki/Bitwarden",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-09"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-mastodon-ggmbh",
   "texte": "Wikipédie — Mastodon gGmbH — https://fr.wikipedia.org/wiki/Mastodon_gGmbH",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-09"
  },
  {
   "type": "source",

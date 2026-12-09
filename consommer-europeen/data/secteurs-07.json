@@ -792,8 +792,10 @@
     "siege_pays": "CN",
     "statut": "a_ecarter",
     "sous_categorie": "Courrier, stockage et bureautique",
-    "commentaire": "Non revérifié.",
-    "sources": [],
+    "commentaire": "Non revérifié. [650]",
+    "sources": [
+     650
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -808,8 +810,10 @@
     "siege_pays": "FR",
     "statut": "rang1",
     "sous_categorie": "Systèmes d'exploitation",
-    "commentaire": "Système mobile sans services Google. Non revérifié.",
-    "sources": [],
+    "commentaire": "Système mobile sans services Google. Non revérifié. [651]",
+    "sources": [
+     651
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -824,8 +828,10 @@
     "siege_pays": "FI",
     "statut": "rang1",
     "sous_categorie": "Systèmes d'exploitation",
-    "commentaire": "Non revérifié.",
-    "sources": [],
+    "commentaire": "Non revérifié. [652]",
+    "sources": [
+     652
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -840,8 +846,10 @@
     "siege_pays": "GB",
     "statut": "rang1",
     "sous_categorie": "Systèmes d'exploitation",
-    "commentaire": "Non revérifié.",
-    "sources": [],
+    "commentaire": "Non revérifié. [653]",
+    "sources": [
+     653
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -857,8 +865,10 @@
     "siege_pays": "DE",
     "statut": "rang1",
     "sous_categorie": "Systèmes d'exploitation",
-    "commentaire": "Non revérifié.",
-    "sources": [],
+    "commentaire": "Non revérifié. [654]",
+    "sources": [
+     654
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -891,8 +901,10 @@
     "siege_pays": "US",
     "statut": "hors_zones",
     "sous_categorie": "Systèmes d'exploitation",
-    "commentaire": "Hors de vos zones.",
-    "sources": [],
+    "commentaire": "Hors de vos zones. [655]",
+    "sources": [
+     655
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -907,8 +919,10 @@
     "siege_pays": "LU",
     "statut": "rang1",
     "sous_categorie": "VPN, mots de passe et sécurité",
-    "commentaire": "Gestionnaire de mots de passe. Non revérifié.",
-    "sources": [],
+    "commentaire": "Gestionnaire de mots de passe. Non revérifié. [656]",
+    "sources": [
+     656
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -923,8 +937,10 @@
     "siege_pays": "CA",
     "statut": "rang2",
     "sous_categorie": "VPN, mots de passe et sécurité",
-    "commentaire": "Siège à Toronto selon mes informations. Reclassé en Rang 2 avec l'ajout du Canada (version 4). Non revérifié.",
-    "sources": [],
+    "commentaire": "Siège à Toronto selon mes informations. Reclassé en Rang 2 avec l'ajout du Canada (version 4). Non revérifié. [657]",
+    "sources": [
+     657
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -939,8 +955,10 @@
     "siege_pays": "US",
     "statut": "hors_zones",
     "sous_categorie": "VPN, mots de passe et sécurité",
-    "commentaire": "Hors de vos zones.",
-    "sources": [],
+    "commentaire": "Hors de vos zones. [658]",
+    "sources": [
+     658
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -955,8 +973,10 @@
     "siege_pays": "DE",
     "statut": "rang1",
     "sous_categorie": "Réseaux sociaux et plateformes",
-    "commentaire": "Association allemande à but non lucratif. Non revérifié.",
-    "sources": [],
+    "commentaire": "Association allemande à but non lucratif. Non revérifié. [659]",
+    "sources": [
+     659
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
