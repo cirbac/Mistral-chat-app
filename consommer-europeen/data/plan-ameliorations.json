@@ -675,61 +675,71 @@
   "type": "source",
   "gid": "logiciels-et-applications-x-corp",
   "texte": "Wikipédie — X Corp. — https://fr.wikipedia.org/wiki/X_Corp.",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-10"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-bluesky",
   "texte": "Wikipédie — Bluesky — https://fr.wikipedia.org/wiki/Bluesky",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-10"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-xiaohongshu",
   "texte": "Wikipédie — Xiaohongshu — https://fr.wikipedia.org/wiki/Xiaohongshu",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-10"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-trainline",
   "texte": "Wikipédie — Trainline — https://fr.wikipedia.org/wiki/Trainline",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-10"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-omio",
   "texte": "Wikipédie — Omio — https://fr.wikipedia.org/wiki/Omio",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-10"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-bolt",
   "texte": "Wikipédie — Bolt — https://fr.wikipedia.org/wiki/Bolt",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-10"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-edreams-odigeo",
   "texte": "Wikipédie — eDreams ODIGEO — https://fr.wikipedia.org/wiki/eDreams_ODIGEO",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-10"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-booking-holdings",
   "texte": "Wikipédie — Booking Holdings — https://fr.wikipedia.org/wiki/Booking_Holdings",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-10"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-airbnb",
   "texte": "Wikipédie — Airbnb — https://fr.wikipedia.org/wiki/Airbnb",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-10"
  },
  {
   "type": "source",
   "gid": "logiciels-et-applications-uber",
   "texte": "Wikipédie — Uber — https://fr.wikipedia.org/wiki/Uber",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-10"
  },
  {
   "type": "source",
