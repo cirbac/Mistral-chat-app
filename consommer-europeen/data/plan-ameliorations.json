@@ -745,61 +745,71 @@
   "type": "source",
   "gid": "hygiene-beaute-et-sante-servier",
   "texte": "Wikipédie — Servier — https://fr.wikipedia.org/wiki/Servier",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-11"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-boiron",
   "texte": "Wikipédie — Boiron — https://fr.wikipedia.org/wiki/Boiron",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-11"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-bayer",
   "texte": "Wikipédie — Bayer — https://fr.wikipedia.org/wiki/Bayer",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-11"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-novartis",
   "texte": "Wikipédie — Novartis — https://fr.wikipedia.org/wiki/Novartis",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-11"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-roche",
   "texte": "Wikipédie — Roche — https://fr.wikipedia.org/wiki/Roche",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-11"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-novo-nordisk",
   "texte": "Wikipédie — Novo Nordisk — https://fr.wikipedia.org/wiki/Novo_Nordisk",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-11"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-gsk",
   "texte": "Wikipédie — GSK — https://fr.wikipedia.org/wiki/GSK",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-11"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-haleon",
   "texte": "Wikipédie — Haleon — https://fr.wikipedia.org/wiki/Haleon",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-11"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-takeda",
   "texte": "Wikipédie — Takeda — https://fr.wikipedia.org/wiki/Takeda",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-11"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-l-oreal",
   "texte": "Wikipédie — L'Oréal — https://fr.wikipedia.org/wiki/L%2527Or%C3%A9al",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-11"
  },
  {
   "type": "source",
