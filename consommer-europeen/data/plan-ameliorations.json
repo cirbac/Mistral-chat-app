@@ -815,61 +815,71 @@
   "type": "source",
   "gid": "hygiene-beaute-et-sante-pierre-fabre",
   "texte": "Wikipédie — Pierre Fabre — https://fr.wikipedia.org/wiki/Pierre_Fabre",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-clarins",
   "texte": "Wikipédie — Clarins — https://fr.wikipedia.org/wiki/Clarins",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-groupe-rocher",
   "texte": "Wikipédie — Groupe Rocher — https://fr.wikipedia.org/wiki/Groupe_Rocher",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-beiersdorf",
   "texte": "Wikipédie — Beiersdorf — https://fr.wikipedia.org/wiki/Beiersdorf",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-henkel",
   "texte": "Wikipédie — Henkel — https://fr.wikipedia.org/wiki/Henkel",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-unilever",
   "texte": "Wikipédie — Unilever — https://fr.wikipedia.org/wiki/Unilever",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-reckitt",
   "texte": "Wikipédie — Reckitt — https://fr.wikipedia.org/wiki/Reckitt",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-essity",
   "texte": "Wikipédie — Essity — https://fr.wikipedia.org/wiki/Essity",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-shiseido",
   "texte": "Wikipédie — Shiseido — https://fr.wikipedia.org/wiki/Shiseido",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-kao",
   "texte": "Wikipédie — Kao — https://fr.wikipedia.org/wiki/Kao",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
