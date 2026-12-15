@@ -110,8 +110,10 @@
     "siege_pays": "GB",
     "statut": "rang1",
     "sous_categorie": "Prêt-à-porter grand public",
-    "commentaire": "",
-    "sources": [],
+    "commentaire": "[700]",
+    "sources": [
+     700
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -126,8 +128,10 @@
     "siege_pays": "FR",
     "statut": "rang1",
     "sous_categorie": "Prêt-à-porter grand public",
-    "commentaire": "",
-    "sources": [],
+    "commentaire": "[701]",
+    "sources": [
+     701
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -142,8 +146,10 @@
     "siege_pays": "FR",
     "statut": "rang1",
     "sous_categorie": "Prêt-à-porter grand public",
-    "commentaire": "",
-    "sources": [],
+    "commentaire": "[702]",
+    "sources": [
+     702
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -158,8 +164,10 @@
     "siege_pays": "FR",
     "statut": "rang1",
     "sous_categorie": "Prêt-à-porter grand public",
-    "commentaire": "Marque française détenue par le groupe suisse Maus Frères.",
-    "sources": [],
+    "commentaire": "Marque française détenue par le groupe suisse Maus Frères. [703]",
+    "sources": [
+     703
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -175,8 +183,10 @@
     "siege_pays": "DE",
     "statut": "rang1",
     "sous_categorie": "Prêt-à-porter grand public",
-    "commentaire": "",
-    "sources": [],
+    "commentaire": "[704]",
+    "sources": [
+     704
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -193,8 +203,10 @@
     "siege_pays": "IT",
     "statut": "rang1",
     "sous_categorie": "Prêt-à-porter grand public",
-    "commentaire": "",
-    "sources": [],
+    "commentaire": "[705]",
+    "sources": [
+     705
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -210,8 +222,10 @@
     "siege_pays": "JP",
     "statut": "rang2",
     "sous_categorie": "Prêt-à-porter grand public",
-    "commentaire": "",
-    "sources": [],
+    "commentaire": "[706]",
+    "sources": [
+     706
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -226,8 +240,10 @@
     "siege_pays": "JP",
     "statut": "rang2",
     "sous_categorie": "Prêt-à-porter grand public",
-    "commentaire": "",
-    "sources": [],
+    "commentaire": "[707]",
+    "sources": [
+     707
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -242,8 +258,10 @@
     "siege_pays": "US",
     "statut": "hors_zones",
     "sous_categorie": "Prêt-à-porter grand public",
-    "commentaire": "Hors de vos zones.",
-    "sources": [],
+    "commentaire": "Hors de vos zones. [708]",
+    "sources": [
+     708
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
@@ -259,8 +277,10 @@
     "siege_pays": "US",
     "statut": "hors_zones",
     "sous_categorie": "Prêt-à-porter grand public",
-    "commentaire": "Hors de vos zones. LVMH Louis Vuitton, Dior, Celine, Kenzo, Rimowa",
-    "sources": [],
+    "commentaire": "Hors de vos zones. LVMH Louis Vuitton, Dior, Celine, Kenzo, Rimowa [709]",
+    "sources": [
+     709
+    ],
     "lieux_production": [],
     "certifications": [],
     "produits": []
