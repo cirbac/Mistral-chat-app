@@ -885,61 +885,71 @@
   "type": "source",
   "gid": "hygiene-beaute-et-sante-amorepacific",
   "texte": "Wikipédie — Amorepacific — https://fr.wikipedia.org/wiki/Amorepacific",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-royal-philips",
   "texte": "Wikipédie — Royal Philips — https://fr.wikipedia.org/wiki/Royal_Philips",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-kose",
   "texte": "Wikipédie — Kosé — https://fr.wikipedia.org/wiki/Kos%C3%A9",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-pola-orbis",
   "texte": "Wikipédie — Pola Orbis — https://fr.wikipedia.org/wiki/Pola_Orbis",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
   "gid": "hygiene-beaute-et-sante-lg-h-h",
   "texte": "Wikipédie — LG H&H — https://fr.wikipedia.org/wiki/LG_H%26H",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
   "gid": "vetements-chaussures-et-sport-inditex",
   "texte": "Wikipédie — Inditex — https://fr.wikipedia.org/wiki/Inditex",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
   "gid": "vetements-chaussures-et-sport-h-m-group",
   "texte": "Wikipédie — H&M Group — https://fr.wikipedia.org/wiki/H%26M_Group",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
   "gid": "vetements-chaussures-et-sport-kiabi",
   "texte": "Wikipédie — Kiabi — https://fr.wikipedia.org/wiki/Kiabi",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
   "gid": "vetements-chaussures-et-sport-mango",
   "texte": "Wikipédie — Mango — https://fr.wikipedia.org/wiki/Mango",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
   "gid": "vetements-chaussures-et-sport-c-a",
   "texte": "Wikipédie — C&A — https://fr.wikipedia.org/wiki/C%26A",
-  "fait": false
+  "fait": true,
+  "faitLe": "2026-12-15"
  },
  {
   "type": "source",
