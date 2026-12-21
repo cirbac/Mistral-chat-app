@@ -151,7 +151,7 @@
    "note": "Produit phare de la marque."
   }
  ],
- "alimentation-et-boissons-ferrero": [
+ "alimentation-ferrero-lot4": [
   {
    "id": "alimentation-et-boissons-ferrero-nutella",
    "nom": "Nutella",
@@ -266,7 +266,7 @@
    "note": "Produit phare de la marque."
   }
  ],
- "vetements-chaussures-sport-adidas": [
+ "vetements-chaussures-et-sport-adidas": [
   {
    "id": "vetements-chaussures-sport-adidas-stan-smith",
    "nom": "Stan Smith",
@@ -276,7 +276,7 @@
    "note": "Produit phare de la marque."
   }
  ],
- "vetements-chaussures-sport-decathlon": [
+ "vetements-chaussures-et-sport-decathlon": [
   {
    "id": "vetements-chaussures-sport-decathlon-v-lo-btwin",
    "nom": "Vélo BTWIN",
@@ -386,7 +386,7 @@
    "note": "Produit phare de la marque."
   }
  ],
- "jouets-jeux-video-nintendo": [
+ "jouets-et-jeux-video-nintendo": [
   {
    "id": "jouets-jeux-video-nintendo-nintendo-switch",
    "nom": "Nintendo Switch",

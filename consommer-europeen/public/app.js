@@ -795,6 +795,38 @@ async function showGroupe(id) {
   if (md?.dateDonnees) ligneDtDd(dl, 'Données', `${md.versionDonnees ? md.versionDonnees + ' du ' : ''}${md.dateDonnees}`);
   el.detail.append(hb, dl);
 
+  if (g.produitsOff?.length) {
+    const hOff = document.createElement('h3');
+    hOff.textContent = 'Notes Open Food Facts';
+    const noteOff = document.createElement('p');
+    noteOff.className = 'alt-note';
+    noteOff.textContent = 'Les notes Nutri-Score, Green-Score et NOVA appartiennent à chaque produit, pas à la marque. Ouvrez une fiche produit pour les consulter.';
+    const listeOff = document.createElement('div');
+    listeOff.className = 'alt-grille';
+    for (const produit of g.produitsOff) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'alt-carte off-produit';
+      const texte = document.createElement('span');
+      texte.className = 'alt-texte';
+      const nom = document.createElement('strong');
+      nom.textContent = produit.nom;
+      const lien = document.createElement('span');
+      lien.textContent = 'Voir la fiche et les notes OFF →';
+      texte.append(nom, lien);
+      button.appendChild(texte);
+      button.addEventListener('click', () => showProduit(produit.id));
+      listeOff.appendChild(button);
+    }
+    el.detail.append(hOff, noteOff, listeOff);
+    if (g.nbProduitsOff > g.produitsOff.length) {
+      const suite = document.createElement('p');
+      suite.className = 'alt-note';
+      suite.textContent = `${g.produitsOff.length} produits affichés sur ${g.nbProduitsOff} avec une fiche OFF.`;
+      el.detail.appendChild(suite);
+    }
+  }
+
   // Alternatives européennes, pour une marque hors préférence
   if (!g.recommande && g.secteur?.id) {
     try {
@@ -984,6 +1016,8 @@ async function showProduit(id) {
   const data = await api(`/api/produits/${id}?pref=${state.pref}`);
   const p = data.produit;
   const g = data.groupe;
+  const hash = '#/produit/' + encodeURIComponent(id);
+  if (location.hash !== hash) history.pushState(null, '', hash);
   openDetail();
   el.detail.innerHTML = '';
 
@@ -1004,6 +1038,7 @@ async function showProduit(id) {
   el.detail.appendChild(retour);
 
   const h = document.createElement('h2');
+  h.id = 'detail-titre';
   h.textContent = p.nom;
   el.detail.appendChild(h);
   const badges = document.createElement('div');
@@ -1342,6 +1377,11 @@ function routeFromHash() {
   const m = h.match(/^#\/marque\/(.+)$/);
   if (m) {
     showGroupe(decodeURIComponent(m[1]));
+    return;
+  }
+  const mp = h.match(/^#\/produit\/(.+)$/);
+  if (mp) {
+    showProduit(decodeURIComponent(mp[1]));
     return;
   }
   const ms = h.match(/^#\/secteur\/(.+)$/);
