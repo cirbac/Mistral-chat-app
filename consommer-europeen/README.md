@@ -98,6 +98,10 @@ Le script écrit des captures (bureau 1280 px, mobile 390 px) et `apercu/rapport
 
 `data/extensions-web.json` : ajouts de marques **hors document v4**, sourcés individuellement (recherche web 2026 : communiqués officiels, Wikipedia, presse éco). Chaque entrée référence des sources numérotées à partir de [147] dans `data/sources-web.json`. Le serveur fusionne ces groupes dans les secteurs correspondants au chargement. Pour ajouter une marque : ajouter une entrée dans `extensions-web.json` + sa source dans `sources-web.json`.
 
+### Validation et quarantaine des contenus
+
+Les tâches en attente dans `plan-ameliorations.json` et `plan-ajouts.json` exigent une validation traçable (`statut`, `methode`, `source`, `validePar`, `valideLe`) ; les pages Wikipedia sont revérifiées par `node tools/validation-contenus.mjs`. Les contenus non prouvés sont conservés dans les fichiers `*-quarantaine.json`, jamais publiés par le serveur. Les produits Open Food Facts restent acceptés quand leur URL est validée, sans réintroduire de produits génériques.
+
 ## Avertissement
 
 Document d'information générale — ni conseil en investissement ni recommandation d'achat de titres (repris du document source).

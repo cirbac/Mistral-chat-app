@@ -3,6 +3,7 @@
 // clés de mots-clés/enrichissement existantes.
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { estEntreeMarqueValidee, estTaskValidee, motifEnrichissementQuarantine } from './validation-contenus.mjs';
 
 const dataDir = new URL('../data/', import.meta.url).pathname;
 const errors = [];
@@ -57,6 +58,31 @@ for (const s of secteurs) {
       errors.push(`doublon de nom dans le secteur ${s.num}: "${g.groupe}" (${names.get(key)} vs ${g.id})`);
     }
     names.set(key, g.id);
+  }
+}
+
+const enrichPath = join(dataDir, 'marques-enrichies.json');
+if (existsSync(enrichPath)) {
+  const enrichissements = JSON.parse(readFileSync(enrichPath, 'utf8'));
+  for (const [gid, entree] of Object.entries(enrichissements)) {
+    const raison = motifEnrichissementQuarantine(entree);
+    if (raison) errors.push(`marques-enrichies.json: ${gid} doit être quarantainé (${raison})`);
+  }
+}
+
+const amelPath = join(dataDir, 'plan-ameliorations.json');
+if (existsSync(amelPath)) {
+  const taches = JSON.parse(readFileSync(amelPath, 'utf8'));
+  for (const tache of taches.filter((item) => !item.fait)) {
+    if (!estTaskValidee(tache)) errors.push(`plan-ameliorations.json: tâche non validée ${tache.type}|${tache.gid}`);
+  }
+}
+
+const ajoutsPath = join(dataDir, 'plan-ajouts.json');
+if (existsSync(ajoutsPath)) {
+  const entrees = JSON.parse(readFileSync(ajoutsPath, 'utf8'));
+  for (const entree of entrees.filter((item) => !item.fait)) {
+    if (!estEntreeMarqueValidee(entree)) errors.push(`plan-ajouts.json: candidat non validé ${entree.groupe?.groupe ?? entree.num}`);
   }
 }
 

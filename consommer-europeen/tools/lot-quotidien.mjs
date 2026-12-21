@@ -2,6 +2,7 @@ import { readdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execSync } from 'node:child_process';
+import { estEntreeMarqueValidee, estTaskValidee } from './validation-contenus.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dataDir = join(root, 'data');
@@ -16,14 +17,26 @@ const pIdx = args.indexOf('--phase');
 const PHASE = pIdx !== -1 ? String(args[pIdx + 1] || 'marques') : 'marques';
 const AMEL_TYPES = { produits: ['produits'], motscles: ['motsCles'], fiches: ['fiche', 'enrich', 'source'] }[PHASE] || null;
 
+function terminerSansStock(raison) {
+  const date = new Date().toISOString().slice(0, 10);
+  const metriques = {
+    marques: 0, taches: 0, sources: 0, produits: 0, motsCles: 0, enrichissements: 0, ajouts: 0,
+    noOp: true, suspendu: true, stockInsuffisant: true, raison, phase: PHASE, date,
+  };
+  writeFileSync('/tmp/phase-metrics.json', JSON.stringify(metriques, null, 2) + '\n');
+  writeFileSync('/tmp/lot-titre.txt', `Travail auto ${PHASE} ${date} : stock validé épuisé\n`);
+  writeFileSync('/tmp/lot-body.md', `## Stock validé épuisé\n\nPhase \`${PHASE}\` suspendue : ${raison}.\n\nAucune donnée n’a été publiée. Fournir des candidats sourcés et validés avant de reprendre la phase.`);
+  console.log(`Phase ${PHASE} suspendue : ${raison}`);
+  process.exit(0);
+}
+
 function slugify(s) {
   return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 }
 
 const planPath = join(dataDir, 'plan-ajouts.json');
 if (!existsSync(planPath)) {
-  console.log('Aucun plan-ajouts.json — rien à faire.');
-  process.exit(0);
+  terminerSansStock('plan-ajouts.json absent');
 }
 const plan = JSON.parse(readFileSync(planPath, 'utf8'));
 
@@ -59,15 +72,13 @@ const normTxt0 = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u030
   }
   writeFileSync(planPath, JSON.stringify(plan, null, 1) + '\n');
 }
-const dispo = plan.filter((e) => !e.fait);
+const dispo = plan.filter((e) => !e.fait && estEntreeMarqueValidee(e));
 const lot = PHASE === 'marques' ? dispo.slice(0, N) : [];
 if (PHASE === 'marques' && !lot.length) {
-  console.log('Plan-ajouts épuisé pour la phase marques — rien à ajouter.');
-  process.exit(0);
+  terminerSansStock('aucune marque candidate avec source et validation humaine');
 }
 if (AMEL_TYPES && !existsSync(join(dataDir, 'plan-ameliorations.json'))) {
-  console.log('Pas de plan-ameliorations.json pour la phase ' + PHASE);
-  process.exit(0);
+  terminerSansStock('plan-ameliorations.json absent');
 }
 console.log(`Phase ${PHASE} : ${lot.length} marque(s) (${dispo.length} restantes au plan)`);
 
@@ -153,13 +164,15 @@ for (const e of lot) {
 // --- Améliorations du jour (plan-ameliorations.json) ---
 const amelPath = join(dataDir, 'plan-ameliorations.json');
 let amelFaites = 0;
+let restantsAmel = 0;
 const amelResume = [];
 if (existsSync(amelPath) && PHASE !== 'marques') {
   const amel = JSON.parse(readFileSync(amelPath, 'utf8'));
-  const dispoAmel = amel.filter((t) => !t.fait && (!AMEL_TYPES || AMEL_TYPES.includes(t.type)));
+  const dispoAmel = amel.filter((t) => !t.fait && estTaskValidee(t) && (!AMEL_TYPES || AMEL_TYPES.includes(t.type)));
   if (AMEL_TYPES && mIdx === -1) M = 10;
   const taches = dispoAmel.slice(0, M);
-  if (AMEL_TYPES && !taches.length) { console.log('Aucune tâche ' + PHASE + ' restante.'); process.exit(0); }
+  restantsAmel = dispoAmel.length - taches.length;
+  if (AMEL_TYPES && !taches.length) { terminerSansStock('aucune tâche avec validation traçable'); }
   const fileOf = new Map();
   for (const f of readdirSync(dataDir).filter((f) => /^(secteurs|extensions)-.*\.json$/.test(f)).sort()) {
     const data = JSON.parse(readFileSync(join(dataDir, f), 'utf8'));
@@ -226,6 +239,8 @@ writeFileSync(join(dataDir, 'mots-cles-marques.json'), JSON.stringify(mots, null
 writeFileSync(join(dataDir, 'marques-enrichies.json'), JSON.stringify(enr, null, 1) + '\n');
 writeFileSync(planPath, JSON.stringify(plan, null, 1) + '\n');
 console.log(`Fichiers écrits : extensions-lot${lotTag}.json (${Object.values(ext).reduce((a, b) => a + b.groupes.length, 0)} groupes), sources-lot${lotTag}.json (${Object.keys(src).length} sources), produits-lot${lotTag}.json (${Object.keys(prod).length} groupes avec produits)`);
+const restants = PHASE === 'marques' ? dispo.length - lot.length : restantsAmel;
+const suspendu = restants === 0;
 const metriques = {
   marques: lot.length,
   taches: amelFaites,
@@ -233,6 +248,10 @@ const metriques = {
   produits: productAdditions,
   motsCles: keywordAdditions,
   enrichissements: enrichAdditions,
+  ajouts: lot.length + amelFaites,
+  restants,
+  suspendu,
+  stockInsuffisant: suspendu,
   noOp: lot.length === 0 && productAdditions === 0 && keywordAdditions === 0 && enrichAdditions === 0 && Object.keys(src).length === 0,
 };
 writeFileSync('/tmp/phase-metrics.json', JSON.stringify(metriques, null, 2) + '\n');
