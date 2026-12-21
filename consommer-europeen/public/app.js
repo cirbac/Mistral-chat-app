@@ -35,6 +35,8 @@ const IMAGES = {
 
 const el = {
   pref: document.getElementById('pref'),
+  prefSeg: document.getElementById('pref-seg'),
+  prefSummary: document.getElementById('pref-summary'),
   search: document.getElementById('search'),
   suggestions: document.getElementById('suggestions'),
   chips: document.getElementById('secteur-chips'),
@@ -57,6 +59,10 @@ const el = {
   verifierCount: document.getElementById('verifier-count'),
   verifierResults: document.getElementById('verifier-results'),
   heroStats: document.getElementById('hero-stats'),
+  dataFreshness: document.getElementById('data-freshness'),
+  methodText: document.getElementById('method-text'),
+  methodCriteria: document.getElementById('method-criteria'),
+  statusLegend: document.getElementById('status-legend'),
   results: document.getElementById('results'),
   detail: document.getElementById('detail'),
   detailModal: document.getElementById('detail-modal'),
@@ -160,6 +166,7 @@ function changerPref(id) {
   renderPrefSelect();
   if (state.view === 'sector' && state.secteurId) showSecteur(state.secteurId);
   else if (state.view === 'catalogue') showCatalogue(true);
+  else if (state.view === 'verifier') showVerifier();
   else runSearch();
 }
 
@@ -200,6 +207,40 @@ function show(view) {
   if (view === 'home') el.search.value = '';
 }
 
+function renderPrefSummary() {
+  const preference = state.meta.preferences.find((p) => p.id === state.pref);
+  if (!preference) return;
+  el.prefSummary.textContent = '';
+  const texte = document.createElement('div');
+  texte.className = 'pref-summary-text';
+  const titre = document.createElement('strong');
+  titre.className = 'pref-summary-title';
+  titre.textContent = `Préférence : ${preference.label}`;
+  const description = document.createElement('span');
+  description.className = 'pref-summary-description';
+  description.textContent = preference.description;
+  texte.append(titre, description);
+  const actions = document.createElement('div');
+  actions.className = 'pref-summary-actions';
+  const modifier = document.createElement('button');
+  modifier.type = 'button';
+  modifier.className = 'pref-summary-button pref-summary-modifier';
+  modifier.textContent = 'Modifier';
+  modifier.addEventListener('click', () => {
+    const cible = window.matchMedia('(max-width: 1100px)').matches
+      ? el.pref
+      : el.prefSeg.querySelector('button[aria-pressed="true"]');
+    cible?.focus();
+  });
+  const basculer = document.createElement('button');
+  basculer.type = 'button';
+  basculer.className = 'pref-summary-button pref-summary-toggle';
+  basculer.textContent = state.pref === 'all' ? 'Filtrer sur l’Europe' : 'Tout afficher';
+  basculer.addEventListener('click', () => changerPref(state.pref === 'all' ? 'ue' : 'all'));
+  actions.append(modifier, basculer);
+  el.prefSummary.append(texte, actions);
+}
+
 function renderPrefSelect() {
   el.pref.textContent = '';
   for (const p of state.meta.preferences) {
@@ -210,8 +251,9 @@ function renderPrefSelect() {
     if (p.id === state.pref) opt.selected = true;
     el.pref.appendChild(opt);
   }
+  renderPrefSummary();
   // Sélecteur segmenté (écrans larges) : mêmes valeurs que la liste déroulante (mobile)
-  const seg = document.getElementById('pref-seg');
+  const seg = el.prefSeg;
   if (!seg) return;
   seg.querySelectorAll('button').forEach((b) => b.remove());
   for (const p of state.meta.preferences) {
@@ -222,6 +264,36 @@ function renderPrefSelect() {
     b.setAttribute('aria-pressed', String(p.id === state.pref));
     b.addEventListener('click', () => changerPref(p.id));
     seg.appendChild(b);
+  }
+}
+
+function renderTrust() {
+  const donnees = state.meta.meta || {};
+  el.dataFreshness.textContent = [
+    donnees.versionDonnees,
+    donnees.dateDonnees ? `données du ${donnees.dateDonnees}` : '',
+    `${state.meta.nbSources} sources consultables`,
+  ].filter(Boolean).join(' · ');
+  el.methodText.textContent = state.meta.methode?.texte || '';
+  el.methodCriteria.textContent = '';
+  for (const critere of state.meta.methode?.criteres || []) {
+    const li = document.createElement('li');
+    li.textContent = critere;
+    el.methodCriteria.appendChild(li);
+  }
+  el.statusLegend.textContent = '';
+  for (const statut of state.meta.statuts.filter((s) => s.id !== 'propose')) {
+    const item = document.createElement('div');
+    item.className = `status-item st-${statut.id}`;
+    const entete = document.createElement('div');
+    entete.className = 'status-item-head';
+    const nom = document.createElement('strong');
+    nom.textContent = statut.label;
+    entete.append(picto(statut.id, 18), nom);
+    const description = document.createElement('p');
+    description.textContent = statut.description;
+    item.append(entete, description);
+    el.statusLegend.appendChild(item);
   }
 }
 
@@ -1134,6 +1206,14 @@ function routeFromHash() {
 }
 window.addEventListener('hashchange', routeFromHash);
 
+document.querySelectorAll('[data-search-example]').forEach((button) => {
+  button.addEventListener('click', () => {
+    el.search.value = button.dataset.searchExample || '';
+    hideSuggestions();
+    runSearch(true);
+  });
+});
+
 el.btnCatalogue.addEventListener('click', () => showCatalogue(true));
 el.catalogueRetour.addEventListener('click', () => renderHome());
 el.btnVerifier.addEventListener('click', () => { location.hash = '#/verifier'; });
@@ -1298,6 +1378,7 @@ async function init() {
   state.meta = await api('/api/meta');
   if (!state.meta.preferences.some((p) => p.id === state.pref)) state.pref = 'ue';
   renderPrefSelect();
+  renderTrust();
   el.heroStats.textContent = `${state.meta.secteurs.length} catégories · ${state.meta.nbGroupes} marques référencées · ${state.meta.nbSources} sources`;
   try {
     const mc = await api('/api/mots-cles?all=1');
