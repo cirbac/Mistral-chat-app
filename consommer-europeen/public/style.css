@@ -1815,8 +1815,8 @@ body.hero-compact .chips {
   margin: 16px 0 6px;
   padding: 14px 16px;
   border-radius: var(--r-carte);
-  background: var(--st-fond);
-  border: 1px solid var(--st);
+  background: color-mix(in srgb, var(--st) 14%, rgba(20, 36, 77, 0.55));
+  border: 1px solid color-mix(in srgb, var(--st) 45%, var(--bordure));
 }
 .fiche-statut .picto-svg { color: var(--st); flex: 0 0 auto; }
 .fiche-statut-libelle {
@@ -1845,7 +1845,7 @@ body.hero-compact .chips {
   text-align: left;
   cursor: pointer;
 }
-.alt-carte:hover { border-color: var(--st); background: var(--surface-elevee); }
+.alt-carte:hover { border-color: color-mix(in srgb, var(--st, var(--bordure)) 55%, var(--bordure)); box-shadow: inset 3px 0 0 var(--st, var(--bordure)); background: var(--surface-elevee); }
 .alt-texte { display: flex; flex-direction: column; min-width: 0; }
 .alt-texte span { font-size: var(--fs-12); color: var(--texte-doux); }
 .alt-note { margin: 8px 0 0; font-size: var(--fs-12); color: var(--texte-doux); }
@@ -2348,3 +2348,23 @@ body.hero-compact .pref-summary-title { font-size: var(--fs-12); }
   .hero-stars { left: auto; right: 14px; top: 12px; transform: none; width: 64px; filter: drop-shadow(0 0 14px rgba(255, 210, 0, 0.3)); }
 }
 html, body { overflow-x: clip; }
+
+/* --- Fiche : panneaux uniformes (fond translucide + bordure 1 px partout) --- */
+.detail dl.en-bref-v2,
+.detail .fiche-texte,
+.detail .fiche-histoire,
+.detail .sources,
+.detail .fiche-liens {
+  background: var(--glass-panel, var(--surface));
+  border: 1px solid var(--glass-panel-border, var(--bordure));
+  border-radius: var(--r-carte);
+  padding: 14px 16px;
+}
+.detail .sources { list-style: none; margin: 0; padding: 14px 16px; }
+.detail .sources li { margin-bottom: 6px; padding: 6px 8px; border-radius: var(--r-8); }
+.detail .sources li:last-child { margin-bottom: 0; }
+.detail .fiche-liens { display: flex; flex-wrap: wrap; gap: 8px; }
+.detail-card, .modal-card.detail-card {
+  border: 1px solid var(--glass-panel-border, var(--bordure));
+  border-radius: 18px;
+}
