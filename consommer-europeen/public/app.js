@@ -7,6 +7,7 @@ const state = {
   view: 'home',
   secteurId: null,
   favoris: (() => { try { return JSON.parse(localStorage.getItem('ce-favoris') || '[]'); } catch { return []; } })(),
+  lang: (() => { try { return localStorage.getItem('ce-lang') || 'fr'; } catch { return 'fr'; } })(),
   compare: (() => { try { return JSON.parse(localStorage.getItem('ce-compare') || '[]'); } catch { return []; } })(),
 };
 
@@ -35,6 +36,67 @@ function boutonFavori(id) {
   b.setAttribute('aria-label', 'Favori : ' + id);
   b.addEventListener('click', (e) => { e.stopPropagation(); toggleFavori(id); });
   return b;
+}
+
+const STATUT_EN = { rang1: 'Europe', rang2: 'Allied democracies', vigilance: 'Caution', hors_zones: 'Non-democratic control', propose: 'Suggested' };
+function sl(statut, label) { return state.lang === 'en' ? (STATUT_EN[statut] || label) : label; }
+
+const I18N_EN = {
+  kicker: 'Buy European',
+  h1: 'Check where a brand or product comes from',
+  sub: 'Find out who owns your favourite brands and where the products are made.',
+  searchLabel: 'Search the database',
+  searchPh: 'Brand or product…',
+  examples: 'Popular searches',
+  barcodeToggle: 'Enter a barcode',
+  barcodePh: 'Barcode (8–14 digits)',
+  catAction: 'Browse the full catalogue',
+  catActionSub: 'All brands, sorted by sector and status.',
+  verifAction: 'Check a list',
+  verifActionSub: 'Paste several brands or products to check them at once.',
+  introKicker: 'Context',
+  introTitle: 'Why buy European?',
+  catTitle: 'Browse by category',
+  trustKicker: 'Method and transparency',
+  trustTitle: 'Sourced information, not a recommendation',
+  enBref: 'At a glance',
+  alts: 'European alternatives',
+  altsNote: 'Recommended brands for your preference, in the same product category.',
+  histoire: 'History and positioning',
+  detention: 'Ownership and control',
+  sources: 'Sources',
+  copyLink: 'Copy link to this page',
+  signaler: 'Report an error on this page',
+  envoyer: 'Send report',
+  phSignal: 'Describe the error (source, date, screenshot…)',
+  phMail: 'Your e-mail (optional, for a reply)',
+  merici: 'Thank you, your report has been recorded.',
+  favoris: 'My favourites',
+  aucunFav: 'No favourites yet — click ☆ on a card.',
+  comparer: 'Compare selection',
+  histo: 'Status history',
+  footerFav: 'My favourites',
+  footerLegal: 'Legal notices',
+  footerCharte: 'Independence charter',
+};
+function t(k, fr) { return state.lang === 'en' && I18N_EN[k] ? I18N_EN[k] : fr; }
+
+function applyLang() {
+  document.documentElement.lang = state.lang;
+  document.querySelectorAll('[data-i18n]').forEach((el) => {
+    const k = el.getAttribute('data-i18n');
+    if (!k || !I18N_EN[k]) return;
+    if (state.lang === 'en') { if (!el.getAttribute('data-fr')) el.setAttribute('data-fr', el.textContent); el.textContent = I18N_EN[k]; }
+    else el.textContent = el.getAttribute('data-fr') || el.textContent;
+  });
+  document.querySelectorAll('[data-i18n-ph]').forEach((el) => {
+    const k = el.getAttribute('data-i18n-ph');
+    if (!k || !I18N_EN[k]) return;
+    if (state.lang === 'en') el.setAttribute('placeholder', I18N_EN[k]);
+    else el.setAttribute('placeholder', el.getAttribute('data-fr-ph') || el.getAttribute('placeholder'));
+  });
+  const b = document.getElementById('lang-toggle');
+  if (b) b.textContent = state.lang === 'en' ? 'FR' : 'EN';
 }
 
 const IMAGES = {
@@ -1702,6 +1764,14 @@ async function init() {
     const mc = await api('/api/mots-cles?all=1');
     state.vocab = mc.mots || [];
   } catch {}
+  const lt = document.getElementById('lang-toggle');
+  if (lt) lt.addEventListener('click', () => {
+    state.lang = state.lang === 'en' ? 'fr' : 'en';
+    try { localStorage.setItem('ce-lang', state.lang); } catch {}
+    applyLang();
+    routeFromHash();
+  });
+  applyLang();
   routeFromHash();
   const mPath = location.pathname.match(/^\/marque\/(.+)/);
   const mid = (window).__MARQUE_ID || (mPath ? decodeURIComponent(mPath[1]) : '');
