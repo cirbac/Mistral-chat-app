@@ -26,7 +26,7 @@ const dispo = groupes.filter(({ g }) => !state.checked[g.id]).slice(0, N);
 console.log(`Croisement GLEIF/Wikidata : ${dispo.length} groupes à vérifier (${Object.keys(state.checked).length} déjà faits)`);
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const UA = { 'User-Agent': 'CirbaConsult/1.0 (consommer-europeen; contact alexis.abric@cirbaconsult.com)' };
+const UA = { 'User-Agent': 'CirbaConsult/1.0 (consommer-europeen; contact admin@sirbaconsul.com)' };
 
 async function gleifCountry(name) {
   const url = 'https://api.gleif.org/api/v1/lei-records?filter[entity.names]=' + encodeURIComponent(name) + '&page[size]=1';
