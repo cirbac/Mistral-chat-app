@@ -162,7 +162,6 @@ const el = {
   verifierMsg: document.getElementById('verifier-msg'),
   verifierCount: document.getElementById('verifier-count'),
   verifierResults: document.getElementById('verifier-results'),
-  heroStats: document.getElementById('hero-stats'),
   methodText: document.getElementById('method-text'),
   methodCriteria: document.getElementById('method-criteria'),
   statusLegend: document.getElementById('status-legend'),
@@ -1789,17 +1788,6 @@ async function init() {
   if (!state.meta.preferences.some((p) => p.id === state.pref)) state.pref = 'ue';
   renderPrefSelect();
   renderTrust();
-  const stats = [
-    `${state.meta.secteurs.length} catégories`,
-    `${state.meta.nbGroupes} marques référencées`,
-    `${state.meta.nbSources} sources`,
-  ];
-  el.heroStats.replaceChildren(...stats.flatMap((stat, index) => {
-    const item = document.createElement('span');
-    item.className = 'hero-stat';
-    item.textContent = stat;
-    return index ? [document.createTextNode('·'), item] : [item];
-  }));
   try {
     const mc = await api('/api/mots-cles?all=1');
     state.vocab = mc.mots || [];

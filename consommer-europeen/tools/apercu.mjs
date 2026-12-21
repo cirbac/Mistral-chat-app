@@ -208,7 +208,7 @@ try {
   });
   verifier('Préférence : sélecteur segmenté visible sur bureau', seg.visible, JSON.stringify(seg));
   verifier('Préférence : « Europe » actif avec pref=ue', seg.actif === 'Europe', `actif = ${seg.actif}`);
-  await auditerCollisions(p, 'Accueil bureau', '.hero-stars, .hero-copy h1, .hero-sub, .hero-stats, .hero-search-panel, .search-label, #search, .search-examples, #pref-summary');
+  await auditerCollisions(p, 'Accueil bureau', '.hero-stars, .hero-copy h1, .hero-sub, .hero-search-panel, .search-label, #search, .search-examples, #pref-summary');
   await auditerAxe(p, 'Accueil bureau');
   const exemple = p.locator('.search-example').first();
   const feedbackAvant = await exemple.evaluate((el) => { const cs = getComputedStyle(el); return [cs.backgroundColor, cs.borderColor, cs.color, cs.transform].join('|'); });
@@ -323,7 +323,7 @@ try {
   verifier('Mobile : liste déroulante à la place du sélecteur segmenté', mob.segCache && mob.selectVisible);
   verifier('Mobile : bannière étoiles bien visible (≥ 88 px)', parseInt(mob.etoiles) >= 88 && !/display=none/.test(mob.etoiles), mob.etoiles);
   verifier('Mobile : pas de défilement horizontal (accueil)', mob.debord <= 0, `${mob.debord} px`);
-  await auditerCollisions(m, 'Accueil mobile', '.hero-stars, .hero-copy h1, .hero-sub, .hero-stats, .hero-search-panel, .search-label, #search, .search-examples, #pref-summary');
+  await auditerCollisions(m, 'Accueil mobile', '.hero-stars, .hero-copy h1, .hero-sub, .hero-search-panel, .search-label, #search, .search-examples, #pref-summary');
   await auditerAxe(m, 'Accueil mobile');
   await rechercher(m, 'smartphone');
   captures.push(await capture(m, '07-resultats-mobile', true));
