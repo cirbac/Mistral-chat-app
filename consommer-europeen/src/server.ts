@@ -439,6 +439,13 @@ app.get('/marque/:id', (req, res) => {
 });
 
 const contestationsPath = path.join(dataDir, 'contestations.json');
+const histoPath = path.join(dataDir, 'historique-statuts.json');
+function histoLoad(): Record<string, unknown>[] { try { return JSON.parse(readFileSync(histoPath, 'utf8')); } catch { return []; } }
+function histoRecord(gid: string, avant: string, apres: string, note: string) {
+  const l = histoLoad();
+  l.push({ gid, avant, apres, date: new Date().toISOString().slice(0, 10), note });
+  try { writeFileSync(histoPath, JSON.stringify(l, null, 1) + '\n'); } catch {}
+}
 app.post('/api/contestations', (req, res) => {
   const gid = typeof req.body?.gid === 'string' ? req.body.gid.slice(0, 80) : '';
   const message = typeof req.body?.message === 'string' ? req.body.message.trim().slice(0, 2000) : '';
@@ -895,6 +902,7 @@ app.get('/api/groupes/:id', (req, res) => {
       ...lightGroupe(item),
       secteur: { id: s.id, num: s.num, nom: s.nom },
       sourcesResolues: g.sources.map((n) => ({ num: n, texte: sources[String(n)] ?? null })),
+      historique: histoLoad().filter((h) => h.gid === g.id),
     });
     return;
   }
