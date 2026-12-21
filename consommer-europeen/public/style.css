@@ -2357,7 +2357,14 @@ body.hero-compact .pref-summary-title { font-size: var(--fs-12); }
   .hero-copy h1 { font-size: 1.9rem; }
   .hero-copy .hero-stats { width: 100%; justify-content: center; border-radius: var(--r-carte); font-size: var(--fs-12); }
   .hero-search-panel { padding: 16px; border-radius: 14px; }
-  .modal-card.detail-card { width: 94vw; max-height: 90vh; padding: 20px; }
+  .modal { padding: 8px 12px; }
+  .modal-card.detail-card {
+    width: 100%;
+    max-height: calc(100vh - 16px);
+    max-height: calc(100dvh - 16px);
+    padding: 20px;
+    overscroll-behavior: contain;
+  }
   .home-actions, .status-legend { grid-template-columns: 1fr; }
   .intro-panel, .trust-panel { padding: 18px; }
   .pref-summary-actions { width: 100%; flex-wrap: wrap; }

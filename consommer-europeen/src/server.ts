@@ -899,8 +899,11 @@ app.get('/api/groupes/:id', (req, res) => {
     const g = s.groupes.find((x) => x.id === req.params.id);
     if (!g) continue;
     const item = withStatut(g, pref, s);
+    const produitsOff = g.produits.filter((p) => p.openfoodfacts);
     res.json({
       ...lightGroupe(item),
+      produitsOff: produitsOff.slice(0, 6).map((p) => ({ id: p.id, nom: p.nom })),
+      nbProduitsOff: produitsOff.length,
       secteur: { id: s.id, num: s.num, nom: s.nom },
       sourcesResolues: g.sources.map((n) => ({ num: n, texte: sources[String(n)] ?? null })),
       historique: histoLoad().filter((h) => h.gid === g.id),

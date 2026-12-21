@@ -1,5 +1,14 @@
 {
- "alimentation-et-boissons-ferrero": [
+ "alimentation-ferrero-lot4": [
+  {
+   "id": "alimentation-et-boissons-bel-80052760",
+   "nom": "Kinder bueno",
+   "assemblage": null,
+   "origine_pieces": null,
+   "certifications": [],
+   "note": "Nutri-Score E · Green-Score E · 43 g",
+   "openfoodfacts": "https://fr.openfoodfacts.org/produit/80052760"
+  },
   {
    "id": "alimentation-et-boissons-ferrero-4008400260921",
    "nom": "Kinder Country",

@@ -25,8 +25,8 @@ Connexion démo par défaut : `demo@consommer-europeen.fr` / `demo1234` (voir `.
 
 - Taper un mot dans la barre de recherche (accès libre, sans connexion) : `voiture` → toutes les marques du secteur Automobile, `pneu`, `café`…
 - Choisir sa **préférence d'achat** en haut à droite : les résultats sont filtrés (les lignes hors périmètre sont masquées, avec leur nombre affiché ; « Tout afficher » les montre avec leur badge)
-- Cliquer une marque/groupe → **fiche** : statut, siège, marques, détention/actionnariat (commentaire), lieux de production, produits/modèles, certifications, sources
-- Cliquer un **produit/modèle** → pays d'assemblage, origine des pièces, certifications, note
+- Cliquer une marque/groupe → **fiche** : statut, siège, marques, détention/actionnariat (commentaire), lieux de production, sélection de produits avec fiche Open Food Facts, certifications, sources
+- Cliquer un **produit/modèle** dans cette sélection → pays d'assemblage, origine des pièces, certifications et notes Open Food Facts (Nutri-Score, Green-Score, NOVA) ; les notes sont propres au produit, jamais déduites pour toute la marque
 
 ## API
 

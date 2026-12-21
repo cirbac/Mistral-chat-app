@@ -58,12 +58,13 @@ const CONTRASTE = `(sel) => {
   });
 }`;
 
-async function nouvellePage(navigateur, { mobile = false, pref = 'ue', reducedMotion = 'no-preference' } = {}) {
+async function nouvellePage(navigateur, { mobile = false, pref = 'ue', reducedMotion = 'no-preference', serviceWorkers = 'allow' } = {}) {
   const ctx = await navigateur.newContext({
     ...(mobile
       ? { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 }
       : { viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 }),
     reducedMotion,
+    serviceWorkers,
   });
   await ctx.addInitScript((p) => { try { localStorage.setItem('ce-pref', p); } catch {} }, pref);
   const page = await ctx.newPage();
@@ -123,6 +124,43 @@ async function auditerAxe(page, nom) {
     return result.violations.map((v) => ({ id: v.id, impact: v.impact, noeuds: v.nodes.slice(0, 4).map((n) => ({ cible: n.target, raison: n.failureSummary })) }));
   });
   verifier(`${nom} : axe-core WCAG A/AA sans violation`, violations.length === 0, JSON.stringify(violations).slice(0, 1800));
+}
+
+async function auditerDefilementFiche(page, nom) {
+  const conteneur = await page.evaluate(() => {
+    const card = document.querySelector('.detail-card');
+    const modal = document.querySelector('#detail-modal');
+    const r = card.getBoundingClientRect();
+    const cs = getComputedStyle(modal);
+    return {
+      viewport: innerHeight,
+      top: r.top - parseFloat(cs.paddingTop),
+      bottom: r.bottom + parseFloat(cs.paddingBottom),
+    };
+  });
+  verifier(`${nom} : conteneur dans la hauteur visible`, conteneur.top >= -1 && conteneur.bottom <= conteneur.viewport + 1, JSON.stringify(conteneur));
+  await page.evaluate(() => {
+    const card = document.querySelector('.detail-card');
+    card.scrollTop = card.scrollHeight;
+  });
+  await page.waitForTimeout(150);
+  const bas = await page.evaluate(() => {
+    const card = document.querySelector('.detail-card');
+    const dernier = document.querySelector('#detail .sources li:last-child') || document.querySelector('#detail').lastElementChild;
+    const r = card.getBoundingClientRect();
+    const d = dernier.getBoundingClientRect();
+    const maxScroll = card.scrollHeight - card.clientHeight;
+    return {
+      scrollTop: card.scrollTop,
+      maxScroll,
+      dernierBas: d.bottom,
+      carteBas: r.bottom,
+      viewport: innerHeight,
+      atteint: Math.abs(card.scrollTop - maxScroll) <= 2,
+      visible: d.top >= r.top - 1 && d.bottom <= Math.min(r.bottom, innerHeight) + 1,
+    };
+  });
+  verifier(`${nom} : dernière source atteignable par défilement`, bas.atteint && bas.visible, JSON.stringify(bas));
 }
 
 async function auditerClavier(page, nom) {
@@ -257,8 +295,7 @@ try {
   verifier('Contraste : textes et liens de la fiche ≥ 4,5:1', cFaibles.length === 0, cFaibles.length ? cFaibles.map((f) => `${f.texte} ${f.ratio.toFixed(2)}`).join(' ; ') : `min ${Math.min(...cFiche.map((c) => c.ratio)).toFixed(2)}`);
   await auditerCollisions(p, 'Fiche bureau', '#detail h2, #detail .fiche-statut, #detail .fiche-head, #detail .alt-grille');
   await auditerAxe(p, 'Fiche bureau');
-  await p.evaluate(() => document.querySelector('.detail-card').scrollTo(0, 99999));
-  await p.waitForTimeout(200);
+  await auditerDefilementFiche(p, 'Fiche bureau');
   captures.push(await capture(p, '05-fiche-huawei-bas-bureau'));
 
   // 5. Page secteur : les cartes y sont aussi en design v2
@@ -321,6 +358,44 @@ try {
   captures.push(await capture(m, '08-fiche-mobile'));
   await auditerAxe(m, 'Fiche mobile');
   verifier('Mobile : aucune erreur JavaScript', m.erreurs.length === 0, m.erreurs.slice(0, 3).join(' | '));
+
+  const off = await nouvellePage(navigateur, { mobile: true, serviceWorkers: 'block' });
+  const reponseOff = (route) => route.fulfill({
+    contentType: 'application/json',
+    body: JSON.stringify({ disponible: true, nom: 'Nutella', nutriscore: 'e', green: 'd', nova: 4, marques: 'Ferrero', quantite: '400 g', ingredients: 'Sucre, huile de palme, noisettes, cacao.' }),
+  });
+  await off.route('**/api/produits/*/off', reponseOff);
+  await off.goto(`${BASE}/#/marque/alimentation-ferrero-lot4`, { waitUntil: 'networkidle' });
+  await off.waitForSelector('.off-produit');
+  const ficheOffApi = await (await off.request.get(`${BASE}/api/groupes/alimentation-ferrero-lot4?pref=all`)).json();
+  const produitId = ficheOffApi.produitsOff[0]?.id;
+  const produitApi = produitId ? await (await off.request.get(`${BASE}/api/produits/${encodeURIComponent(produitId)}?pref=all`)).json() : {};
+  verifier('Fiche marque : sélection OFF limitée et produit accessible', ficheOffApi.nbProduitsOff >= 6 && ficheOffApi.produitsOff.length === 6 && Boolean(produitApi.produit?.openfoodfacts) && produitApi.groupe?.id === 'alimentation-ferrero-lot4', JSON.stringify({ total: ficheOffApi.nbProduitsOff, selection: ficheOffApi.produitsOff?.length, produit: produitApi.produit?.id }));
+  const presentationOff = await off.evaluate(() => ({
+    boutons: document.querySelectorAll('.off-produit').length,
+    explication: document.querySelector('#detail').textContent.includes('pas à la marque'),
+  }));
+  verifier('Fiche marque : notes OFF expliquées et six produits maximum', presentationOff.boutons === 6 && presentationOff.explication, JSON.stringify(presentationOff));
+  await auditerDefilementFiche(off, 'Fiche marque mobile');
+  captures.push(await capture(off, '09-fiche-ferrero-bas-mobile'));
+  await off.locator('.off-produit').first().click();
+  await off.waitForSelector('.off-score');
+  const produitAffiche = await off.evaluate(() => ({
+    hash: location.hash,
+    titre: document.querySelector('#detail h2')?.textContent,
+    titreId: document.querySelector('#detail h2')?.id,
+    scores: [...document.querySelectorAll('.off-score')].map((x) => x.textContent),
+    lienOff: document.querySelector('#detail a[href*="openfoodfacts"]')?.href || '',
+  }));
+  verifier('Produit OFF : ouverture depuis la marque et route dédiée', produitAffiche.hash === `#/produit/${encodeURIComponent(produitId)}` && produitAffiche.titre === ficheOffApi.produitsOff[0].nom && produitAffiche.titreId === 'detail-titre' && produitAffiche.lienOff.includes('openfoodfacts.org'), JSON.stringify(produitAffiche));
+  verifier('Produit OFF : Nutri-Score, Green-Score et NOVA affichés', JSON.stringify(produitAffiche.scores) === JSON.stringify(['Nutri-Score E', 'Green-Score D', 'NOVA 4']), produitAffiche.scores.join(' | '));
+  captures.push(await capture(off, '10-produit-off-mobile'));
+  await auditerDefilementFiche(off, 'Fiche produit mobile');
+  await off.goto(`${BASE}/`, { waitUntil: 'networkidle' });
+  await off.goto(`${BASE}/#/produit/${encodeURIComponent(produitId)}`, { waitUntil: 'networkidle' });
+  await off.waitForSelector('.off-score');
+  verifier('Produit OFF : URL directe ouverte par le routeur', (await off.locator('#detail h2').textContent()) === ficheOffApi.produitsOff[0].nom && off.url().endsWith(`#/produit/${encodeURIComponent(produitId)}`), off.url());
+  verifier('Produit OFF mobile : aucune erreur JavaScript', off.erreurs.length === 0, off.erreurs.slice(0, 3).join(' | '));
 
   const rm = await nouvellePage(navigateur, { reducedMotion: 'reduce' });
   await rm.goto(`${BASE}/`, { waitUntil: 'networkidle' });

@@ -61,6 +61,14 @@ for (const s of secteurs) {
   }
 }
 
+for (const f of readdirSync(dataDir).filter((name) => /^produits-(?:phares|lot|masse).*\.json$/.test(name)).sort()) {
+  const produitsParGroupe = JSON.parse(readFileSync(join(dataDir, f), 'utf8'));
+  for (const [gid, produits] of Object.entries(produitsParGroupe)) {
+    if (!ids.has(gid)) errors.push(`${f}: groupe de produits inconnu ${gid}`);
+    if (!Array.isArray(produits)) errors.push(`${f}: liste de produits invalide pour ${gid}`);
+  }
+}
+
 const enrichPath = join(dataDir, 'marques-enrichies.json');
 if (existsSync(enrichPath)) {
   const enrichissements = JSON.parse(readFileSync(enrichPath, 'utf8'));
