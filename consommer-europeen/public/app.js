@@ -6,7 +6,36 @@ const state = {
   pref: (() => { try { return localStorage.getItem('ce-pref') || 'ue'; } catch { return 'ue'; } })(),
   view: 'home',
   secteurId: null,
+  favoris: (() => { try { return JSON.parse(localStorage.getItem('ce-favoris') || '[]'); } catch { return []; } })(),
+  compare: (() => { try { return JSON.parse(localStorage.getItem('ce-compare') || '[]'); } catch { return []; } })(),
 };
+
+function saveFavoris() { try { localStorage.setItem('ce-favoris', JSON.stringify(state.favoris)); } catch {} }
+function saveCompare() { try { localStorage.setItem('ce-compare', JSON.stringify(state.compare)); } catch {} }
+function estFavori(id) { return state.favoris.includes(id); }
+function toggleFavori(id) {
+  const i = state.favoris.indexOf(id);
+  if (i === -1) state.favoris.push(id); else state.favoris.splice(i, 1);
+  saveFavoris();
+  document.querySelectorAll('[data-fav="' + id + '"]').forEach((b) => {
+    b.classList.toggle('fav-active', estFavori(id));
+    b.setAttribute('aria-pressed', String(estFavori(id)));
+    b.textContent = estFavori(id) ? '★' : '☆';
+  });
+}
+function boutonFavori(id) {
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.className = 'fav-btn';
+  b.dataset.fav = id;
+  b.textContent = estFavori(id) ? '★' : '☆';
+  b.classList.toggle('fav-active', estFavori(id));
+  b.setAttribute('aria-pressed', String(estFavori(id)));
+  b.title = 'Ajouter/retirer des favoris';
+  b.setAttribute('aria-label', 'Favori : ' + id);
+  b.addEventListener('click', (e) => { e.stopPropagation(); toggleFavori(id); });
+  return b;
+}
 
 const IMAGES = {
   '01': 'assets/cats/01-1503376780353-7e6692767b70.jpg',
@@ -51,6 +80,19 @@ const el = {
   cataloguePlus: document.getElementById('catalogue-plus'),
   btnCatalogue: document.getElementById('btn-catalogue'),
   btnVerifier: document.getElementById('btn-verifier'),
+  favoris: document.getElementById('favoris'),
+  favorisRetour: document.getElementById('favoris-retour'),
+  favorisCount: document.getElementById('favoris-count'),
+  favorisResults: document.getElementById('favoris-results'),
+  btnComparer: document.getElementById('btn-comparer'),
+  comparer: document.getElementById('comparer'),
+  comparerRetour: document.getElementById('comparer-retour'),
+  comparerCount: document.getElementById('comparer-count'),
+  comparerTable: document.getElementById('comparer-table'),
+  barcodeToggle: document.getElementById('barcode-toggle'),
+  barcodeForm: document.getElementById('barcode-form'),
+  barcodeInput: document.getElementById('barcode-input'),
+  barcodeResult: document.getElementById('barcode-result'),
   verifier: document.getElementById('verifier'),
   verifierRetour: document.getElementById('verifier-retour'),
   verifierForm: document.getElementById('verifier-form'),
@@ -201,6 +243,8 @@ function show(view) {
   el.results.classList.toggle('hidden', view === 'home' || view === 'catalogue');
   el.catalogue.classList.toggle('hidden', view !== 'catalogue');
   el.verifier.classList.toggle('hidden', view !== 'verifier');
+  el.favoris.classList.toggle('hidden', view !== 'favoris');
+  el.comparer.classList.toggle('hidden', view !== 'comparer');
   closeDetail();
   if (view === 'home') el.search.value = '';
 }
@@ -323,6 +367,7 @@ function renderHome() {
 function carteGroupe(g) {
   const carte = document.createElement('div');
   carte.className = `carte carte-v2 st-${g.statut}`;
+  carte.appendChild(boutonFavori(g.id));
   const tuile = document.createElement('span');
   tuile.className = 'carte-tuile';
   tuile.appendChild(picto(g.statut, 24));
@@ -639,6 +684,7 @@ async function showGroupe(id) {
   // En-tête : logo ou initiale, nom, secteur
   const head = document.createElement('div');
   head.className = 'fiche-head';
+  head.appendChild(boutonFavori(g.id));
   const av = document.createElement('span');
   av.className = 'carte-avatar fiche-avatar';
   av.textContent = (g.groupe || '?').trim().charAt(0).toUpperCase();
@@ -1256,6 +1302,14 @@ function routeFromHash() {
     showVerifier();
     return;
   }
+  if (h === '#/favoris') {
+    showFavoris();
+    return;
+  }
+  if (h === '#/comparer') {
+    showComparer();
+    return;
+  }
   renderHome();
 }
 window.addEventListener('hashchange', routeFromHash);
@@ -1427,6 +1481,141 @@ el.cataloguePlus.addEventListener('click', () => {
 });
 
 
+
+el.favorisRetour.addEventListener('click', () => renderHome());
+el.comparerRetour.addEventListener('click', () => { location.hash = '#/favoris'; });
+el.btnComparer.addEventListener('click', () => { location.hash = '#/comparer'; });
+
+function carteFavori(g) {
+  const carte = carteGroupe(g);
+  const cb = document.createElement('input');
+  cb.type = 'checkbox';
+  cb.className = 'compare-cb';
+  cb.checked = state.compare.includes(g.id);
+  cb.setAttribute('aria-label', 'Sélectionner pour comparer : ' + g.groupe);
+  cb.addEventListener('change', () => {
+    if (cb.checked && state.compare.length >= 3) { cb.checked = false; return; }
+    const i = state.compare.indexOf(g.id);
+    if (cb.checked && i === -1) state.compare.push(g.id);
+    if (!cb.checked && i !== -1) state.compare.splice(i, 1);
+    saveCompare();
+    el.btnComparer.disabled = state.compare.length < 2;
+    el.btnComparer.textContent = `Comparer la sélection (${state.compare.length}/3)`;
+  });
+  carte.appendChild(cb);
+  return carte;
+}
+
+async function showFavoris() {
+  state.precedent = { type: 'home' };
+  show('favoris');
+  el.favorisResults.textContent = '';
+  el.btnComparer.disabled = state.compare.length < 2;
+  el.btnComparer.textContent = `Comparer la sélection (${state.compare.length}/3)`;
+  if (!state.favoris.length) {
+    el.favorisCount.textContent = 'Aucun favori pour l’instant — cliquez sur ☆ sur une carte.';
+    return;
+  }
+  el.favorisCount.textContent = `${state.favoris.length} favori${state.favoris.length > 1 ? 's' : ''}`;
+  for (const id of state.favoris) {
+    try {
+      const g = await api('/api/groupes/' + encodeURIComponent(id) + '?pref=' + state.pref);
+      el.favorisResults.appendChild(carteFavori(g));
+    } catch {}
+  }
+  window.scrollTo({ top: 0 });
+}
+
+async function showComparer() {
+  show('comparer');
+  el.comparerTable.textContent = '';
+  const ids = state.compare.slice(0, 3);
+  el.comparerCount.textContent = ids.length + ' marque(s) comparée(s)';
+  if (ids.length < 2) { el.comparerTable.textContent = 'Sélectionnez au moins 2 favoris.'; return; }
+  const gs = [];
+  for (const id of ids) { try { gs.push(await api('/api/groupes/' + encodeURIComponent(id) + '?pref=' + state.pref)); } catch {} }
+  const lignes = [
+    ['Statut', (g) => (g.statutLabel || g.statut)],
+    ['Contrôle', (g) => g.siege + (g.siege_pays ? ' (' + (PAYS[g.siege_pays] || g.siege_pays) + ')' : '')],
+    ['Secteur', (g) => g.secteur?.nom ?? ''],
+    ['Marques', (g) => (g.marques || []).join(', ')],
+    ['Production connue', (g) => (g.lieux_production && g.lieux_production.length ? g.lieux_production.join(', ') : 'Non renseignée')],
+    ['Sources', (g) => String((g.sources || []).length)],
+    ['Site', (g) => g.site || '—'],
+  ];
+  const table = document.createElement('table');
+  table.className = 'table-compare';
+  const trh = document.createElement('tr');
+  trh.appendChild(document.createElement('th'));
+  for (const g of gs) {
+    const th = document.createElement('th');
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'compare-titre';
+    b.textContent = g.groupe;
+    b.addEventListener('click', () => showGroupe(g.id));
+    th.appendChild(b);
+    trh.appendChild(th);
+  }
+  table.appendChild(trh);
+  for (const [label, fn] of lignes) {
+    const tr = document.createElement('tr');
+    const th = document.createElement('th');
+    th.textContent = label;
+    tr.appendChild(th);
+    for (const g of gs) {
+      const td = document.createElement('td');
+      td.textContent = fn(g);
+      tr.appendChild(td);
+    }
+    table.appendChild(tr);
+  }
+  el.comparerTable.appendChild(table);
+  window.scrollTo({ top: 0 });
+}
+
+el.barcodeToggle.addEventListener('click', () => {
+  el.barcodeForm.classList.toggle('hidden');
+  if (!el.barcodeForm.classList.contains('hidden')) el.barcodeInput.focus();
+});
+el.barcodeForm.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const code = el.barcodeInput.value.replace(/\D/g, '');
+  if (code.length < 8) { el.barcodeResult.textContent = '8 chiffres minimum.'; return; }
+  el.barcodeResult.textContent = 'Recherche sur Open Food Facts…';
+  try {
+    const d = await api('/api/off/barcode/' + code);
+    if (!d.disponible) { el.barcodeResult.textContent = 'Produit introuvable sur Open Food Facts (code ' + code + ').'; return; }
+    let htmlTxt = '';
+    htmlTxt += '<strong>' + (d.nom || 'Produit') + '</strong>';
+    if (d.marque) htmlTxt += ' — marque : <strong>' + d.marque + '</strong>';
+    if (d.quantite) htmlTxt += ' (' + d.quantite + ')';
+    const notes = [];
+    if (d.nutriscore) notes.push('Nutri-Score ' + String(d.nutriscore).toUpperCase());
+    if (d.ecoscore) notes.push('Eco-Score ' + String(d.ecoscore).toUpperCase());
+    if (d.nova) notes.push('NOVA ' + d.nova);
+    if (notes.length) htmlTxt += ' · ' + notes.join(' · ');
+    if (d.groupeId) {
+      const g = await api('/api/groupes/' + encodeURIComponent(d.groupeId) + '?pref=' + state.pref);
+      htmlTxt += '<br>Marque référencée dans la base : <strong>' + g.groupe + '</strong> (' + (g.statutLabel || g.statut) + ', contrôle ' + g.siege + ') ';
+      const voir = document.createElement('button');
+      voir.type = 'button';
+      voir.className = 'chip';
+      voir.textContent = 'Voir la fiche →';
+      voir.addEventListener('click', () => showGroupe(d.groupeId));
+      el.barcodeResult.innerHTML = htmlTxt + '<br>';
+      el.barcodeResult.appendChild(voir);
+    } else {
+      el.barcodeResult.innerHTML = htmlTxt + '<br><span class="cat-note">Marque non référencée dans la base pour l’instant.</span>';
+    }
+  } catch (err) {
+    el.barcodeResult.textContent = err.message;
+  }
+});
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+}
 
 async function init() {
   state.meta = await api('/api/meta');

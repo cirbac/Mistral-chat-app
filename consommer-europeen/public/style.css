@@ -2381,3 +2381,40 @@ html, body { overflow-x: clip; }
 .contestation-form textarea { width: 100%; background: var(--surface); color: var(--texte); border: 1px solid var(--bordure); border-radius: var(--r-14); padding: 10px; font: inherit; resize: vertical; margin-top: 8px; }
 .contestation-form input { width: 100%; background: var(--surface); color: var(--texte); border: 1px solid var(--bordure); border-radius: var(--r-14); padding: 10px; font: inherit; margin-top: 8px; }
 .contestation-form .row { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; align-items: center; }
+
+/* --- Favoris / comparaison / code-barres ---------------------------------- */
+.carte.carte-v2 { position: relative; }
+.fav-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  border: 1px solid var(--bordure);
+  background: var(--surface);
+  color: var(--texte-doux);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  z-index: 2;
+}
+.fav-btn:hover { color: var(--or); border-color: var(--or); }
+.fav-btn.fav-active { color: var(--or); border-color: var(--or); background: color-mix(in srgb, var(--or) 12%, var(--surface)); }
+.fav-btn:focus-visible { outline: 2px solid var(--or); outline-offset: 2px; }
+.fiche-head .fav-btn { position: static; margin-left: auto; flex: 0 0 auto; }
+.compare-cb { position: absolute; bottom: 10px; right: 10px; width: 22px; height: 22px; accent-color: var(--or); cursor: pointer; }
+.table-compare { width: 100%; border-collapse: collapse; margin-top: 12px; background: var(--surface); border: 1px solid var(--bordure); border-radius: var(--r-carte); overflow: hidden; }
+.table-compare th, .table-compare td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--bordure); font-size: var(--fs-14); vertical-align: top; }
+.table-compare tr:last-child th, .table-compare tr:last-child td { border-bottom: 0; }
+.table-compare th { color: var(--texte-doux); font-weight: 600; white-space: nowrap; }
+.compare-titre { background: none; border: 0; color: var(--or); font: inherit; font-weight: 700; cursor: pointer; padding: 0; }
+.compare-titre:hover { text-decoration: underline; }
+.barcode-zone { margin-top: 14px; text-align: left; }
+.barcode-form { display: flex; gap: 8px; margin-top: 8px; }
+.barcode-form input { flex: 1; background: rgba(8, 22, 48, 0.72); color: var(--texte); border: 1px solid rgba(255, 255, 255, 0.22); border-radius: var(--r-14); padding: 10px 12px; font: inherit; }
+.barcode-result { margin-top: 10px; font-size: var(--fs-14); color: var(--texte); line-height: 1.5; }
+@media (max-width: 600px) {
+  .table-compare { display: block; overflow-x: auto; }
+  .fav-btn { width: 38px; height: 38px; }
+}

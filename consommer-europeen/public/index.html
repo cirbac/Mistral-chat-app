@@ -6,6 +6,8 @@
     <title>Consommer européen</title>
     <link rel="icon" type="image/png" href="assets/favicon.png" />
     <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#081630" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Consommer européen — Cirba Consult" />
     <meta property="og:title" content="Consommer européen — vérifiez l'origine d'une marque ou d'un produit" />
@@ -56,6 +58,14 @@
             <button class="search-example" type="button" data-search-example="iPhone">iPhone <span class="search-example-arrow" aria-hidden="true">→</span></button>
           </div>
           <div id="pref-summary" class="pref-summary" aria-live="polite"></div>
+          <div class="barcode-zone">
+            <button type="button" class="barcode-toggle chip" id="barcode-toggle">Saisir un code-barres</button>
+            <form id="barcode-form" class="barcode-form hidden">
+              <input id="barcode-input" inputmode="numeric" pattern="[0-9]{8,14}" placeholder="Code-barres (8–14 chiffres)" aria-label="Code-barres" />
+              <button type="submit" class="chip chip-active">Chercher</button>
+            </form>
+            <div id="barcode-result" class="barcode-result"></div>
+          </div>
         </div>
         <div id="secteur-chips" class="chips chips-center"></div>
       </div>
@@ -153,6 +163,24 @@
         </form>
         <div id="verifier-results"></div>
       </section>
+      <section id="favoris" class="hidden">
+        <div class="cat-header">
+          <button class="retour" id="favoris-retour" type="button">← Accueil</button>
+          <h2>Mes favoris</h2>
+          <p class="cat-note" id="favoris-count"></p>
+        </div>
+        <p class="cat-note">Cochez jusqu'à 3 favoris puis comparez-les côte à côte.</p>
+        <div class="sous-cats" id="favoris-actions"><button class="chip chip-active" id="btn-comparer" type="button" disabled>Comparer la sélection (0/3)</button></div>
+        <div id="favoris-results" class="results"></div>
+      </section>
+      <section id="comparer" class="hidden">
+        <div class="cat-header">
+          <button class="retour" id="comparer-retour" type="button">← Mes favoris</button>
+          <h2>Comparaison</h2>
+          <p class="cat-note" id="comparer-count"></p>
+        </div>
+        <div id="comparer-table" class="comparer-table"></div>
+      </section>
       <div id="detail-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="detail-titre">
         <div class="modal-card detail-card">
           <button id="detail-close" class="detail-close" type="button" aria-label="Fermer">✕</button>
@@ -163,7 +191,7 @@
 
     <footer id="footer" class="footer">
       <div class="footer-chonk">fait avec Mistral <b>#LeChonk</b> <img class="chat-pixel" src="assets/chat-pixel.png" alt="chat orange pixelisé" /></div>
-      <p class="footer-links"><a href="/mentions-legales">Mentions légales</a></p>
+      <p class="footer-links"><a href="#/favoris">Mes favoris</a> · <a href="/api/export" download>Export JSON</a> · <a href="/export.csv" download>Export CSV</a> · <a href="/mentions-legales">Mentions légales</a> · <a href="/mentions-legales#charte">Charte d'indépendance</a></p>
     </footer>
     </div>
 
