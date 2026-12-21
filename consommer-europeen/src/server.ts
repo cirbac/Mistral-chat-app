@@ -413,21 +413,22 @@ app.get('/marque/:id', (req, res) => {
   const logoRel = existsSync(path.join(rootDir, 'public', 'assets', 'logos', g.id + '.png')) ? '/assets/logos/' + g.id + '.png' : (g.logo || '');
   const ogImage = logoRel.startsWith('http') ? logoRel : proto + '://' + host + logoRel;
   const url = proto + '://' + host + '/marque/' + encodeURIComponent(g.id);
-  const meta = [
-    '<meta property="og:type" content="website" />',
-    '<meta property="og:site_name" content="Consommer européen — Cirba Consult" />',
-    '<meta property="og:title" content="' + (g.groupe + ' — ' + label + ' | Consommer européen').replace(/"/g, '&quot;') + '" />',
-    '<meta property="og:description" content="' + desc.replace(/"/g, '&quot;') + '" />',
+  const esc = (x: string) => x.replace(/"/g, '&quot;');
+  let out = html
+    .replace(/<meta property="og:title" content="[^"]*" \/>/, '<meta property="og:title" content="' + esc(g.groupe + ' — ' + label + ' | Consommer européen') + '" />')
+    .replace(/<meta property="og:description" content="[^"]*" \/>/, '<meta property="og:description" content="' + esc(desc) + '" />')
+    .replace(/<meta property="og:image" content="[^"]*" \/>/, '<meta property="og:image" content="' + ogImage + '" />');
+  const extra = [
+    '<meta property="og:type" content="article" />',
     '<meta property="og:url" content="' + url + '" />',
-    ogImage ? '<meta property="og:image" content="' + ogImage + '" />' : '',
-    '<meta name="twitter:card" content="summary" />',
-    '<meta name="twitter:title" content="' + (g.groupe + ' — ' + label).replace(/"/g, '&quot;') + '" />',
-    '<meta name="twitter:description" content="' + desc.replace(/"/g, '&quot;') + '" />',
+    '<meta name="twitter:card" content="summary_large_image" />',
+    '<meta name="twitter:title" content="' + esc(g.groupe + ' — ' + label) + '" />',
+    '<meta name="twitter:description" content="' + esc(desc) + '" />',
     ogImage ? '<meta name="twitter:image" content="' + ogImage + '" />' : '',
     '<link rel="canonical" href="' + url + '" />',
   ].filter(Boolean).join('\n    ');
   res.setHeader('Content-Type', 'text/html; charset=utf-8');
-  res.send(html.replace('</head>', '    ' + meta + '\n    <script>window.__MARQUE_ID=' + JSON.stringify(g.id) + ';</script>\n  </head>'));
+  res.send(out.replace('</head>', '    ' + extra + '\n    <script>window.__MARQUE_ID=' + JSON.stringify(g.id) + ';</script>\n  </head>'));
 });
 
 const contestationsPath = path.join(dataDir, 'contestations.json');
