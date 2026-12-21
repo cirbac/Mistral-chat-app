@@ -893,6 +893,7 @@ async function showGroupe(id) {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ gid: g.id, page: location.href, message: ta.value, email: mail.value }),
       });
+      beacon('contestation');
       const d = await r.json().catch(() => ({}));
       if (!r.ok) throw new Error(d.error || ('Erreur ' + r.status));
       msg.textContent = 'Merci, signalement enregistré.';
@@ -1142,6 +1143,7 @@ el.search.addEventListener('blur', () => setTimeout(hideSuggestions, 150));
 const searchClientCache = new Map();
 let searchSeq = 0;
 async function runSearch(fromEnter) {
+  beacon('recherche');
   const q = el.search.value.trim();
   if (!q) {
     hideSuggestions();
@@ -1407,6 +1409,7 @@ el.verifierForm.addEventListener('submit', async (e) => {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ texte }),
     });
+    beacon('verif');
     const data = await res.json().catch(() => ({}));
     if (!res.ok) throw new Error(data.error || `Erreur ${res.status}`);
     el.verifierCount.textContent = `${data.total} ligne${data.total > 1 ? 's' : ''} · ${data.trouves} trouvée${data.trouves > 1 ? 's' : ''} dans la base`;
@@ -1574,6 +1577,14 @@ async function showComparer() {
   window.scrollTo({ top: 0 });
 }
 
+const scanBtn = document.createElement('button');
+scanBtn.type = 'button';
+scanBtn.className = 'chip';
+scanBtn.id = 'barcode-scan';
+scanBtn.textContent = 'Scanner avec la caméra';
+scanBtn.addEventListener('click', () => { beacon('scan'); scannerCamera(); });
+el.barcodeToggle.parentElement.appendChild(scanBtn);
+
 el.barcodeToggle.addEventListener('click', () => {
   el.barcodeForm.classList.toggle('hidden');
   if (!el.barcodeForm.classList.contains('hidden')) el.barcodeInput.focus();
@@ -1612,6 +1623,62 @@ el.barcodeForm.addEventListener('submit', async (e) => {
     el.barcodeResult.textContent = err.message;
   }
 });
+
+function beacon(type) {
+  try { navigator.sendBeacon('/api/stats', new Blob([JSON.stringify({ type })], { type: 'application/json' })); } catch {}
+}
+beacon('vue');
+
+let zxingCharge = null;
+async function chargerZXing() {
+  if (window.ZXingReader) return window.ZXingReader;
+  if (!zxingCharge) {
+    zxingCharge = new Promise((res, rej) => {
+      const sc = document.createElement('script');
+      sc.src = '/assets/zxing.min.js';
+      sc.onload = () => res(window.ZXingReader);
+      sc.onerror = () => rej(new Error('lib scanner indisponible'));
+      document.head.appendChild(sc);
+    });
+  }
+  return zxingCharge;
+}
+
+async function scannerCamera() {
+  const zone = el.barcodeResult;
+  zone.textContent = 'Ouverture de la caméra… (HTTPS requis)';
+  let reader;
+  try { reader = (await chargerZXing()).BrowserMultiFormatReader; } catch (e) { zone.textContent = e.message + ' — utilisez la saisie manuelle.'; return; }
+  const box = document.createElement('div');
+  box.className = 'scan-box';
+  const video = document.createElement('video');
+  video.setAttribute('playsinline', '');
+  video.style.cssText = 'width:100%;max-width:420px;border-radius:12px;border:1px solid var(--bordure);background:#000';
+  const fermer = document.createElement('button');
+  fermer.type = 'button';
+  fermer.className = 'chip';
+  fermer.textContent = 'Fermer la caméra';
+  box.append(video, fermer);
+  zone.textContent = '';
+  zone.appendChild(box);
+  let stop = false;
+  fermer.addEventListener('click', () => { stop = true; });
+  try {
+    const ctrl = await reader.decodeFromVideoDevice(undefined, video, (result) => {
+      if (result && !stop) {
+        stop = true;
+        const code = result.getText().replace(/\D/g, '');
+        el.barcodeInput.value = code;
+        el.barcodeForm.requestSubmit();
+      }
+    });
+    if ('stop' in ctrl) ctrl.stop(); else if (ctrl?.reset) ctrl.reset();
+    fermer.addEventListener('click', () => { try { ctrl.stop(); } catch {} }, { once: true });
+  } catch (e) {
+    zone.textContent = 'Caméra indisponible (' + e.message + ') — saisie manuelle possible.';
+    box.remove();
+  }
+}
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));

@@ -2418,3 +2418,6 @@ html, body { overflow-x: clip; }
   .table-compare { display: block; overflow-x: auto; }
   .fav-btn { width: 38px; height: 38px; }
 }
+
+/* --- Scanner caméra --- */
+.scan-box { margin-top: 10px; display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
