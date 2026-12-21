@@ -1,0 +1,18 @@
+{
+ "version": 1,
+ "runs": [
+  {
+   "motsCles": 773,
+   "groupes": 553,
+   "quota": 1000,
+   "stockRestant": 0,
+   "stockInsuffisant": true,
+   "candidatsDisponibles": 773,
+   "candidatsVerifies": 2,
+   "candidatsProduits": 216,
+   "candidatsSectoriels": 555,
+   "noOp": false,
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -198,7 +198,8 @@
   "chemise",
   "costume",
   "manteau",
-  "trench"
+  "trench",
+  "chaussure"
  ],
  "vetements-chaussures-et-sport-camper": [
   "bottes",
@@ -218,7 +219,8 @@
   "bottes",
   "bottines",
   "chaussure cuir",
-  "punk"
+  "punk",
+  "chaussure"
  ],
  "vetements-chaussures-et-sport-geox": [
   "baskets",
@@ -237,7 +239,8 @@
   "baskets",
   "running",
   "sport",
-  "volley"
+  "volley",
+  "chaussure"
  ],
  "vetements-chaussures-et-sport-clarks": [
   "bottes",
@@ -256,7 +259,9 @@
   "sport",
   "tente",
   "veste",
-  "vélo"
+  "vélo",
+  "tente places",
+  "vélo btwin"
  ],
  "vetements-chaussures-et-sport-adidas": [
   "baskets",
@@ -265,7 +270,10 @@
   "sneakers",
   "sport",
   "survêtement",
-  "t-shirt"
+  "t-shirt",
+  "stan smith",
+  "superstar",
+  "ultraboost"
  ],
  "vetements-chaussures-et-sport-puma": [
   "baskets",
@@ -374,7 +382,8 @@
   "alpinisme",
   "chausson",
   "chaussure",
-  "escalade"
+  "escalade",
+  "randonnée"
  ],
  "voyage-et-plein-air-schwan-stabilo": [
   "bagage cabine",
@@ -420,7 +429,8 @@
   "sac de couchage",
   "tente",
   "trolley",
-  "valise"
+  "valise",
+  "sac dos"
  ],
  "voyage-et-plein-air-mammut": [
   "alpinisme",
@@ -435,7 +445,8 @@
   "pluie",
   "ski",
   "veste",
-  "vêtement technique"
+  "vêtement technique",
+  "sac dos"
  ],
  "voyage-et-plein-air-helen-of-troy": [
   "bagage cabine",
@@ -450,19 +461,22 @@
   "baskets",
   "chaussure",
   "hoka",
-  "running"
+  "running",
+  "randonnée"
  ],
  "voyage-et-plein-air-silva-sweden": [
   "boussole",
   "gps",
   "lampe frontale",
-  "primus"
+  "primus",
+  "tente"
  ],
  "voyage-et-plein-air-trangia": [
   "camping",
   "popote",
   "réchaud",
-  "suédois"
+  "suédois",
+  "tente"
  ],
  "voyage-et-plein-air-newell-brands": [
   "camping",
@@ -475,21 +489,25 @@
   "batterie externe",
   "chargeur",
   "câble",
-  "powerbank"
+  "powerbank",
+  "voyage"
  ],
  "voyage-et-plein-air-gopro": [
   "action cam",
   "caméra",
-  "sport"
+  "sport",
+  "voyage"
  ],
  "voyage-et-plein-air-dji": [
   "caméra",
   "drone",
-  "gimbal"
+  "gimbal",
+  "voyage"
  ],
  "voyage-et-plein-air-arashi-vision": [
   "caméra 360",
-  "insta360"
+  "insta360",
+  "voyage"
  ],
  "jouets-et-jeux-video-schleich": [
   "animaux",
@@ -510,20 +528,23 @@
   "catan",
   "dobble",
   "jeu de société",
-  "puzzle"
+  "puzzle",
+  "jouet"
  ],
  "jouets-et-jeux-video-djeco": [
   "cartes",
   "djeco",
   "enfant",
   "jeu éducatif",
-  "puzzle"
+  "puzzle",
+  "jouet"
  ],
  "jouets-et-jeux-video-moulin-roty": [
   "doudou",
   "hochet",
   "jouet bébé",
-  "naissance"
+  "naissance",
+  "jouet"
  ],
  "jouets-et-jeux-video-spin-master": [
   "bakugan",
@@ -537,13 +558,15 @@
   "figurine",
   "gundam",
   "jeu vidéo",
-  "tamagotchi"
+  "tamagotchi",
+  "jouet"
  ],
  "jouets-et-jeux-video-sega-sammy": [
   "console",
   "jeu vidéo",
   "sega",
-  "sonic"
+  "sonic",
+  "jouet"
  ],
  "jouets-et-jeux-video-takara-tomy": [
   "jouet",
@@ -555,13 +578,16 @@
   "collection",
   "figurine",
   "labubu",
-  "pop mart"
+  "pop mart",
+  "jouet"
  ],
  "jouets-jeux-video-lego": [
   "brique",
   "construction",
   "jeu de construction",
-  "lego"
+  "lego",
+  "brique classic",
+  "jouet"
  ],
  "jouets-jeux-video-playmobil": [
   "construction",
@@ -572,7 +598,8 @@
  "jouets-jeux-video-ravensburger": [
   "enfant",
   "jeu de société",
-  "puzzle"
+  "puzzle",
+  "jouet"
  ],
  "jouets-et-jeux-video-nintendo": [
   "console",
@@ -597,34 +624,40 @@
  "jouets-et-jeux-video-ubisoft": [
   "assassin's creed",
   "far cry",
-  "jeu vidéo"
+  "jeu vidéo",
+  "console"
  ],
  "jouets-et-jeux-video-capcom": [
   "jeu vidéo",
   "monster hunter",
   "resident evil",
-  "street fighter"
+  "street fighter",
+  "console"
  ],
  "jouets-et-jeux-video-square-enix": [
   "dragon quest",
   "final fantasy",
-  "jeu vidéo"
+  "jeu vidéo",
+  "console"
  ],
  "jouets-et-jeux-video-konami": [
   "efootball",
   "jeu vidéo",
-  "yu-gi-oh"
+  "yu-gi-oh",
+  "console"
  ],
  "jouets-et-jeux-video-epic-games": [
   "epic games store",
   "fortnite",
-  "jeu vidéo"
+  "jeu vidéo",
+  "console"
  ],
  "jouets-et-jeux-video-take-two-interactive": [
   "gta",
   "jeu vidéo",
   "red dead",
-  "rockstar"
+  "rockstar",
+  "console"
  ],
  "maison-bricolage-et-jardin-robert-bosch": [
   "bricolage",
@@ -632,7 +665,8 @@
   "meuleuse",
   "outillage",
   "perceuse",
-  "visseuse"
+  "visseuse",
+  "jardin"
  ],
  "maison-bricolage-et-jardin-stihl": [
   "débroussailleuse",
@@ -653,32 +687,37 @@
   "aspirateur",
   "karcher",
   "nettoyage",
-  "nettoyeur haute pression"
+  "nettoyeur haute pression",
+  "jardin"
  ],
  "maison-bricolage-et-jardin-festool": [
   "aspirateur",
   "bricolage",
   "festol",
   "outillage",
-  "ponceuse"
+  "ponceuse",
+  "jardin"
  ],
  "maison-bricolage-et-jardin-einhell": [
   "bricolage",
   "outillage",
   "pas cher",
-  "tondeuse"
+  "tondeuse",
+  "jardin"
  ],
  "maison-bricolage-et-jardin-wurth": [
   "fixation",
   "outillage",
   "pro",
-  "visserie"
+  "visserie",
+  "jardin"
  ],
  "maison-bricolage-et-jardin-vorwerk": [
   "aspirateur robot",
   "cuisine",
   "kobold",
-  "thermomix"
+  "thermomix",
+  "jardin"
  ],
  "maison-bricolage-et-jardin-makita": [
   "bricolage",
@@ -692,7 +731,8 @@
   "dewalt",
   "facom",
   "outillage",
-  "perceuse"
+  "perceuse",
+  "jardin"
  ],
  "maison-bricolage-et-jardin-positec": [
   "bricolage",
@@ -711,28 +751,33 @@
  "maison-bricolage-et-jardin-villeroy-boch": [
   "art de la table",
   "salle de bain",
-  "vaisselle"
+  "vaisselle",
+  "cuisine"
  ],
  "maison-bricolage-et-jardin-duralex": [
   "art de la table",
   "assiette",
   "bol",
   "vaisselle",
-  "verre"
+  "verre",
+  "cuisine"
  ],
  "maison-bricolage-et-jardin-arc": [
   "arcoroc",
   "assiette",
   "luminarc",
   "vaisselle",
-  "verre"
+  "verre",
+  "cuisine",
+  "art table"
  ],
  "maison-bricolage-et-jardin-lalique-group": [
   "art de la table",
   "cristal",
   "lalique",
   "luxe",
-  "verre"
+  "verre",
+  "cuisine"
  ],
  "maison-bricolage-et-jardin-fiskars-group": [
   "ciseaux",
@@ -740,20 +785,23 @@
   "cuisine",
   "iittala",
   "jardin",
-  "vaisselle"
+  "vaisselle",
+  "art table"
  ],
  "maison-bricolage-et-jardin-baccarat": [
   "art de la table",
   "cristal",
   "luxe",
-  "verre"
+  "verre",
+  "cuisine"
  ],
  "maison-bricolage-jardin-dyson": [
   "aspirateur",
   "aspirateur robot",
   "purificateur",
   "sèche-cheveux",
-  "ventilateur"
+  "ventilateur",
+  "jardin"
  ],
  "maison-bricolage-jardin-adeo": [
   "amenagement",
@@ -781,7 +829,8 @@
   "bijou",
   "luxe",
   "montre",
-  "rolex"
+  "rolex",
+  "submariner"
  ],
  "montres-bijoux-optique-et-objets-connectes-patek-philippe": [
   "haute horlogerie",
@@ -835,34 +884,41 @@
   "oakley",
   "opticien",
   "ray-ban",
-  "verres"
+  "verres",
+  "optique"
  ],
  "montres-bijoux-optique-et-objets-connectes-safilo": [
   "lunettes",
   "marque",
-  "opticien"
+  "opticien",
+  "optique"
  ],
  "montres-bijoux-optique-et-objets-connectes-carl-zeiss": [
   "lunettes",
   "opticien",
   "verres",
-  "zeiss"
+  "zeiss",
+  "optique"
  ],
  "montres-bijoux-optique-et-objets-connectes-krys-group": [
   "krys",
   "lunettes",
-  "opticien"
+  "opticien",
+  "optique"
  ],
  "montres-bijoux-optique-et-objets-connectes-hoya": [
   "lunettes",
   "opticien",
-  "verres"
+  "verres",
+  "optique"
  ],
  "montres-bijoux-optique-et-objets-connectes-fitbit-google": [
   "montre connectée",
   "pixel watch",
   "smartwatch",
-  "suivi activité"
+  "suivi activité",
+  "montre",
+  "objet connecté"
  ],
  "automobile-renault-group": [
   "alpine",
@@ -882,7 +938,9 @@
   "vehicule",
   "constructeur",
   "voiture electrique",
-  "berline"
+  "berline",
+  "spring",
+  "sandero"
  ],
  "automobile-stellantis": [
   "2008",
@@ -901,7 +959,8 @@
   "vehicule",
   "constructeur",
   "voiture electrique",
-  "electrique"
+  "electrique",
+  "corsa"
  ],
  "automobile-volkswagen-group": [
   "audi",
@@ -920,7 +979,9 @@
   "vehicule",
   "constructeur",
   "voiture electrique",
-  "citadine"
+  "citadine",
+  "octavia",
+  "ibiza"
  ],
  "automobile-bmw-group": [
   "berline",
@@ -937,7 +998,8 @@
   "vehicule",
   "constructeur",
   "voiture electrique",
-  "citadine"
+  "citadine",
+  "électriques"
  ],
  "automobile-mercedes-benz-group": [
   "amg",
@@ -1068,7 +1130,8 @@
   "vehicule",
   "constructeur",
   "voiture electrique",
-  "electrique"
+  "electrique",
+  "yaris yaris cross"
  ],
  "automobile-honda": [
   "civic",
@@ -1171,7 +1234,8 @@
   "enduro",
   "husqvarna",
   "ktm",
-  "moto"
+  "moto",
+  "duke"
  ],
  "motos-et-scooters-royal-enfield": [
   "classique",
@@ -1211,16 +1275,25 @@
   "ninebot",
   "scooter électrique",
   "segway",
-  "trottinette électrique"
+  "trottinette électrique",
+  "scooter",
+  "deux roues",
+  "électrique"
  ],
  "motos-et-scooters-niu": [
   "batterie",
   "niu",
-  "scooter électrique"
+  "scooter électrique",
+  "scooter",
+  "électrique",
+  "deux roues"
  ],
  "motos-et-scooters-yadea": [
   "scooter électrique",
-  "yadea"
+  "yadea",
+  "deux roues",
+  "scooter",
+  "électrique"
  ],
  "motos-et-scooters-brp": [
   "can-am",
@@ -1243,7 +1316,8 @@
   "pilot",
   "pneu",
   "pneu hiver",
-  "pneumatique"
+  "pneumatique",
+  "pneus"
  ],
  "pneumatiques-pirelli": [
   "p zero",
@@ -1290,7 +1364,8 @@
   "maxxis",
   "pneu",
   "pneumatique",
-  "vtc"
+  "vtc",
+  "pneus"
  ],
  "electromenager-bsh-groupe-bosch": [
   "aspirateur",
@@ -1302,7 +1377,9 @@
   "lave-vaisselle",
   "plaque induction",
   "réfrigérateur",
-  "siemens"
+  "siemens",
+  "électroménager",
+  "gros électroménager"
  ],
  "electromenager-miele": [
   "four",
@@ -1311,13 +1388,17 @@
   "lave-linge",
   "lave-vaisselle",
   "luxe",
-  "réfrigérateur"
+  "réfrigérateur",
+  "électroménager",
+  "gros électroménager"
  ],
  "electromenager-liebherr": [
   "cave à vin",
   "congélateur",
   "frigo",
-  "réfrigérateur"
+  "réfrigérateur",
+  "gros électroménager",
+  "électroménager"
  ],
  "electromenager-electrolux": [
   "aeg",
@@ -1326,7 +1407,9 @@
   "lave-linge",
   "lave-vaisselle",
   "réfrigérateur",
-  "zanussi"
+  "zanussi",
+  "électroménager",
+  "gros électroménager"
  ],
  "electromenager-smeg": [
   "cuisinière",
@@ -1335,14 +1418,18 @@
   "lave-vaisselle",
   "petit électroménager",
   "réfrigérateur",
-  "rétro"
+  "rétro",
+  "gros électroménager",
+  "électroménager"
  ],
  "electromenager-amica": [
   "cuisinière",
   "four",
   "lave-linge",
   "pas cher",
-  "réfrigérateur"
+  "réfrigérateur",
+  "gros électroménager",
+  "électroménager"
  ],
  "electromenager-lg-electronics": [
   "direct drive",
@@ -1350,7 +1437,9 @@
   "lave-vaisselle",
   "lg",
   "réfrigérateur",
-  "tv"
+  "tv",
+  "gros électroménager",
+  "électroménager"
  ],
  "electromenager-cafom": [
   "brandt",
@@ -1358,7 +1447,9 @@
   "four",
   "lave-linge",
   "lave-vaisselle",
-  "sauter"
+  "sauter",
+  "électroménager",
+  "gros électroménager"
  ],
  "electromenager-beko-europe-arcelik": [
   "beko",
@@ -1368,13 +1459,17 @@
   "lave-linge",
   "lave-vaisselle",
   "pas cher",
-  "réfrigérateur"
+  "réfrigérateur",
+  "électroménager",
+  "gros électroménager"
  ],
  "electromenager-haier": [
   "candy",
   "hoover",
   "lave-linge",
-  "réfrigérateur"
+  "réfrigérateur",
+  "gros électroménager",
+  "électroménager"
  ],
  "electromenager-hisense": [
   "gorenje",
@@ -1382,7 +1477,9 @@
   "lave-linge",
   "pas cher",
   "réfrigérateur",
-  "tv"
+  "tv",
+  "gros électroménager",
+  "électroménager"
  ],
  "electromenager-groupe-seb": [
   "aspirateur",
@@ -1397,7 +1494,8 @@
   "poêle",
   "robot cuisine",
   "rowenta",
-  "tefal"
+  "tefal",
+  "électroménager"
  ],
  "electromenager-de-longhi": [
   "broyeur",
@@ -1406,14 +1504,16 @@
   "kenwood",
   "machine à café",
   "petit électroménager",
-  "robot cuisine"
+  "robot cuisine",
+  "électroménager"
  ],
  "electromenager-panasonic": [
   "lave-linge",
   "micro-ondes",
   "panasonic",
   "rasoir",
-  "réfrigérateur"
+  "réfrigérateur",
+  "électroménager"
  ],
  "televiseurs-lg-electronics": [
   "4k",
@@ -1515,7 +1615,9 @@
   "montre connectée",
   "smartphone",
   "tablette",
-  "téléphone"
+  "téléphone",
+  "crystal uhd",
+  "flip"
  ],
  "informatique-et-telephonie-sony": [
   "smartphone",
@@ -1527,37 +1629,43 @@
   "ordinateur portable",
   "pas cher",
   "pc",
-  "predator"
+  "predator",
+  "ordinateur"
  ],
  "informatique-et-telephonie-msi": [
   "gaming",
   "msi",
   "ordinateur portable",
-  "pc gamer"
+  "pc gamer",
+  "ordinateur"
  ],
  "informatique-et-telephonie-gigabyte": [
   "aorus",
   "carte graphique",
   "gigabyte",
-  "pc gamer"
+  "pc gamer",
+  "ordinateur"
  ],
  "informatique-et-telephonie-lenovo": [
   "lenovo",
   "ordinateur portable",
   "pc",
   "thinkpad",
-  "yoga"
+  "yoga",
+  "ordinateur"
  ],
  "informatique-et-telephonie-lg-electronics": [
   "lg gram",
   "ordinateur portable",
-  "pc"
+  "pc",
+  "ordinateur"
  ],
  "informatique-et-telephonie-fujitsu-client-computing": [
   "fujitsu",
   "lifebook",
   "ordinateur portable",
-  "pc"
+  "pc",
+  "ordinateur"
  ],
  "informatique-et-telephonie-kobo": [
   "e-reader",
@@ -1768,19 +1876,22 @@
   "drive",
   "mail",
   "proton mail",
-  "suisse"
+  "suisse",
+  "bureautique"
  ],
  "logiciels-et-applications-tuta": [
   "allemagne",
   "chiffré",
   "mail",
-  "tuta"
+  "tuta",
+  "bureautique"
  ],
  "logiciels-et-applications-mailo": [
   "adolescents",
   "français",
   "mail",
-  "mailo"
+  "mailo",
+  "bureautique"
  ],
  "logiciels-et-applications-infomaniak": [
   "hébergement",
@@ -1792,7 +1903,8 @@
  "logiciels-et-applications-nextcloud": [
   "cloud",
   "fichiers",
-  "nextcloud"
+  "nextcloud",
+  "bureautique"
  ],
  "logiciels-et-applications-the-document-foundation": [
   "bureautique",
@@ -1851,21 +1963,25 @@
   "nescafé",
   "nespresso",
   "purina",
-  "smarties"
+  "smarties",
+  "capsules",
+  "kit kat"
  ],
  "alimentation-et-boissons-barilla": [
   "barilla",
   "penne",
   "pâtes",
   "sauce tomate",
-  "spaghetti"
+  "spaghetti",
+  "pâtes penne rigate"
  ],
  "alimentation-et-boissons-unilever": [
   "hellmann's",
   "knorr",
   "marmite",
   "mayonnaise",
-  "sauce"
+  "sauce",
+  "lipton thé"
  ],
  "alimentation-et-boissons-pernod-ricard": [
   "absolut",
@@ -1875,7 +1991,9 @@
   "pastis",
   "ricard",
   "vodka",
-  "whisky"
+  "whisky",
+  "boisson",
+  "boissons"
  ],
  "alimentation-et-boissons-lvmh-moet-hennessy": [
   "alcool",
@@ -1883,7 +2001,9 @@
   "cognac",
   "hennessy",
   "moët",
-  "veuve clicquot"
+  "veuve clicquot",
+  "boissons",
+  "boisson"
  ],
  "alimentation-et-boissons-haribo": [
   "bonbon",
@@ -1937,38 +2057,53 @@
   "johnnie walker",
   "smirnoff",
   "vodka",
-  "whisky"
+  "whisky",
+  "boissons",
+  "café",
+  "boisson"
  ],
  "alimentation-et-boissons-campari-group": [
   "alcool",
   "aperol",
   "apéritif",
   "campari",
-  "prosecco"
+  "prosecco",
+  "café",
+  "boissons",
+  "boisson"
  ],
  "alimentation-et-boissons-lavazza": [
   "café",
   "expresso",
   "grains",
-  "lavazza"
+  "lavazza",
+  "boissons",
+  "boisson"
  ],
  "alimentation-et-boissons-illy": [
   "café",
   "expresso",
   "illy",
-  "italien"
+  "italien",
+  "boissons",
+  "boisson"
  ],
  "alimentation-et-boissons-massimo-zanetti-beverage": [
   "café",
   "grains",
-  "segafredo"
+  "segafredo",
+  "boissons",
+  "boisson"
  ],
  "alimentation-et-boissons-roxane": [
   "bouteille",
   "cristaline",
   "eau",
   "eau minérale",
-  "source"
+  "source",
+  "café",
+  "boissons",
+  "boisson"
  ],
  "alimentation-et-boissons-suntory": [
   "boisson",
@@ -1976,18 +2111,26 @@
   "orangina",
   "ribena",
   "schweppes",
-  "soda"
+  "soda",
+  "boissons",
+  "café"
  ],
  "alimentation-et-boissons-asahi-group": [
   "alcool",
   "asahi",
   "bière",
-  "peroni"
+  "peroni",
+  "boisson",
+  "boissons",
+  "café"
  ],
  "alimentation-et-boissons-kirin": [
   "alcool",
   "bière",
-  "kirin"
+  "kirin",
+  "café",
+  "boisson",
+  "boissons"
  ],
  "alimentation-et-boissons-keurig-dr-pepper-jde-peet-s": [
   "café",
@@ -1996,12 +2139,17 @@
   "douwe egberts",
   "jacobs",
   "kenco",
-  "l'or"
+  "l'or",
+  "boissons",
+  "boisson"
  ],
  "alimentation-et-boissons-red-bull": [
   "boisson énergisante",
   "energy drink",
-  "red bull"
+  "red bull",
+  "boissons",
+  "boisson",
+  "café"
  ],
  "alimentation-boissons-danone": [
   "actimel",
@@ -2021,7 +2169,8 @@
   "galbani",
   "lait",
   "parmalat",
-  "président"
+  "président",
+  "camembert"
  ],
  "alimentation-boissons-avril": [
   "assaisonnement",
@@ -2059,7 +2208,8 @@
   "jus",
   "minute maid",
   "soda",
-  "sprite"
+  "sprite",
+  "boissons"
  ],
  "alimentation-boissons-pepsico": [
   "7up",
@@ -2069,7 +2219,8 @@
   "lay's",
   "pepsi",
   "soda",
-  "tropicana"
+  "tropicana",
+  "boissons"
  ],
  "hygiene-sante-sanofi": [
   "doliprane",
@@ -2077,56 +2228,66 @@
   "médicament",
   "pharmacie",
   "sanofi",
-  "vaccin"
+  "vaccin",
+  "maalox",
+  "santé"
  ],
  "hygiene-sante-upsa": [
   "dafalgan",
   "doliprane",
   "euphytose",
   "médicament",
-  "ups a"
+  "ups a",
+  "santé"
  ],
  "hygiene-beaute-et-sante-servier": [
   "cardiaque",
   "médicament",
   "pharmacie",
-  "servier"
+  "servier",
+  "santé"
  ],
  "hygiene-beaute-et-sante-boiron": [
   "boiron",
   "homéopathie",
   "médicament",
-  "oscillococcinum"
+  "oscillococcinum",
+  "santé"
  ],
  "hygiene-beaute-et-sante-bayer": [
   "aspirine",
   "bayer",
   "médicament",
-  "pharmacie"
+  "pharmacie",
+  "santé"
  ],
  "hygiene-beaute-et-sante-novartis": [
   "médicament",
   "novartis",
-  "pharmacie"
+  "pharmacie",
+  "santé"
  ],
  "hygiene-beaute-et-sante-roche": [
   "médicament",
   "oncologie",
   "pharmacie",
-  "roche"
+  "roche",
+  "santé"
  ],
  "hygiene-beaute-et-sante-novo-nordisk": [
   "diabète",
   "insuline",
   "médicament",
   "novo nordisk",
-  "ozempic"
+  "ozempic",
+  "santé"
  ],
  "hygiene-beaute-et-sante-gsk": [
   "gsk",
   "médicament",
   "pharmacie",
-  "vaccin"
+  "vaccin",
+  "santé"
  ],
  "hygiene-beaute-et-sante-haleon": [
   "dentifrice",
@@ -2134,12 +2295,14 @@
   "haleon",
   "parapharmacie",
   "sensodyne",
-  "voltarène"
+  "voltarène",
+  "santé"
  ],
  "hygiene-beaute-et-sante-takeda": [
   "médicament",
   "pharmacie",
-  "takeda"
+  "takeda",
+  "santé"
  ],
  "hygiene-sante-colgate-palmolive": [
   "ajax",
@@ -2148,7 +2311,10 @@
   "dentifrice",
   "elmex",
   "palmolive",
-  "savon"
+  "savon",
+  "hygiène",
+  "soins",
+  "santé"
  ],
  "hygiene-sante-procter-gamble": [
   "always",
@@ -2163,7 +2329,8 @@
   "procter",
   "protection intime",
   "rasoir",
-  "shampoing"
+  "shampoing",
+  "santé"
  ],
  "hygiene-beaute-et-sante-l-oreal": [
   "coloration",
@@ -2175,7 +2342,8 @@
   "shampoing",
   "soin visage",
   "solaire",
-  "vichy"
+  "vichy",
+  "shampoing elsève"
  ],
  "hygiene-beaute-et-sante-pierre-fabre": [
   "avène",
@@ -2183,7 +2351,8 @@
   "ducray",
   "klorane",
   "shampoing",
-  "soin cheveux"
+  "soin cheveux",
+  "soins dermatologiques"
  ],
  "hygiene-beaute-et-sante-clarins": [
   "clarins",
@@ -2265,32 +2434,37 @@
   "courses",
   "intermarché",
   "netto",
-  "supermarché"
+  "supermarché",
+  "distribution"
  ],
  "distribution-et-paiement-cooperative-u": [
   "courses",
   "hyper u",
   "super u",
-  "supermarché"
+  "supermarché",
+  "distribution"
  ],
  "distribution-et-paiement-auchan": [
   "auchan",
   "courses",
   "drive",
   "hypermarché",
-  "supermarché"
+  "supermarché",
+  "distribution"
  ],
  "distribution-et-paiement-schwarz-gruppe": [
   "courses",
   "hard discount",
   "lidl",
-  "pas cher"
+  "pas cher",
+  "distribution"
  ],
  "distribution-et-paiement-aldi": [
   "aldi",
   "courses",
   "hard discount",
-  "pas cher"
+  "pas cher",
+  "distribution"
  ],
  "distribution-et-paiement-boulanger": [
   "boulanger",
@@ -2348,7 +2522,9 @@
   "courses",
   "drive",
   "hypermarché",
-  "supermarché"
+  "supermarché",
+  "panier courses",
+  "distribution"
  ],
  "distribution-paiement-leclerc": [
   "carburant",
@@ -2356,14 +2532,16 @@
   "drive",
   "e.leclerc",
   "prix bas",
-  "supermarché"
+  "supermarché",
+  "distribution"
  ],
  "distribution-paiement-casino": [
   "casino",
   "courses",
   "franprix",
   "monoprix",
-  "supermarché"
+  "supermarché",
+  "distribution"
  ],
  "distribution-et-paiement-amazon": [
   "amazon",
@@ -2376,7 +2554,8 @@
   "bancaire",
   "mobile",
   "paiement",
-  "wero"
+  "wero",
+  "magasin"
  ],
  "distribution-et-paiement-cartes-bancaires-cb": [
   "carte bancaire",
@@ -2388,7 +2567,8 @@
   "bouygues",
   "box internet",
   "forfait mobile",
-  "téléphonie"
+  "téléphonie",
+  "opérateur"
  ],
  "telecoms-numerique-et-energie-iliad": [
   "5g",
@@ -2396,14 +2576,16 @@
   "forfait mobile",
   "free",
   "free mobile",
-  "pas cher"
+  "pas cher",
+  "opérateur"
  ],
  "telecoms-numerique-et-energie-altice-france": [
   "box internet",
   "fibre",
   "red",
   "sfr",
-  "téléphonie"
+  "téléphonie",
+  "opérateur"
  ],
  "telecoms-numerique-energie-orange": [
   "box internet",
@@ -2411,14 +2593,16 @@
   "forfait mobile",
   "livebox",
   "orange",
-  "téléphonie"
+  "téléphonie",
+  "opérateur"
  ],
  "telecoms-numerique-energie-sfr": [
   "box internet",
   "fibre",
   "prixtel",
   "red",
-  "sfr"
+  "sfr",
+  "opérateur"
  ],
  "telecoms-numerique-energie-totalenergies": [
   "carburant",
@@ -2444,7 +2628,9 @@
   "coopérative",
   "enercoop",
   "verte",
-  "électricité"
+  "électricité",
+  "fournisseur",
+  "renouvelable"
  ],
  "telecoms-numerique-et-energie-edf": [
   "edf",
@@ -2489,7 +2675,8 @@
   "compte",
   "crédit agricole",
   "lcl",
-  "épargne"
+  "épargne",
+  "compte courant"
  ],
  "banque-assurance-et-epargne-societe-generale": [
   "banque",
@@ -2545,13 +2732,15 @@
   "assurance",
   "auto",
   "habitation",
-  "macif"
+  "macif",
+  "mutuelle"
  ],
  "banque-assurance-et-epargne-matmut": [
   "assurance",
   "auto",
   "habitation",
-  "matmut"
+  "matmut",
+  "mutuelle"
  ],
  "banque-assurance-et-epargne-covea": [
   "assurance",
@@ -2651,14 +2840,16 @@
   "low cost",
   "pas cher",
   "ryanair",
-  "vol"
+  "vol",
+  "compagnie aérienne"
  ],
  "transport-et-mobilite-easyjet": [
   "avion",
   "easyjet",
   "low cost",
   "pas cher",
-  "vol"
+  "vol",
+  "compagnie aérienne"
  ],
  "transport-et-mobilite-eurostar": [
   "eurostar",
@@ -2680,14 +2871,16 @@
   "cannondale",
   "gazelle",
   "vtc",
-  "vélo"
+  "vélo",
+  "mobilité"
  ],
  "transport-et-mobilite-cube-bikes": [
   "cube",
   "vtc",
   "vtt",
   "vélo",
-  "électrique"
+  "électrique",
+  "mobilité"
  ],
  "transport-et-mobilite-canyon": [
   "canyon",
@@ -2695,43 +2888,50 @@
   "route",
   "vtt",
   "vélo",
-  "électrique"
+  "électrique",
+  "mobilité"
  ],
  "transport-et-mobilite-riese-muller": [
   "cargo",
   "longtail",
   "riese müller",
-  "vélo électrique"
+  "vélo électrique",
+  "mobilité"
  ],
  "transport-et-mobilite-brompton": [
   "brompton",
   "urbain",
   "ville",
-  "vélo pliant"
+  "vélo pliant",
+  "mobilité"
  ],
  "transport-et-mobilite-orbea": [
   "orbea",
   "route",
   "vtt",
-  "vélo"
+  "vélo",
+  "mobilité"
  ],
  "transport-et-mobilite-moustache-bikes": [
   "moustache",
   "urbain",
-  "vélo électrique"
+  "vélo électrique",
+  "mobilité"
  ],
  "transport-et-mobilite-giant": [
   "giant",
   "liv",
   "route",
   "vtt",
-  "vélo"
+  "vélo",
+  "mobilité"
  ],
  "transport-et-mobilite-merida": [
   "merida",
   "route",
   "vtt",
-  "vélo"
+  "vélo",
+  "mobilité"
  ],
  "transport-et-mobilite-shimano": [
   "dérailleur",
@@ -2739,17 +2939,21 @@
   "route",
   "shimano",
   "vtt",
-  "vélo"
+  "vélo",
+  "mobilité"
  ],
  "transport-et-mobilite-voi": [
   "trottinette électrique",
   "ville",
-  "voi"
+  "voi",
+  "trottinette"
  ],
  "transport-et-mobilite-dott": [
   "dott",
   "trottinette électrique",
-  "ville"
+  "ville",
+  "vélo",
+  "trottinette"
  ],
  "hotellerie-et-hebergement-accor": [
   "accor",
@@ -2797,13 +3001,16 @@
   "kayak",
   "priceline",
   "réservation hôtel",
-  "voyage"
+  "voyage",
+  "hébergement",
+  "réservation"
  ],
  "hotellerie-et-hebergement-trivago": [
   "comparateur",
   "hôtel",
   "réservation",
-  "trivago"
+  "trivago",
+  "hébergement"
  ],
  "medias-streaming-et-culture-arte": [
   "arte",
@@ -2848,14 +3055,16 @@
   "musique",
   "podcast",
   "spotify",
-  "streaming"
+  "streaming",
+  "livre"
  ],
  "medias-streaming-culture-radiofrance": [
   "france culture",
   "france inter",
   "franceinfo",
   "podcast",
-  "radio"
+  "radio",
+  "livre"
  ],
  "medias-streaming-culture-francetelevisions": [
   "france 2",
@@ -2872,7 +3081,8 @@
   "automobile",
   "vehicule",
   "constructeur",
-  "voiture electrique"
+  "voiture electrique",
+  "carrera"
  ],
  "automobile-ferrari": [
   "ferrari",
@@ -2881,7 +3091,8 @@
   "automobile",
   "vehicule",
   "constructeur",
-  "voiture electrique"
+  "voiture electrique",
+  "roma"
  ],
  "automobile-lamborghini": [
   "audi",
@@ -2944,10 +3155,14 @@
   "voiture electrique"
  ],
  "motos-sherco": [
-  "sherco"
+  "sherco",
+  "factory",
+  "trial",
+  "enduro"
  ],
  "motos-scorpa": [
-  "scorpa"
+  "scorpa",
+  "trial"
  ],
  "motos-beta": [
   "beta"
@@ -2956,10 +3171,14 @@
   "rieju"
  ],
  "motos-cake": [
-  "cake"
+  "cake",
+  "kalk",
+  "scooter",
+  "électrique"
  ],
  "motos-zero": [
-  "zero"
+  "zero",
+  "électrique"
  ],
  "motos-cfmoto": [
   "cfmoto",
@@ -2967,39 +3186,51 @@
   "zontes"
  ],
  "pneumatiques-bridgestone": [
-  "bridgestone"
+  "bridgestone",
+  "pneu",
+  "pneus"
  ],
  "pneumatiques-goodyear": [
   "dunlop",
-  "goodyear"
+  "goodyear",
+  "pneus",
+  "pneu"
  ],
  "pneumatiques-falken": [
   "falken"
  ],
  "pneumatiques-giti": [
   "giti",
-  "linglong"
+  "linglong",
+  "pneus",
+  "pneu"
  ],
  "electromenager-whirlpool": [
   "kitchenaid",
   "maytag",
-  "whirlpool"
+  "whirlpool",
+  "lave linge",
+  "électroménager"
  ],
  "electromenager-samsung": [
   "samsung"
  ],
  "electromenager-mitsubishi-electric": [
-  "mitsubishi electric"
+  "mitsubishi electric",
+  "électroménager"
  ],
  "electromenager-daikin": [
-  "daikin"
+  "daikin",
+  "perfera climatisation"
  ],
  "electromenager-sharp": [
   "sharp"
  ],
  "electromenager-midea": [
   "midea",
-  "toshiba (licence)"
+  "toshiba (licence)",
+  "électroménager",
+  "climatiseur"
  ],
  "electromenager-vestel": [
   "grundig (licence)",
@@ -3007,7 +3238,8 @@
  ],
  "televiseurs-bang-olufsen": [
   "bang & olufsen",
-  "beoplay"
+  "beoplay",
+  "beovision eclipse"
  ],
  "televiseurs-metz": [
   "metz",
@@ -3020,30 +3252,37 @@
  "informatique-hp": [
   "hp",
   "hp enterprise",
-  "omen"
+  "omen",
+  "spectre",
+  "imprimante"
  ],
  "informatique-asus": [
   "asus",
-  "rog"
+  "rog",
+  "zephyrus"
  ],
  "informatique-huawei": [
   "honor",
-  "huawei"
+  "huawei",
+  "smartphone"
  ],
  "informatique-xiaomi": [
   "poco",
   "redmi",
-  "xiaomi"
+  "xiaomi",
+  "smartphone"
  ],
  "informatique-hmd-nokia": [
-  "nokia"
+  "nokia",
+  "smartphone"
  ],
  "informatique-logitech": [
   "logitech",
   "logitech g"
  ],
  "informatique-bose": [
-  "bose"
+  "bose",
+  "quietcomfort ultra"
  ],
  "informatique-microsoft": [
   "microsoft",
@@ -3056,10 +3295,12 @@
  "logiciels-dassault": [
   "catia",
   "dassault systèmes",
-  "solidworks"
+  "solidworks",
+  "logiciel"
  ],
  "logiciels-ovhcloud": [
-  "ovhcloud"
+  "ovhcloud",
+  "cloud"
  ],
  "logiciels-capgemini": [
   "capgemini"
@@ -3070,14 +3311,17 @@
   "photoshop"
  ],
  "logiciels-salesforce": [
-  "salesforce"
+  "salesforce",
+  "cloud"
  ],
  "logiciels-oracle": [
-  "oracle"
+  "oracle",
+  "cloud"
  ],
  "logiciels-ibm": [
   "ibm",
-  "red hat"
+  "red hat",
+  "cloud"
  ],
  "alimentation-mondelez": [
   "belvita",
@@ -3085,51 +3329,72 @@
   "lu",
   "milka",
   "mondelez",
-  "oreo"
+  "oreo",
+  "noir",
+  "alpenmilch",
+  "pépito"
  ],
  "alimentation-kelloggs": [
   "kellogg's",
   "pringles",
-  "special k"
+  "special k",
+  "céréales"
  ],
  "alimentation-general-mills": [
   "cheerios",
   "general mills",
-  "häagen-dazs"
+  "häagen-dazs",
+  "céréales"
  ],
  "alimentation-kraftheinz": [
   "heinz",
-  "kraft"
+  "kraft",
+  "ketchup",
+  "sauce"
  ],
  "alimentation-heineken": [
   "amstel",
   "heineken",
-  "kronenbourg"
+  "kronenbourg",
+  "lager",
+  "bière"
  ],
  "alimentation-carlsberg": [
   "carlsberg",
   "kronenbourg",
-  "tuborg"
+  "tuborg",
+  "pilsner"
  ],
  "alimentation-ab-inbev": [
   "ab inbev",
   "budweiser",
   "leffe",
-  "stella artois"
+  "stella artois",
+  "blonde",
+  "bière"
  ],
  "alimentation-lindt": [
   "lindt",
-  "sprüngli"
+  "sprüngli",
+  "excellence noir",
+  "lindor boules"
  ],
  "alimentation-ritter-sport": [
-  "ritter sport"
+  "ritter sport",
+  "chocolat lait entier",
+  "chocolat",
+  "lait"
  ],
  "alimentation-findus": [
   "findus",
-  "iglo"
+  "iglo",
+  "poisson pané",
+  "epinards hachés",
+  "surgelé"
  ],
  "alimentation-florette": [
-  "florette"
+  "florette",
+  "salade iceberg sachet"
  ],
  "alimentation-herta": [
   "herta"
@@ -3138,31 +3403,38 @@
   "band-aid",
   "j&j",
   "listerine",
-  "neutrogena"
+  "neutrogena",
+  "soins",
+  "santé"
  ],
  "beaute-puig": [
   "carolina herrera",
   "dries van noten",
   "jean paul gaultier",
   "paco rabanne",
-  "puig"
+  "puig",
+  "phantom",
+  "parfum"
  ],
  "beaute-estee-lauder": [
   "clinique",
   "estée lauder",
   "la mer",
-  "mac"
+  "mac",
+  "advanced night repair"
  ],
  "beaute-coty": [
   "burberry beauty",
   "coty",
   "gucci beauty",
-  "kylie"
+  "kylie",
+  "parfum"
  ],
  "fashion-armani": [
   "armani",
   "ea7",
-  "emporio armani"
+  "emporio armani",
+  "shirt"
  ],
  "fashion-versace": [
   "versace",
@@ -3175,7 +3447,8 @@
   "valentino"
  ],
  "fashion-burberry": [
-  "burberry"
+  "burberry",
+  "trench kensington"
  ],
  "fashion-lvmh-mode": [
   "celine",
@@ -3196,28 +3469,42 @@
   "kipling",
   "the north face",
   "timberland",
-  "vans"
+  "vans",
+  "doudoune nuptse",
+  "doudoune"
  ],
  "fashion-patagonia": [
-  "patagonia"
+  "patagonia",
+  "better sweater"
  ],
  "fashion-columbia": [
   "columbia"
  ],
  "fashion-ecco": [
-  "ecco"
+  "ecco",
+  "soft",
+  "cuir",
+  "chaussure"
  ],
  "fashion-birkenstock": [
-  "birkenstock"
+  "birkenstock",
+  "arizona",
+  "sandales"
  ],
  "fashion-veja": [
-  "veja"
+  "veja",
+  "écologique",
+  "baskets"
  ],
  "fashion-sezane": [
-  "sézane"
+  "sézane",
+  "responsable"
  ],
  "fashion-aigle": [
-  "aigle"
+  "aigle",
+  "bottes parcours",
+  "bottes",
+  "botte"
  ],
  "fashion-lecoq-sportif": [
   "le coq sportif"
@@ -3246,31 +3533,45 @@
   "converse"
  ],
  "fashion-timberland": [
-  "timberland"
+  "timberland",
+  "botte",
+  "bottes"
  ],
  "fashion-ugg": [
-  "ugg"
+  "ugg",
+  "botte",
+  "bottes"
  ],
  "fashion-crocs": [
-  "crocs"
+  "crocs",
+  "classic clog"
  ],
  "fashion-merrell": [
-  "merrell"
+  "merrell",
+  "moab",
+  "chaussure"
  ],
  "voyage-samsonite": [
   "american tourister",
   "samsonite",
-  "tumi"
+  "tumi",
+  "cure spinner",
+  "valise"
  ],
  "voyage-eastpak": [
-  "eastpak"
+  "eastpak",
+  "sac dos"
  ],
  "voyage-herschel": [
-  "herschel"
+  "herschel",
+  "little america",
+  "bagage"
  ],
  "distribution-fnac-darty": [
   "darty",
-  "fnac"
+  "fnac",
+  "gros électroménager",
+  "distribution"
  ],
  "distribution-mobivia": [
   "feu vert",
@@ -3281,17 +3582,20 @@
   "gifi"
  ],
  "distribution-ad": [
-  "ad"
+  "ad",
+  "hard discount"
  ],
  "distribution-mr-bricolage": [
   "catabois",
-  "mr bricolage"
+  "mr bricolage",
+  "magasin"
  ],
  "distribution-stokomani": [
   "stokomani"
  ],
  "distribution-bm": [
-  "b&m"
+  "b&m",
+  "hard discount"
  ],
  "distribution-tkmaxx": [
   "tk maxx"
@@ -3300,14 +3604,17 @@
   "shein"
  ],
  "distribution-temu": [
-  "temu"
+  "temu",
+  "marketplace"
  ],
  "distribution-rakuten": [
   "rakuten",
-  "rakuten france"
+  "rakuten france",
+  "marketplace"
  ],
  "distribution-manomano": [
-  "manomano"
+  "manomano",
+  "marketplace"
  ],
  "telecoms-auchan-telecom": [
   "auchan telecom"
@@ -3319,7 +3626,9 @@
   "la poste telecom"
  ],
  "energie-eon": [
-  "e.on"
+  "e.on",
+  "fournisseur",
+  "électricité"
  ],
  "energie-enel": [
   "enel"
@@ -3372,23 +3681,30 @@
   "trenitalia"
  ],
  "transport-specialized": [
-  "specialized"
+  "specialized",
+  "vélo"
  ],
  "transport-trek": [
   "bontrager",
-  "trek"
+  "trek",
+  "vélo"
  ],
  "transport-scott": [
-  "scott"
+  "scott",
+  "vélo"
  ],
  "transport-bmc": [
-  "bmc"
+  "bmc",
+  "vélo"
  ],
  "transport-bianchi": [
-  "bianchi"
+  "bianchi",
+  "vélo"
  ],
  "transport-look": [
-  "look"
+  "look",
+  "huez",
+  "vélo"
  ],
  "hotellerie-marriott": [
   "courtyard",
@@ -3430,29 +3746,37 @@
   "barbie",
   "fisher-price",
   "hot wheels",
-  "mattel"
+  "mattel",
+  "fashionistas",
+  "jouet"
  ],
  "jouets-hasbro": [
   "hasbro",
   "monopoly",
   "nerf",
   "play-doh",
-  "transformers"
+  "transformers",
+  "elite",
+  "jouet"
  ],
  "jouets-pokemon-company": [
   "pokémon"
  ],
  "jouets-vtech": [
-  "vtech"
+  "vtech",
+  "jouet"
  ],
  "jouets-bruder": [
-  "bruder"
+  "bruder",
+  "remorque benne",
+  "jouet"
  ],
  "jouets-clementoni": [
   "clementoni"
  ],
  "maison-le-creuset": [
-  "le creuset"
+  "le creuset",
+  "cocotte ovale"
  ],
  "maison-cristel": [
   "cristel"
@@ -3464,53 +3788,69 @@
   "bialetti"
  ],
  "maison-lagostina": [
-  "lagostina"
+  "lagostina",
+  "ustensile",
+  "cuisine"
  ],
  "maison-peugeot-saveurs": [
   "peugeot",
   "peugeot saveurs"
  ],
  "maison-maisons-du-monde": [
-  "maisons du monde"
+  "maisons du monde",
+  "mobilier",
+  "décoration"
  ],
  "maison-conforama": [
-  "conforama"
+  "conforama",
+  "mobilier"
  ],
  "maison-but": [
   "but"
  ],
  "maison-alinea": [
-  "alinéa"
+  "alinéa",
+  "décoration"
  ],
  "maison-roche-bobois": [
-  "roche bobois"
+  "roche bobois",
+  "mobilier"
  ],
  "objets-garmin": [
-  "garmin"
+  "garmin",
+  "montre"
  ],
  "objets-polar": [
-  "polar"
+  "polar",
+  "vantage",
+  "montre"
  ],
  "objets-suunto": [
-  "suunto"
+  "suunto",
+  "montre"
  ],
  "montres-tag-heuer": [
-  "tag heuer"
+  "tag heuer",
+  "carrera"
  ],
  "optique-atol": [
-  "atol"
+  "atol",
+  "optique",
+  "opticien"
  ],
  "medias-dailymotion": [
   "dailymotion"
  ],
  "medias-qobuz": [
-  "qobuz"
+  "qobuz",
+  "streaming"
  ],
  "medias-youtube-google": [
   "youtube"
  ],
  "medias-twitch-amazon": [
-  "twitch"
+  "twitch",
+  "streaming"
  ],
  "medias-prime-video": [
   "prime video"
@@ -3548,7 +3888,8 @@
   "shein",
   "t-shirt",
   "tendance",
-  "vêtement"
+  "vêtement",
+  "fashion"
  ],
  "telecoms-numerique-et-energie-ovhcloud": [
   "cloud",
@@ -3557,7 +3898,8 @@
   "hébergeur",
   "nom de domaine",
   "serveur",
-  "souverain"
+  "souverain",
+  "fournisseur"
  ],
  "banque-assurance-et-epargne-bpce": [
   "banque",
@@ -3594,7 +3936,10 @@
   "gaspillage",
   "invendu",
   "panier surprise",
-  "zéro déchet"
+  "zéro déchet",
+  "livraison",
+  "livraison repas",
+  "repas"
  ],
  "automobile-mitsubishi": [
   "mitsubishi",
@@ -3612,7 +3957,8 @@
   "automobile",
   "vehicule",
   "constructeur",
-  "voiture electrique"
+  "voiture electrique",
+  "électrique"
  ],
  "automobile-lucid": [
   "lucid air",
@@ -3632,7 +3978,8 @@
   "automobile",
   "vehicule",
   "constructeur",
-  "voiture electrique"
+  "voiture electrique",
+  "électrique"
  ],
  "automobile-chery": [
   "chery",
@@ -3667,7 +4014,9 @@
   "vredestein"
  ],
  "pneumatiques-mrf": [
-  "mrf"
+  "mrf",
+  "pneus",
+  "pneu"
  ],
  "electromenager-teka": [
   "balay",
@@ -3679,10 +4028,13 @@
   "fagor"
  ],
  "electromenager-fujitsu": [
-  "fujitsu"
+  "fujitsu",
+  "clim"
  ],
  "electromenager-hitachi": [
-  "hitachi"
+  "hitachi",
+  "clim",
+  "électroménager"
  ],
  "televiseurs-skyworth": [
   "skyworth"
@@ -3707,13 +4059,15 @@
   "vivo"
  ],
  "audio-sonos": [
-  "sonos"
+  "sonos",
+  "enceinte"
  ],
  "audio-naim": [
   "naim"
  ],
  "audio-dynaudio": [
-  "dynaudio"
+  "dynaudio",
+  "enceinte"
  ],
  "photo-leica": [
   "leica"
@@ -3724,14 +4078,16 @@
  ],
  "imprimante-ricoh": [
   "kyocera",
-  "ricoh"
+  "ricoh",
+  "imprimante"
  ],
  "imprimante-xerox": [
   "xerox"
  ],
  "logiciels-atos": [
   "atos",
-  "eviden"
+  "eviden",
+  "cloud"
  ],
  "logiciels-sopra": [
   "sopra steria"
@@ -3778,7 +4134,8 @@
   "valio"
  ],
  "alimentation-fazer": [
-  "fazer"
+  "fazer",
+  "chocolat"
  ],
  "alimentation-cloetta": [
   "cloetta",
@@ -3803,16 +4160,20 @@
   "vimto"
  ],
  "cafe-starbucks": [
-  "starbucks"
+  "starbucks",
+  "café"
  ],
  "cafe-melitta": [
-  "melitta"
+  "melitta",
+  "café"
  ],
  "cafe-dallmayr": [
-  "dallmayr"
+  "dallmayr",
+  "café"
  ],
  "cafe-tchibo": [
-  "tchibo"
+  "tchibo",
+  "café"
  ],
  "pharma-ipsen": [
   "ipsen"
@@ -3836,10 +4197,12 @@
   "guerlain"
  ],
  "beaute-diptyque": [
-  "diptyque"
+  "diptyque",
+  "parfum"
  ],
  "beaute-byredo": [
-  "byredo"
+  "byredo",
+  "parfum"
  ],
  "beaute-aveda": [
   "aveda"
@@ -3856,22 +4219,27 @@
   "wrangler"
  ],
  "fashion-brooks": [
-  "brooks"
+  "brooks",
+  "chaussure"
  ],
  "fashion-saucony": [
-  "saucony"
+  "saucony",
+  "chaussure"
  ],
  "fashion-keen": [
-  "keen"
+  "keen",
+  "sandales"
  ],
  "fashion-teva": [
-  "teva"
+  "teva",
+  "sandales"
  ],
  "fashion-triumph-lingerie": [
   "triumph"
  ],
  "fashion-dim": [
-  "dim"
+  "dim",
+  "vêtement"
  ],
  "fashion-aubade": [
   "aubade"
@@ -3889,43 +4257,55 @@
   "basil"
  ],
  "camping-msr": [
-  "msr"
+  "msr",
+  "tente"
  ],
  "camping-bigagnes": [
-  "big agnes"
+  "big agnes",
+  "tente"
  ],
  "camping-vango": [
-  "vango"
+  "vango",
+  "tente"
  ],
  "distribution-cdiscount": [
-  "cdiscount"
+  "cdiscount",
+  "marketplace"
  ],
  "distribution-priceminister": [
   "priceminister"
  ],
  "paiement-klarna": [
-  "klarna"
+  "klarna",
+  "paiement"
  ],
  "paiement-visa": [
-  "visa"
+  "visa",
+  "paiement"
  ],
  "paiement-mastercard": [
-  "mastercard"
+  "mastercard",
+  "paiement"
  ],
  "paiement-paypal": [
-  "paypal"
+  "paypal",
+  "paiement"
  ],
  "telecoms-ericsson": [
   "ericsson"
  ],
  "energie-alpiq": [
-  "alpiq"
+  "alpiq",
+  "fournisseur"
  ],
  "energie-planete-oui": [
-  "planète oui"
+  "planète oui",
+  "fournisseur",
+  "renouvelable"
  ],
  "energie-mint": [
-  "mint énergie"
+  "mint énergie",
+  "fournisseur"
  ],
  "banque-santander": [
   "santander"
@@ -3980,13 +4360,16 @@
   "hurtigruten"
  ],
  "velo-pinarello": [
-  "pinarello"
+  "pinarello",
+  "vélo"
  ],
  "velo-colnago": [
-  "colnago"
+  "colnago",
+  "vélo"
  ],
  "velo-cervelo": [
-  "cervelo"
+  "cervelo",
+  "vélo"
  ],
  "velo-kalkhoff": [
   "kalkhoff"
@@ -4027,13 +4410,16 @@
   "gameloft"
  ],
  "jouets-haba": [
-  "haba"
+  "haba",
+  "jouet"
  ],
  "jouets-janod": [
-  "janod"
+  "janod",
+  "jouet"
  ],
  "jouets-vilac": [
-  "vilac"
+  "vilac",
+  "jouet"
  ],
  "jouets-sophie": [
   "sophie la girafe"
@@ -4049,22 +4435,27 @@
   "nilfisk"
  ],
  "cuisine-alessi": [
-  "alessi"
+  "alessi",
+  "ustensile"
  ],
  "cuisine-guzzini": [
-  "guzzini"
+  "guzzini",
+  "vaisselle"
  ],
  "couteau-sabatier": [
   "sabatier"
  ],
  "petit-elec-magimix": [
-  "magimix"
+  "magimix",
+  "cuisine"
  ],
  "deco-fly": [
-  "fly"
+  "fly",
+  "décoration"
  ],
  "deco-habitat": [
-  "habitat"
+  "habitat",
+  "mobilier"
  ],
  "montres-jaeger": [
   "jaeger-lecoultre"
@@ -4097,10 +4488,13 @@
   "hamilton"
  ],
  "montres-daniel-wellington": [
-  "daniel wellington"
+  "daniel wellington",
+  "montre"
  ],
  "optique-afflelou": [
-  "afflelou"
+  "afflelou",
+  "opticien",
+  "optique"
  ],
  "medias-salto": [
   "salto"
@@ -4109,7 +4503,8 @@
   "molotov"
  ],
  "medias-adn": [
-  "adn"
+  "adn",
+  "streaming"
  ],
  "medias-mubi": [
   "mubi"
@@ -4135,7 +4530,8 @@
   "automobile",
   "vehicule",
   "constructeur",
-  "voiture electrique"
+  "voiture electrique",
+  "électrique"
  ],
  "automobile-skoda": [
   "škoda",
@@ -4144,7 +4540,8 @@
   "automobile",
   "vehicule",
   "constructeur",
-  "voiture electrique"
+  "voiture electrique",
+  "octavia"
  ],
  "automobile-seat": [
   "seat",
@@ -4166,7 +4563,9 @@
   "voiture electrique"
  ],
  "motos-gasgas": [
-  "gasgas"
+  "gasgas",
+  "trial",
+  "enduro"
  ],
  "motos-derbi": [
   "derbi"
@@ -4183,22 +4582,27 @@
   "ceat"
  ],
  "electromenager-grundig": [
-  "grundig"
+  "grundig",
+  "réfrigérateur"
  ],
  "electromenager-toshiba": [
-  "toshiba"
+  "toshiba",
+  "électroménager"
  ],
  "televiseurs-blaupunkt": [
   "blaupunkt"
  ],
  "informatique-honor": [
-  "honor"
+  "honor",
+  "smartphone"
  ],
  "informatique-realme": [
   "realme"
  ],
  "audio-jbl-harman": [
-  "jbl"
+  "jbl",
+  "flip",
+  "enceinte"
  ],
  "audio-steelseries": [
   "steelseries"
@@ -4232,7 +4636,9 @@
   "franprix"
  ],
  "alimentation-picard": [
-  "picard"
+  "picard",
+  "lasagnes",
+  "surgelé"
  ],
  "alimentation-nicolas": [
   "nicolas"
@@ -4250,13 +4656,16 @@
   "innocent"
  ],
  "boissons-oasis": [
-  "oasis"
+  "oasis",
+  "tropical"
  ],
  "cafe-costacoffee": [
-  "costa"
+  "costa",
+  "café"
  ],
  "cafe-nerpresso": [
-  "nespresso"
+  "nespresso",
+  "vertuo"
  ],
  "pharma-recordati": [
   "recordati"
@@ -4268,22 +4677,29 @@
   "grünenthal"
  ],
  "beaute-lancome": [
-  "lancôme"
+  "lancôme",
+  "teint idole",
+  "maquillage"
  ],
  "beaute-ysl-beaute": [
   "yves saint laurent beauté"
  ],
  "beaute-dior-beaute": [
-  "dior"
+  "dior",
+  "parfum",
+  "maquillage"
  ],
  "beaute-labo": [
-  "le labo"
+  "le labo",
+  "parfum"
  ],
  "fashion-mcqueen": [
   "alexander mcqueen"
  ],
  "fashion-stella": [
-  "stella mccartney"
+  "stella mccartney",
+  "falabella",
+  "responsable"
  ],
  "fashion-balenciaga": [
   "balenciaga"
@@ -4298,7 +4714,8 @@
   "dries van noten"
  ],
  "fashion-sunspel": [
-  "sunspel"
+  "sunspel",
+  "shirt coton"
  ],
  "fashion-arket": [
   "& other stories",
@@ -4311,19 +4728,24 @@
   "dockers"
  ],
  "fashion-sorel": [
-  "sorel"
+  "sorel",
+  "bottes",
+  "botte"
  ],
  "lingerie-simone-perele": [
   "simone pérèle"
  ],
  "voyage-delvaux": [
-  "delvaux"
+  "delvaux",
+  "brillant"
  ],
  "voyage-goyard": [
   "goyard"
  ],
  "voyage-louis-vuitton-voyage": [
-  "louis vuitton"
+  "louis vuitton",
+  "voyage",
+  "valise"
  ],
  "voyage-fauchon": [
   "fauchon"
@@ -4332,10 +4754,12 @@
   "therm-a-rest"
  ],
  "camping-outwell": [
-  "outwell"
+  "outwell",
+  "tente"
  ],
  "distribution-netto": [
-  "netto"
+  "netto",
+  "hard discount"
  ],
  "distribution-u-express": [
   "u express"
@@ -4344,7 +4768,8 @@
   "showroomprivé"
  ],
  "ecommerce-vente-unique": [
-  "vente-unique"
+  "vente-unique",
+  "ligne"
  ],
  "telecoms-sosh": [
   "sosh"
@@ -4375,10 +4800,12 @@
   "lcl"
  ],
  "assurance-maaf": [
-  "maaf"
+  "maaf",
+  "mutuelle"
  ],
  "assurance-gmf": [
-  "gmf"
+  "gmf",
+  "mutuelle"
  ],
  "assurance-mma": [
   "mma"
@@ -4402,19 +4829,24 @@
   "british airways"
  ],
  "velo-cannondale": [
-  "cannondale"
+  "cannondale",
+  "vélo"
  ],
  "hotellerie-centerparcs": [
-  "center parcs"
+  "center parcs",
+  "domaine trois forêts"
  ],
  "hotellerie-sunparks": [
   "sunparks"
  ],
  "hotellerie-odalys": [
-  "odalys"
+  "odalys",
+  "résidence"
  ],
  "jouets-fisher": [
-  "fisher-price"
+  "fisher-price",
+  "imaginext",
+  "jouet"
  ],
  "jeux-505": [
   "505 games"
@@ -4423,7 +4855,8 @@
   "astragon"
  ],
  "maison-rosenthal": [
-  "rosenthal"
+  "rosenthal",
+  "assiette"
  ],
  "maison-herend": [
   "herend"
@@ -4442,13 +4875,17 @@
   "aeg"
  ],
  "jardin-gardena": [
-  "gardena"
+  "gardena",
+  "tuyau classique",
+  "jardin"
  ],
  "jardin-wolf": [
-  "wolf"
+  "wolf",
+  "jardin"
  ],
  "montres-omega": [
-  "omega"
+  "omega",
+  "speedmaster"
  ],
  "montres-longines": [
   "longines"
@@ -4464,7 +4901,9 @@
   "frédérique constant"
  ],
  "optique-optical-center": [
-  "optical center"
+  "optical center",
+  "opticien",
+  "optique"
  ],
  "medias-france-bleu": [
   "france bleu"
@@ -4511,7 +4950,8 @@
   "tigar"
  ],
  "electromenager-siemens": [
-  "siemens"
+  "siemens",
+  "lave linge"
  ],
  "electromenager-neff": [
   "neff"
@@ -4531,7 +4971,8 @@
   "thermor"
  ],
  "chauffage-noirot": [
-  "noirot"
+  "noirot",
+  "radiateur inertie"
  ],
  "chauffage-acova": [
   "acova"
@@ -4543,29 +4984,37 @@
   "telefunken"
  ],
  "pc-framework": [
-  "framework"
+  "framework",
+  "portable"
  ],
  "audio-focal": [
   "focal",
-  "naim"
+  "naim",
+  "aria",
+  "enceinte"
  ],
  "audio-cabasse": [
-  "cabasse"
+  "cabasse",
+  "enceinte"
  ],
  "audio-triangle": [
-  "triangle"
+  "triangle",
+  "enceinte"
  ],
  "audio-kef": [
-  "kef"
+  "kef",
+  "enceinte"
  ],
  "audio-bluesound": [
   "bluesound"
  ],
  "reseau-netgear": [
-  "netgear"
+  "netgear",
+  "routeur"
  ],
  "reseau-linksys": [
-  "linksys"
+  "linksys",
+  "routeur"
  ],
  "nas-synology": [
   "synology"
@@ -4583,7 +5032,8 @@
   "cherry"
  ],
  "clavier-lamy": [
-  "lamy"
+  "lamy",
+  "safari stylo plume"
  ],
  "stylo-parker": [
   "parker",
@@ -4599,7 +5049,8 @@
   "coros"
  ],
  "liseuse-tolino": [
-  "tolino"
+  "tolino",
+  "liseuse"
  ],
  "logiciels-proxmox": [
   "proxmox"
@@ -4642,18 +5093,21 @@
   "yoplait"
  ],
  "beurre-elle-vire": [
-  "elle & vire"
+  "elle & vire",
+  "beurre demi sel"
  ],
  "fromage-philadelphia": [
   "leerdammer",
   "philadelphia",
   "saint môret",
-  "tartare"
+  "tartare",
+  "fromage"
  ],
  "choco-leonidas": [
   "guylian",
   "leonidas",
-  "neuhaus"
+  "neuhaus",
+  "pralinés"
  ],
  "choco-laderach": [
   "frey",
@@ -4666,13 +5120,15 @@
  "glace-magnum": [
   "carte d'or",
   "cornetto",
-  "magnum"
+  "magnum",
+  "classic"
  ],
  "cereales-weetabix": [
   "alpen",
   "jordans",
   "quaker",
-  "weetabix"
+  "weetabix",
+  "céréales"
  ],
  "snacks-brets": [
   "bret's"
@@ -4683,11 +5139,14 @@
  ],
  "surgeles-thiriet": [
   "thiriet",
-  "toupnot"
+  "toupnot",
+  "tarte pommes",
+  "surgelé"
  ],
  "boulangerie-paul": [
   "kayser",
-  "paul"
+  "paul",
+  "baguette tradition"
  ],
  "boulangerie-pasquier": [
   "brioche pasquier",
@@ -4717,14 +5176,19 @@
   "octapharma"
  ],
  "rasage-bic": [
-  "bic"
+  "bic",
+  "flex"
  ],
  "beaute-sisley": [
   "carita",
-  "sisley"
+  "sisley",
+  "crème veloutée",
+  "crème",
+  "soin visage"
  ],
  "beaute-la-prairie": [
-  "la prairie"
+  "la prairie",
+  "crème"
  ],
  "beaute-kerastase": [
   "biotherm",
@@ -4734,7 +5198,8 @@
   "redken"
  ],
  "fashion-barbour": [
-  "barbour"
+  "barbour",
+  "bedale wax"
  ],
  "fashion-belstaff": [
   "belstaff"
@@ -4751,7 +5216,8 @@
   "étoile"
  ],
  "fashion-jacquemus": [
-  "jacquemus"
+  "jacquemus",
+  "chiquito"
  ],
  "fashion-alaia": [
   "alaïa",
@@ -4766,7 +5232,8 @@
  "siege-maxicosi": [
   "bébé confort",
   "dorel",
-  "maxi-cosi"
+  "maxi-cosi",
+  "pearl"
  ],
  "maroquinerie-lancel": [
   "lancel",
@@ -4786,7 +5253,8 @@
   "euromaster",
   "point s",
   "speedy",
-  "vulco"
+  "vulco",
+  "pneu"
  ],
  "gaz-antargaz": [
   "antargaz",
@@ -4797,11 +5265,13 @@
   "hsbc france"
  ],
  "bourse-etoro": [
-  "etoro"
+  "etoro",
+  "trading"
  ],
  "croisiere-costa": [
   "costa",
-  "cunard"
+  "cunard",
+  "croisière méditerranée"
  ],
  "croisiere-princess": [
   "celebrity",
@@ -4842,10 +5312,12 @@
   "russell hobbs"
  ],
  "deco-centrakor": [
-  "centrakor"
+  "centrakor",
+  "décoration"
  ],
  "montres-piaget": [
-  "piaget"
+  "piaget",
+  "montre"
  ],
  "bijoux-tiffany": [
   "tiffany"
@@ -4857,7 +5329,8 @@
  "optique-marcolin": [
   "marcolin",
   "maui jim",
-  "persol (el)"
+  "persol (el)",
+  "lunettes"
  ],
  "social-tiktok": [
   "tiktok"
@@ -4907,7 +5380,8 @@
  ],
  "pizza-dominos": [
   "domino's",
-  "pizza hut"
+  "pizza hut",
+  "livraison"
  ],
  "auto-alpine": [
   "alpine",
@@ -4925,7 +5399,8 @@
   "automobile",
   "vehicule",
   "constructeur",
-  "voiture electrique"
+  "voiture electrique",
+  "sandero"
  ],
  "auto-zeekr": [
   "zeekr",
@@ -4949,7 +5424,8 @@
   "general tire"
  ],
  "pneus-bfg": [
-  "bfgoodrich"
+  "bfgoodrich",
+  "all terrain"
  ],
  "pneus-debica": [
   "debica",
@@ -4979,10 +5455,12 @@
   "sodiaal"
  ],
  "fromage-leerdammer": [
-  "leerdammer"
+  "leerdammer",
+  "pâtes"
  ],
  "choco-cailler": [
-  "cailler"
+  "cailler",
+  "lait"
  ],
  "jus-joker": [
   "joker",
@@ -5022,16 +5500,19 @@
   "dammann"
  ],
  "the-kusmi": [
-  "kusmi"
+  "kusmi",
+  "anastasia"
  ],
  "the-palais": [
   "le palais des thés"
  ],
  "cafe-malongo": [
-  "malongo"
+  "malongo",
+  "café"
  ],
  "beaute-aesop": [
-  "aesop"
+  "aesop",
+  "cosmétique"
  ],
  "beaute-grown": [
   "grown alchemist"
@@ -5043,7 +5524,8 @@
   "tata harper"
  ],
  "beaute-tilbury": [
-  "charlotte tilbury"
+  "charlotte tilbury",
+  "pillow talk"
  ],
  "beaute-huda": [
   "huda beauty"
@@ -5058,7 +5540,8 @@
   "frédéric malle"
  ],
  "beaute-rare": [
-  "rare beauty"
+  "rare beauty",
+  "maquillage"
  ],
  "beaute-fenty": [
   "fenty"
@@ -5073,7 +5556,8 @@
   "krka"
  ],
  "pharma-teva": [
-  "teva"
+  "teva",
+  "génériques"
  ],
  "pharma-eg": [
   "eg"
@@ -5092,7 +5576,8 @@
  ],
  "camping-trigano": [
   "cabanon",
-  "trigano"
+  "trigano",
+  "tente"
  ],
  "outdoor-icebreaker": [
   "icebreaker"
@@ -5104,11 +5589,13 @@
   "leatherman"
  ],
  "lampe-frontale-blackdiamond": [
-  "black diamond"
+  "black diamond",
+  "équipement"
  ],
  "ecommerce-veepee": [
   "veepee",
-  "vente-privee.com"
+  "vente-privee.com",
+  "ligne"
  ],
  "ecommerce-laredoute": [
   "la redoute"
@@ -5142,7 +5629,8 @@
   "tiji"
  ],
  "streaming-britbox": [
-  "britbox"
+  "britbox",
+  "streaming"
  ],
  "streaming-nowtv": [
   "now"
@@ -5154,7 +5642,8 @@
   "crédit coopératif"
  ],
  "banque-nef": [
-  "la nef"
+  "la nef",
+  "compte"
  ],
  "assurance-luko": [
   "luko"
@@ -5166,17 +5655,20 @@
   "kraken"
  ],
  "hosting-hetzner": [
-  "hetzner"
+  "hetzner",
+  "serveur dédié"
  ],
  "hosting-ionos": [
   "1&1",
   "ionos"
  ],
  "energie-ekwateur": [
-  "ekwateur"
+  "ekwateur",
+  "fournisseur"
  ],
  "jouets-mb": [
-  "mb"
+  "mb",
+  "jeu tarot"
  ],
  "jouets-sentospheres": [
   "sentosphère"
@@ -5185,7 +5677,8 @@
   "cunard"
  ],
  "resto-leon": [
-  "léon"
+  "léon",
+  "moules frites"
  ],
  "resto-pataterie": [
   "la pataterie"
@@ -5398,7 +5891,8 @@
   "cloud",
   "stockage",
   "fichiers",
-  "usa"
+  "usa",
+  "bureautique"
  ],
  "logiciels-et-applications-kingsoft": [
   "wps office",
@@ -5413,7 +5907,8 @@
   "smartphone",
   "os",
   "android degooglise",
-  "france"
+  "france",
+  "système exploitation"
  ],
  "logiciels-et-applications-jolla": [
   "jolla",
@@ -5421,28 +5916,32 @@
   "sailfish os",
   "os",
   "finlande",
-  "smartphone"
+  "smartphone",
+  "système exploitation"
  ],
  "logiciels-et-applications-canonical": [
   "canonical",
   "ubuntu",
   "linux",
   "os",
-  "distribution"
+  "distribution",
+  "système exploitation"
  ],
  "logiciels-et-applications-suse": [
   "suse",
   "opensuse",
   "linux",
   "os",
-  "allemagne"
+  "allemagne",
+  "système exploitation"
  ],
  "logiciels-et-applications-grapheneos": [
   "grapheneos",
   "android",
   "securise",
   "os",
-  "smartphone"
+  "smartphone",
+  "système exploitation"
  ],
  "logiciels-et-applications-google": [
   "google",
@@ -5450,7 +5949,8 @@
   "chrome",
   "play store",
   "usa",
-  "recherche"
+  "recherche",
+  "système exploitation"
  ],
  "logiciels-et-applications-passbolt": [
   "passbolt",
@@ -5521,7 +6021,8 @@
   "billet",
   "voyage",
   "app",
-  "europeen"
+  "europeen",
+  "application"
  ],
  "logiciels-et-applications-omio": [
   "omio",
@@ -5529,14 +6030,16 @@
   "train",
   "voyage",
   "billet",
-  "app"
+  "app",
+  "application"
  ],
  "logiciels-et-applications-bolt": [
   "bolt",
   "vtc",
   "taxi",
   "app",
-  "estonie"
+  "estonie",
+  "application"
  ],
  "logiciels-et-applications-edreams-odigeo": [
   "edreams",
@@ -5545,7 +6048,8 @@
   "voyage",
   "vol",
   "hotel",
-  "app"
+  "app",
+  "application"
  ],
  "logiciels-et-applications-booking-holdings": [
   "booking.com",
@@ -5553,14 +6057,16 @@
   "reservation",
   "hotel",
   "vol",
-  "usa"
+  "usa",
+  "application"
  ],
  "logiciels-et-applications-airbnb": [
   "airbnb",
   "logement",
   "location",
   "voyage",
-  "usa"
+  "usa",
+  "application"
  ],
  "logiciels-et-applications-uber": [
   "uber",
@@ -5568,7 +6074,8 @@
   "taxi",
   "livraison",
   "usa",
-  "app"
+  "app",
+  "application"
  ],
  "alimentation-et-boissons-remy-cointreau": [
   "remy martin",
@@ -5576,7 +6083,9 @@
   "remy cointreau",
   "cognac",
   "liqueur",
-  "spiritueux"
+  "spiritueux",
+  "boisson",
+  "boissons"
  ],
  "alimentation-et-boissons-cemoi": [
   "cemois",
@@ -5634,14 +6143,20 @@
   "whisky",
   "bourbon",
   "usa",
-  "bacardi"
+  "bacardi",
+  "boisson",
+  "boissons",
+  "café"
  ],
  "alimentation-et-boissons-monster-beverage": [
   "monster",
   "energy drink",
   "boisson energisante",
   "usa",
-  "canette"
+  "canette",
+  "boissons",
+  "boisson",
+  "café"
  ],
  "alimentation-boissons-mondelez": [
   "mondelez",
@@ -5685,7 +6200,8 @@
   "parfum",
   "soie",
   "luxe",
-  "france"
+  "france",
+  "sac birkin"
  ],
  "hygiene-beaute-et-sante-amorepacific": [
   "amorepacific",
@@ -5731,7 +6247,8 @@
   "coree du sud",
   "vetement",
   "ski",
-  "outdoor"
+  "outdoor",
+  "sac dos"
  ],
  "voyage-et-plein-air-amer-sports": [
   "amer sports",
@@ -5741,14 +6258,16 @@
   "wilson",
   "ski",
   "velo",
-  "running"
+  "running",
+  "sac dos"
  ],
  "voyage-et-plein-air-anta-sports": [
   "anta",
   "jack wolfskin",
   "chine",
   "sport",
-  "equipementier"
+  "equipementier",
+  "sac dos"
  ],
  "voyage-et-plein-air-asics": [
   "asics",
@@ -5756,14 +6275,16 @@
   "running",
   "trail",
   "chaussure",
-  "sport"
+  "sport",
+  "randonnée"
  ],
  "voyage-et-plein-air-foxconn": [
   "foxconn",
   "belkin",
   "taiwan",
   "electronique",
-  "accessoire"
+  "accessoire",
+  "voyage"
  ],
  "voyage-plein-air-booking": [
   "booking",
@@ -5799,7 +6320,8 @@
   "plum",
   "energie",
   "fournisseur",
-  "royaume-uni"
+  "royaume-uni",
+  "renouvelable"
  ],
  "banque-assurance-et-epargne-saxo-bank": [
   "saxo",
@@ -5997,7 +6519,8 @@
   "bus",
   "train",
   "allemagne",
-  "transport"
+  "transport",
+  "mobilité"
  ],
  "hotellerie-et-hebergement-barriere": [
   "barriere",
@@ -6012,40 +6535,46 @@
   "cities skylines",
   "editeur jeux video",
   "strategie",
-  "suede"
+  "suede",
+  "console"
  ],
  "jouets-et-jeux-video-remedy": [
   "remedy",
   "alan wake",
   "control",
   "finlande",
-  "editeur jeux video"
+  "editeur jeux video",
+  "console"
  ],
  "jouets-et-jeux-video-embracer-group": [
   "embracer",
   "editeur jeux video",
   "holding",
-  "suede"
+  "suede",
+  "console"
  ],
  "jouets-et-jeux-video-entertainment": [
   "focus entertainment",
   "dotemu",
   "editeur jeux video",
-  "france"
+  "france",
+  "console"
  ],
  "jouets-et-jeux-video-larian-studios": [
   "larian",
   "baldurs gate 3",
   "divinity",
   "editeur jeux video",
-  "belgique"
+  "belgique",
+  "console"
  ],
  "jouets-et-jeux-video-nexon": [
   "nexon",
   "maplestory",
   "coree du sud",
   "editeur jeux video",
-  "mmorpg"
+  "mmorpg",
+  "console"
  ],
  "jouets-et-jeux-video-ncsoft": [
   "ncsoft",
@@ -6053,7 +6582,8 @@
   "guild wars",
   "coree du sud",
   "editeur jeux video",
-  "mmorpg"
+  "mmorpg",
+  "console"
  ],
  "jouets-et-jeux-video-tencent": [
   "tencent",
@@ -6061,7 +6591,8 @@
   "supercell",
   "sumo digital",
   "chine",
-  "editeur jeux video"
+  "editeur jeux video",
+  "console"
  ],
  "jouets-et-jeux-video-mihoyo-hoyoverse": [
   "mihoyo",
@@ -6069,24 +6600,29 @@
   "genshin impact",
   "chine",
   "editeur jeux video",
-  "gacha"
+  "gacha",
+  "console"
  ],
  "jouets-et-jeux-video-netease": [
   "netease",
   "chine",
-  "editeur jeux video"
+  "editeur jeux video",
+  "console"
  ],
  "montres-bijoux-optique-et-objets-connectes-charmant": [
   "charmant",
   "montre",
-  "japon"
+  "japon",
+  "optique"
  ],
  "montres-bijoux-optique-et-objets-connectes-suunto": [
   "suunto",
   "montre sport",
   "gps",
   "finlande",
-  "randonnee"
+  "randonnee",
+  "montre",
+  "objet connecté"
  ],
  "montres-bijoux-optique-richemont": [
   "richemont",
@@ -6114,7 +6650,8 @@
   "kugou",
   "musique",
   "chine",
-  "streaming"
+  "streaming",
+  "livre"
  ],
  "social-x": [
   "x",
@@ -6171,7 +6708,9 @@
  "restauration-et-livraison-de-repas-doordash": [
   "doordash",
   "livraison de repas",
-  "usa"
+  "usa",
+  "repas",
+  "livraison"
  ],
  "restauration-livraison-paul": [
   "paul",
@@ -6197,7 +6736,8 @@
   "starbucks",
   "cafe",
   "usa",
-  "coffee shop"
+  "coffee shop",
+  "caffè latte"
  ],
  "restauration-livraison-yum": [
   "yum",
@@ -6230,33 +6770,44 @@
   "livraison",
   "repas",
   "royaume-uni",
-  "app"
+  "app",
+  "livraison repas"
  ],
  "pneumatiques-cooper-tire": [
   "cooper tire",
   "pneu",
   "pneumatique",
   "usa",
-  "goodyear"
+  "goodyear",
+  "evolution tour",
+  "discoverer",
+  "pneus"
  ],
  "pneumatiques-sailun": [
   "sailun",
   "goodride",
   "pneu",
   "pneumatique",
-  "chine"
+  "chine",
+  "solmax",
+  "atrezzo",
+  "pneus"
  ],
  "pneumatiques-federal": [
   "federal",
   "pneu",
   "pneumatique",
-  "taiwan"
+  "taiwan",
+  "couragia",
+  "formoza",
+  "pneus"
  ],
  "pneumatiques-nankang": [
   "nankang",
   "pneu",
   "pneumatique",
-  "taiwan"
+  "taiwan",
+  "pneus"
  ],
  "televiseurs-vestel": [
   "vestel",
@@ -6286,7 +6837,8 @@
   "tv",
   "lenovo",
   "allemagne",
-  "pc"
+  "pc",
+  "akoya"
  ],
  "hygiene-sante-pierre-fabre": [
   "pierre fabre",
@@ -6295,7 +6847,10 @@
   "klorane",
   "laboratoire",
   "dermocosmetique",
-  "france"
+  "france",
+  "shampoing kélual",
+  "shampoing quinine",
+  "santé"
  ],
  "hygiene-sante-expanscience-mustela": [
   "expanscience",
@@ -6303,14 +6858,20 @@
   "bebe",
   "soin",
   "maternite",
-  "france"
+  "france",
+  "crème lavante stelatopia",
+  "huile massage",
+  "santé"
  ],
  "hygiene-sante-weleda": [
   "weleda",
   "suisse",
   "soin",
   "naturel",
-  "bebe"
+  "bebe",
+  "skin food",
+  "santé",
+  "médicament"
  ],
  "medias-streaming-culture-deezer": [
   "deezer",
@@ -6318,21 +6879,27 @@
   "streaming",
   "hifi",
   "france",
-  "app"
+  "app",
+  "abonnement hifi",
+  "abonnement",
+  "livre"
  ],
  "medias-streaming-culture-podcast-addict": [
   "podcast addict",
   "podcast",
   "app",
   "france",
-  "audio"
+  "audio",
+  "livre"
  ],
  "medias-streaming-culture-sybel": [
   "sybel",
   "podcast",
   "francais",
   "app",
-  "audio"
+  "audio",
+  "abonnement",
+  "livre"
  ],
  "restauration-et-livraison-de-repas-la-mie-caline": [
   "la mie caline",
@@ -6340,7 +6907,9 @@
   "sandwich",
   "boulangerie",
   "baguette",
-  "france"
+  "france",
+  "viennoiseries",
+  "sandwich baguette"
  ],
  "restauration-et-livraison-de-repas-mezzo-di-pasta": [
   "mezzo di pasta",
@@ -6348,27 +6917,31 @@
   "pasta",
   "italien",
   "france",
-  "restaurant"
+  "restaurant",
+  "bol pâtes fraîches sauce"
  ],
  "restauration-et-livraison-de-repas-speed-rabbit-pizza": [
   "speed rabbit pizza",
   "pizza",
   "restauration rapide",
-  "france"
+  "france",
+  "mesure"
  ],
  "restauration-et-livraison-de-repas-uber-eats": [
   "uber eats",
   "livraison",
   "repas",
   "usa",
-  "app"
+  "app",
+  "livraison repas"
  ],
  "restauration-et-livraison-de-repas-just-eat-takeaway": [
   "just eat",
   "livraison",
   "repas",
   "pays-bas",
-  "app"
+  "app",
+  "livraison repas"
  ],
  "distribution-paiement-colruyt": [
   "colruyt",
@@ -6377,7 +6950,11 @@
   "supermarche",
   "belgique",
   "hard discount",
-  "alimentation"
+  "alimentation",
+  "courses magasin",
+  "distribution",
+  "magasin",
+  "courses"
  ],
  "distribution-paiement-ahold-delhaize": [
   "albert heijn",
@@ -6386,7 +6963,9 @@
   "supermarche",
   "pays-bas",
   "belgique",
-  "alimentation"
+  "alimentation",
+  "courses",
+  "distribution"
  ],
  "distribution-paiement-kingfisher": [
   "kingfisher",
@@ -6395,7 +6974,8 @@
   "bricolage",
   "amenagement",
   "jardinage",
-  "maison"
+  "maison",
+  "magasin"
  ],
  "distribution-paiement-asos": [
   "asos",
@@ -6404,7 +6984,8 @@
   "e-commerce",
   "en ligne",
   "royaume-uni",
-  "livraison"
+  "livraison",
+  "commande vêtements ligne"
  ],
  "distribution-paiement-boozt": [
   "boozt",
@@ -6422,7 +7003,8 @@
   "chine",
   "en ligne",
   "livraison",
-  "pas cher"
+  "pas cher",
+  "achat marketplace"
  ],
  "distribution-paiement-payplug": [
   "payplug",
@@ -6431,7 +7013,9 @@
   "tpe",
   "pme",
   "bpce",
-  "france"
+  "france",
+  "paiement ligne lien paiement",
+  "paiement"
  ],
  "distribution-paiement-worldline": [
   "worldline",
@@ -6439,7 +7023,8 @@
   "terminal",
   "tpe",
   "france",
-  "e-commerce"
+  "e-commerce",
+  "terminal paiement"
  ],
  "distribution-paiement-qonto": [
   "qonto",
@@ -6448,7 +7033,8 @@
   "independant",
   "pme",
   "france",
-  "carte bancaire"
+  "carte bancaire",
+  "paiement"
  ],
  "distribution-paiement-adyen": [
   "adyen",
@@ -6456,7 +7042,8 @@
   "plateforme",
   "pays-bas",
   "entreprise",
-  "cb"
+  "cb",
+  "paiement"
  ],
  "distribution-paiement-mollie": [
   "mollie",
@@ -6464,7 +7051,9 @@
   "pme",
   "pays-bas",
   "ideal",
-  "cb"
+  "cb",
+  "paiement ligne ideal",
+  "paiement"
  ],
  "distribution-paiement-stripe": [
   "stripe",
@@ -6472,14 +7061,16 @@
   "usa",
   "entreprise",
   "api",
-  "abonnement"
+  "abonnement",
+  "paiement"
  ],
  "distribution-paiement-samsung-pay": [
   "samsung pay",
   "paiement mobile",
   "sans contact",
   "coree du sud",
-  "smartphone"
+  "smartphone",
+  "paiement"
  ],
  "hotellerie-et-hebergement-motel-one": [
   "motel one",
@@ -6488,7 +7079,8 @@
   "allemagne",
   "design",
   "pas cher",
-  "centre-ville"
+  "centre-ville",
+  "chambre"
  ],
  "hotellerie-et-hebergement-25hours-accor": [
   "25hours",
@@ -6506,7 +7098,8 @@
   "hotel pas cher",
   "allemagne",
   "dortoir",
-  "backpacker"
+  "backpacker",
+  "auberge"
  ],
  "hotellerie-et-hebergement-falkensteiner": [
   "falkensteiner",
@@ -6515,7 +7108,8 @@
   "alpes",
   "spa",
   "famille",
-  "vacances"
+  "vacances",
+  "résidence"
  ],
  "hotellerie-et-hebergement-nh-hotel-group": [
   "nh hotels",
@@ -6533,7 +7127,9 @@
   "rural",
   "france",
   "vacances",
-  "label"
+  "label",
+  "gîte labellisé épis",
+  "réservation"
  ],
  "hotellerie-et-hebergement-belvilla": [
   "belvilla",
@@ -6542,7 +7138,9 @@
   "villa",
   "camping",
   "pays-bas",
-  "reservation"
+  "reservation",
+  "location chalet villa",
+  "hébergement"
  ],
  "motos-et-scooters-italjet": [
   "italjet",
@@ -6560,7 +7158,8 @@
   "50cc",
   "125",
   "italie",
-  "fifty"
+  "fifty",
+  "scooter fifty"
  ],
  "motos-et-scooters-fantic-motor": [
   "fantic",
@@ -6570,7 +7169,8 @@
   "velo electrique",
   "italie",
   "enduro",
-  "scrambler"
+  "scrambler",
+  "électrique"
  ],
  "motos-et-scooters-silence": [
   "silence",
@@ -6578,7 +7178,8 @@
   "electrique",
   "espagne",
   "s04",
-  "batterie amovible"
+  "batterie amovible",
+  "scooter"
  ],
  "motos-et-scooters-askoll": [
   "askoll",
@@ -6586,7 +7187,9 @@
   "velo electrique",
   "italie",
   "eb1",
-  "eb5"
+  "eb5",
+  "scooter",
+  "électrique"
  ],
  "motos-et-scooters-mash": [
   "mash",
@@ -6613,7 +7216,8 @@
   "5g",
   "forfait",
   "royaume-uni",
-  "europe"
+  "europe",
+  "opérateur"
  ],
  "telecoms-numerique-et-energie-telefonica": [
   "telefonica",
@@ -6623,7 +7227,8 @@
   "espagne",
   "4g",
   "5g",
-  "forfait"
+  "forfait",
+  "opérateur"
  ],
  "telecoms-numerique-et-energie-deutsche-telekom": [
   "deutsche telekom",
@@ -6633,7 +7238,8 @@
   "allemagne",
   "4g",
   "5g",
-  "forfait"
+  "forfait",
+  "opérateur"
  ],
  "telecoms-numerique-et-energie-tim": [
   "tim",
@@ -6642,7 +7248,8 @@
   "italie",
   "4g",
   "5g",
-  "forfait"
+  "forfait",
+  "opérateur"
  ],
  "telecoms-numerique-et-energie-infomaniak": [
   "infomaniak",
@@ -6659,7 +7266,9 @@
   "serveur",
   "hebergement",
   "suisse",
-  "vps"
+  "vps",
+  "serveur cloud vps",
+  "fournisseur"
  ],
  "telecoms-numerique-et-energie-netcup": [
   "netcup",
@@ -6668,7 +7277,8 @@
   "serveur",
   "vps",
   "allemagne",
-  "pas cher"
+  "pas cher",
+  "hébergement web"
  ],
  "telecoms-numerique-et-energie-ilek": [
   "ilek",
@@ -6677,7 +7287,10 @@
   "forfait mobile",
   "france",
   "eolien",
-  "solaire"
+  "solaire",
+  "électricité renouvelable",
+  "opérateur",
+  "fournisseur"
  ],
  "telecoms-numerique-et-energie-plenitude-eni": [
   "plenitude",
@@ -6686,7 +7299,9 @@
   "gaz",
   "carburant",
   "italie",
-  "europe"
+  "europe",
+  "électricité gaz",
+  "renouvelable"
  ],
  "voyage-et-plein-air-hartmann": [
   "hartmann",
@@ -6695,7 +7310,8 @@
   "maroquinerie",
   "allemagne",
   "polycarbonate",
-  "trolley"
+  "trolley",
+  "valise cabine polycarbonate radius"
  ],
  "voyage-et-plein-air-klattermusen": [
   "klattermusen",
@@ -6704,7 +7320,9 @@
   "outdoor",
   "suede",
   "durable",
-  "doudoune"
+  "doudoune",
+  "sac dos skalman",
+  "équipement"
  ],
  "voyage-et-plein-air-bergans": [
   "bergans",
@@ -6713,7 +7331,8 @@
   "vetement montagne",
   "norvege",
   "outdoor",
-  "expedition"
+  "expedition",
+  "sac dos expédition"
  ],
  "voyage-et-plein-air-lowa": [
   "lowa",
@@ -6722,7 +7341,9 @@
   "allemagne",
   "renegade",
   "zephyr",
-  "trekking"
+  "trekking",
+  "chaussures randonnée renegade gtx",
+  "randonnée"
  ],
  "voyage-et-plein-air-robens": [
   "robens",
@@ -6730,7 +7351,8 @@
   "sac de couchage",
   "camping",
   "royaume-uni",
-  "randonnee"
+  "randonnee",
+  "tente camping"
  ],
  "voyage-et-plein-air-polar": [
   "polar",
@@ -6740,7 +7362,9 @@
   "finlande",
   "vantage",
   "grit",
-  "capteur cardiaque"
+  "capteur cardiaque",
+  "montre gps multisport vantage",
+  "voyage"
  ],
  "voyage-et-plein-air-sea-to-summit": [
   "sea to summit",
@@ -6749,7 +7373,9 @@
   "rechaud",
   "camping",
   "australie",
-  "ultraleger"
+  "ultraleger",
+  "tente ultra légère",
+  "équipement"
  ],
  "jouets-et-jeux-video-nacon": [
   "nacon",
@@ -6759,7 +7385,10 @@
   "manette",
   "casque gaming",
   "france",
-  "accessoire console"
+  "accessoire console",
+  "manette gaming revolution",
+  "gaming",
+  "console"
  ],
  "jouets-et-jeux-video-microids": [
   "microids",
@@ -6767,7 +7396,9 @@
   "xiii",
   "editeur jeux video",
   "aventure",
-  "france"
+  "france",
+  "jeu syberia",
+  "console"
  ],
  "jouets-et-jeux-video-kylotonn": [
   "kylotonn",
@@ -6775,7 +7406,8 @@
   "jeu de course",
   "arcade",
   "studio francais",
-  "nacon"
+  "nacon",
+  "console"
  ],
  "jouets-et-jeux-video-cd-projekt": [
   "cd projekt",
@@ -6784,14 +7416,18 @@
   "gog",
   "editeur jeux video",
   "pologne",
-  "rpg"
+  "rpg",
+  "witcher wild hunt",
+  "cyberpunk",
+  "console"
  ],
  "jouets-et-jeux-video-11bit-studios": [
   "11 bit studios",
   "frostpunk",
   "this war of mine",
   "studio polonais",
-  "jeu de gestion"
+  "jeu de gestion",
+  "console"
  ],
  "jouets-et-jeux-video-team17": [
   "team17",
@@ -6799,14 +7435,16 @@
   "the escapists",
   "worms",
   "editeur britannique",
-  "jeu independant"
+  "jeu independant",
+  "console"
  ],
  "jouets-et-jeux-video-raw-fury": [
   "raw fury",
   "kingdom",
   "descenders",
   "editeur suedois",
-  "jeu independant"
+  "jeu independant",
+  "console"
  ],
  "jouets-et-jeux-video-valve-steam": [
   "valve",
@@ -6815,7 +7453,9 @@
   "plateforme jeux",
   "usa",
   "pc",
-  "distribution numerique"
+  "distribution numerique",
+  "console portable",
+  "console"
  ],
  "jouets-et-jeux-video-grimms": [
   "grimms",
@@ -6824,7 +7464,8 @@
   "billes",
   "allemagne",
   "ecologique",
-  "bebe"
+  "bebe",
+  "jouet"
  ],
  "alimentation-et-boissons-giovanni-rana": [
   "giovanni rana",
@@ -6833,7 +7474,9 @@
   "ravioli",
   "tortellini",
   "italie",
-  "frais"
+  "frais",
+  "raviolis frais",
+  "pâtes"
  ],
  "alimentation-et-boissons-krombacher": [
   "krombacher",
@@ -6841,7 +7484,10 @@
   "pils",
   "allemagne",
   "brasserie",
-  "pression"
+  "pression",
+  "bière pils",
+  "boissons",
+  "boisson"
  ],
  "alimentation-et-boissons-emmi": [
   "emmi",
@@ -6849,7 +7495,8 @@
   "emmental",
   "suisse",
   "lait",
-  "kaltbach"
+  "kaltbach",
+  "emmental aop"
  ],
  "alimentation-et-boissons-jacquet": [
   "jacquet",
@@ -6868,7 +7515,10 @@
   "parfume",
   "luxe",
   "france",
-  "infusion"
+  "infusion",
+  "boisson",
+  "boissons",
+  "café"
  ],
  "alimentation-et-boissons-poulain-mondelez": [
   "poulain",
@@ -6876,7 +7526,9 @@
   "chocolat au lait",
   "barre chocolat",
   "france",
-  "mondelez"
+  "mondelez",
+  "tablette chocolat lait",
+  "lait"
  ],
  "alimentation-et-boissons-yeo-valley": [
   "yeo valley",
@@ -6885,7 +7537,9 @@
   "beurre",
   "royaume-uni",
   "bio",
-  "fermier"
+  "fermier",
+  "lait",
+  "yaourt"
  ],
  "alimentation-et-boissons-rians": [
   "rians",
@@ -6894,7 +7548,8 @@
   "fromage",
   "charente",
   "france",
-  "chèvre"
+  "chèvre",
+  "fromage chèvre frais"
  ],
  "beaute-cosmetiques-naos-bioderma": [
   "bioderma",
@@ -6904,7 +7559,8 @@
   "institut esthederm",
   "peau sensible",
   "dermatologie",
-  "france"
+  "france",
+  "soin cheveux"
  ],
  "beaute-cosmetiques-nuxe": [
   "nuxe",
@@ -6913,7 +7569,8 @@
   "anti age",
   "paris",
   "france",
-  "hygiene"
+  "hygiene",
+  "soin cheveux"
  ],
  "beaute-cosmetiques-caudalie": [
   "caudalie",
@@ -6922,7 +7579,10 @@
   "bordeaux",
   "peau",
   "anti age",
-  "france"
+  "france",
+  "sérum vinoperfect",
+  "soin cheveux",
+  "cosmétique"
  ],
  "beaute-cosmetiques-svr": [
   "svr",
@@ -6932,7 +7592,10 @@
   "taches",
   "lyon",
   "france",
-  "creme"
+  "creme",
+  "crème sébionex",
+  "soin cheveux",
+  "cosmétique"
  ],
  "beaute-cosmetiques-typology": [
   "typology",
@@ -6942,7 +7605,10 @@
   "paris",
   "en ligne",
   "pharmacie",
-  "france"
+  "france",
+  "sérum courte",
+  "maquillage",
+  "cosmétique"
  ],
  "beaute-cosmetiques-topicrem-mayoly": [
   "topicrem",
@@ -6951,7 +7617,11 @@
   "bebe",
   "creme hydratante",
   "eczema",
-  "france"
+  "france",
+  "crème hydratante peau atopique",
+  "crème",
+  "soin cheveux",
+  "cosmétique"
  ],
  "beaute-cosmetiques-leonor-greyl": [
   "leonor greyl",
@@ -6960,7 +7630,9 @@
   "cheveux",
   "luxe",
   "paris",
-  "soin capillaire"
+  "soin capillaire",
+  "shampoing huiles végétales",
+  "soin cheveux"
  ],
  "beaute-cosmetiques-bourjois-chanel": [
   "bourjois",
@@ -6970,7 +7642,9 @@
   "blush",
   "chanel",
   "paris",
-  "healthy glow"
+  "healthy glow",
+  "rouge lèvres rouge velvet",
+  "cosmétique"
  ],
  "maison-bricolage-et-jardin-metabo": [
   "metabo",
@@ -6980,7 +7654,9 @@
   "outillage",
   "allemagne",
   "pro",
-  "scie"
+  "scie",
+  "perceuse visseuse",
+  "jardin"
  ],
  "maison-bricolage-et-jardin-mafell": [
   "mafell",
@@ -6989,7 +7665,9 @@
   "machine a bois",
   "allemagne",
   "menuiserie",
-  "pro"
+  "pro",
+  "scie plongeante ehl",
+  "jardin"
  ],
  "maison-bricolage-et-jardin-hikoki": [
   "hikoki",
@@ -6999,7 +7677,9 @@
   "outillage sans fil",
   "japon",
   "multivolt",
-  "batterie"
+  "batterie",
+  "perceuse visseuse multivolt",
+  "jardin"
  ],
  "maison-bricolage-et-jardin-parkside": [
   "parkside",
@@ -7008,7 +7688,8 @@
   "outillage",
   "pas cher",
   "bricolage",
-  "jardin"
+  "jardin",
+  "perceuse visseuse"
  ],
  "maison-bricolage-et-jardin-stiga": [
   "stiga",
@@ -7025,7 +7706,8 @@
   "remorque",
   "jardin",
   "allemagne",
-  "autoportee"
+  "autoportee",
+  "tondeuse autoportée"
  ],
  "maison-bricolage-et-jardin-camif": [
   "camif",
@@ -7035,7 +7717,8 @@
   "cooperative",
   "france",
   "durable",
-  "sommet"
+  "sommet",
+  "décoration"
  ],
  "maison-bricolage-et-jardin-degrenne": [
   "degrenne",
@@ -7045,7 +7728,9 @@
   "inox",
   "art de la table",
   "normandie",
-  "france"
+  "france",
+  "set couverts inox",
+  "cuisine"
  ],
  "montres-bijoux-optique-et-objets-connectes-oris": [
   "oris",
@@ -7054,7 +7739,8 @@
   "aquis",
   "divers",
   "automatique",
-  "plongee"
+  "plongee",
+  "montre aquis plongée"
  ],
  "montres-bijoux-optique-et-objets-connectes-junghans": [
   "junghans",
@@ -7063,7 +7749,8 @@
   "max bill",
   "radio-pilotee",
   "bauhaus",
-  "chrono"
+  "chrono",
+  "montre max bill chronoscope"
  ],
  "montres-bijoux-optique-et-objets-connectes-orient": [
   "orient",
@@ -7072,7 +7759,9 @@
   "bambino",
   "kamasu",
   "mako",
-  "abordable"
+  "abordable",
+  "montre automatique bambino",
+  "montre"
  ],
  "montres-bijoux-optique-et-objets-connectes-baume-mercier": [
   "baume mercier",
@@ -7091,7 +7780,8 @@
   "bague",
   "boucles d'oreilles",
   "danemark",
-  "charms"
+  "charms",
+  "bracelet breloques moments"
  ],
  "montres-bijoux-optique-et-objets-connectes-jimmy-fairly": [
   "jimmy fairly",
@@ -7101,7 +7791,10 @@
   "en ligne",
   "verres inclus",
   "france",
-  "prix fixe"
+  "prix fixe",
+  "lunettes vue solaires verres inclus",
+  "verres",
+  "optique"
  ],
  "montres-bijoux-optique-et-objets-connectes-withings": [
   "withings",
@@ -7112,7 +7805,10 @@
   "tensiometre",
   "sommeil",
   "france",
-  "hybride"
+  "hybride",
+  "montre hybride scanwatch",
+  "montre",
+  "objet connecté"
  ],
  "montres-bijoux-optique-et-objets-connectes-apple-watch": [
   "apple watch",
@@ -7121,7 +7817,9 @@
   "sport",
   "ecg",
   "usa",
-  "sante"
+  "sante",
+  "montre",
+  "objet connecté"
  ],
  "montres-bijoux-optique-et-objets-connectes-galaxy-watch": [
   "galaxy watch",
@@ -7130,7 +7828,9 @@
   "sport",
   "coree du sud",
   "sante",
-  "ecg"
+  "ecg",
+  "objet connecté",
+  "montre"
  ],
  "transport-et-mobilite-skyscanner": [
   "skyscanner",
@@ -7141,7 +7841,8 @@
   "pas cher",
   "hotel",
   "voiture",
-  "royaume-uni"
+  "royaume-uni",
+  "comparaison réservation vols"
  ],
  "transport-et-mobilite-kiwi-com": [
   "kiwi.com",
@@ -7151,7 +7852,9 @@
   "billet avion",
   "itineraire combine",
   "tchequie",
-  "prague"
+  "prague",
+  "recherche vols combinés",
+  "billet"
  ],
  "transport-et-mobilite-liligo": [
   "liligo",
@@ -7194,7 +7897,8 @@
   "prix",
   "alerte prix",
   "usa",
-  "google"
+  "google",
+  "recherche vols"
  ],
  "banque-assurance-et-epargne-wise": [
   "wise",
@@ -7294,7 +7998,8 @@
   "psan",
   "amf",
   "france",
-  "euros"
+  "euros",
+  "achat cryptos bitcoin ethereum"
  ],
  "banque-assurance-et-epargne-bitpanda": [
   "bitpanda",
@@ -7314,7 +8019,8 @@
   "reparable",
   "allemagne",
   "ecologique",
-  "durable"
+  "durable",
+  "smartphone"
  ],
  "informatique-et-telephonie-murena": [
   "murena",
@@ -7323,7 +8029,8 @@
   "smartphone degooglise",
   "android sans google",
   "prive",
-  "france"
+  "france",
+  "smartphone"
  ],
  "informatique-et-telephonie-volla": [
   "volla",
@@ -7331,7 +8038,8 @@
   "volla os",
   "smartphone open source",
   "allemagne",
-  "simple"
+  "simple",
+  "smartphone"
  ],
  "informatique-et-telephonie-tuxedo": [
   "tuxedo",
@@ -7339,7 +8047,9 @@
   "linux",
   "ordinateur allemand",
   "tuxedo os",
-  "assemble en allemagne"
+  "assemble en allemagne",
+  "portable",
+  "ordinateur"
  ],
  "informatique-et-telephonie-slimbook": [
   "slimbook",
@@ -7347,7 +8057,10 @@
   "pc portable",
   "espagne",
   "valencia? non",
-  "fabrique en espagne"
+  "fabrique en espagne",
+  "pro ultrabook",
+  "ordinateur",
+  "portable"
  ],
  "informatique-et-telephonie-star-labs": [
   "star labs",
@@ -7355,7 +8068,9 @@
   "portable open source",
   "coreboot",
   "royaume-uni",
-  "linux"
+  "linux",
+  "portable",
+  "ordinateur"
  ],
  "informatique-et-telephonie-system76": [
   "system76",
@@ -7363,7 +8078,9 @@
   "pc portable",
   "linux",
   "usa",
-  "denver"
+  "denver",
+  "portable",
+  "ordinateur"
  ],
  "informatique-et-telephonie-beyerdynamic": [
   "beyerdynamic",
@@ -7373,7 +8090,9 @@
   "studio",
   "hifi",
   "allemagne",
-  "heilbronn"
+  "heilbronn",
+  "casque pro",
+  "écouteurs"
  ],
  "informatique-et-telephonie-mikrotik": [
   "mikrotik",
@@ -7384,7 +8103,8 @@
   "reseau",
   "lettone",
   "riga",
-  "wifi"
+  "wifi",
+  "routeur routerboard routeros"
  ],
  "informatique-et-telephonie-wacom": [
   "wacom",
@@ -7394,7 +8114,9 @@
   "intuos",
   "dessin numerique",
   "japon",
-  "design"
+  "design",
+  "tablette graphique cintiq",
+  "tablette"
  ],
  "vetements-chaussures-et-sport-maison-cleo": [
   "maison cleo",
@@ -7403,7 +8125,9 @@
   "resine acetate",
   "accessoire cheveux luxe",
   "paris",
-  "fabrique en france"
+  "fabrique en france",
+  "barrette résine acétate",
+  "accessoire"
  ],
  "vetements-chaussures-et-sport-atelier-paulin": [
   "atelier paulin",
@@ -7414,7 +8138,12 @@
   "serre tete",
   "accessoire cheveux",
   "fabrique en france",
-  "paris"
+  "paris",
+  "écharpe",
+  "foulard",
+  "chouchou soie",
+  "bandeau noué soie",
+  "accessoire"
  ],
  "vetements-chaussures-et-sport-bijou-brigitte": [
   "bijou brigitte",
@@ -7424,7 +8153,9 @@
   "elastique",
   "accessoire pas cher",
   "allemagne",
-  "bijoux fantaisie"
+  "bijoux fantaisie",
+  "barrette pince cheveux",
+  "accessoire"
  ],
  "vetements-chaussures-et-sport-parfois": [
   "parfois",
@@ -7433,7 +8164,9 @@
   "boucles oreilles",
   "accessoire mode",
   "bijou fantaisie",
-  "portugal"
+  "portugal",
+  "barrette serre tête",
+  "accessoire"
  ],
  "vetements-chaussures-et-sport-accessorize": [
   "accessorize",
@@ -7443,7 +8176,9 @@
   "bijou cheveux",
   "accessoires mode",
   "royaume-uni",
-  "londres"
+  "londres",
+  "bandeau serre tête",
+  "accessoire"
  ],
  "vetements-chaussures-et-sport-claires": [
   "claire's",
@@ -7452,7 +8187,9 @@
   "barrette pas cher",
   "accessoire cheveux jeune",
   "usa",
-  "bijoux fantaisie"
+  "bijoux fantaisie",
+  "chouchou barrette fantaisie",
+  "accessoire"
  ],
  "televiseurs-philips-tv": [
   "philips",
@@ -7460,14 +8197,16 @@
   "television",
   "oled",
   "ambilight",
-  "pays-bas"
+  "pays-bas",
+  "téléviseur"
  ],
  "restauration-et-livraison-de-repas-courtepaille": [
   "courtepaille",
   "restaurant",
   "grillade",
   "buffet",
-  "france"
+  "france",
+  "buffet volonté"
  ],
  "restauration-et-livraison-de-repas-big-mamma": [
   "big mamma",
@@ -7490,7 +8229,8 @@
   "salade",
   "snack",
   "londres",
-  "royaume-uni"
+  "royaume-uni",
+  "sandwich frais"
  ],
  "restauration-et-livraison-de-repas-greggs": [
   "greggs",
@@ -7511,13 +8251,17 @@
   "rasoir",
   "silk-epil",
   "allemagne",
-  "usa"
+  "usa",
+  "épilateur silk épil",
+  "électroménager"
  ],
  "electromenager-shark-ninja": [
   "shark",
   "aspirateur",
   "sans fil",
-  "usa"
+  "usa",
+  "aspirateur sans fil",
+  "électroménager"
  ],
  "hotellerie-et-hebergement-mama-shelter": [
   "mama shelter",
@@ -7570,7 +8314,8 @@
   "marketplace",
   "usa",
   "pas cher",
-  "en ligne"
+  "en ligne",
+  "achat marketplace"
  ],
  "electromenager-klarstein": [
   "klarstein",
@@ -7597,7 +8342,8 @@
   "stayokay",
   "auberge de jeunesse",
   "amsterdam",
-  "pays-bas"
+  "pays-bas",
+  "auberge"
  ],
  "hotellerie-et-hebergement-wombat-s": [
   "wombats",
@@ -7610,14 +8356,17 @@
   "musique",
   "streaming",
   "artistes independants",
-  "allemagne"
+  "allemagne",
+  "abonnement",
+  "livre"
  ],
  "medias-streaming-et-culture-vimeo": [
   "vimeo",
   "video",
   "streaming",
   "createurs",
-  "usa"
+  "usa",
+  "abonnement"
  ],
  "distribution-et-paiement-go-sport": [
   "go sport",
@@ -7640,7 +8389,8 @@
   "peinture",
   "dessin",
   "bricolage",
-  "france"
+  "france",
+  "fournitures loisirs créatifs"
  ],
  "distribution-et-paiement-micromania": [
   "micromania",
@@ -7662,21 +8412,26 @@
   "mail chiffre",
   "email securise",
   "belgique",
-  "cloud prive"
+  "cloud prive",
+  "cloud",
+  "bureautique",
+  "messagerie"
  ],
  "logiciels-et-applications-cryptpad": [
   "cryptpad",
   "documents chiffres",
   "collaboratif",
   "france",
-  "xwiki"
+  "xwiki",
+  "bureautique"
  ],
  "logiciels-et-applications-duckduckgo": [
   "duckduckgo",
   "moteur recherche",
   "prive",
   "sans tracking",
-  "usa"
+  "usa",
+  "recherche"
  ],
  "logiciels-et-applications-brave": [
   "brave",
@@ -7691,7 +8446,8 @@
   "navigateur anonyme",
   "vie privee",
   "onion",
-  "usa"
+  "usa",
+  "navigateur"
  ],
  "vetements-chaussures-et-sport-etam": [
   "etam",
@@ -7706,7 +8462,8 @@
   "lingerie",
   "maillot de bain",
   "france",
-  "paris"
+  "paris",
+  "maillot"
  ],
  "vetements-chaussures-et-sport-undiz": [
   "undiz",
@@ -7736,7 +8493,8 @@
   "vetement colore",
   "patchwork",
   "espagne",
-  "barcelone"
+  "barcelone",
+  "vêtement"
  ],
  "montres-bijoux-optique-et-objets-connectes-bucherer": [
   "bucherer",
@@ -7752,7 +8510,9 @@
   "voyage",
   "pas cher",
   "france",
-  "ouibus"
+  "ouibus",
+  "billet bus",
+  "billet"
  ],
  "transport-et-mobilite-karos": [
   "karos",
@@ -7760,14 +8520,16 @@
   "quotidien",
   "domicile travail",
   "france",
-  "app"
+  "app",
+  "trajet covoiturage"
  ],
  "transport-et-mobilite-klaxit": [
   "klaxit",
   "covoiturage",
   "domicile travail",
   "france",
-  "app"
+  "app",
+  "trajet covoiturage"
  ],
  "restauration-et-livraison-de-repas-la-boite-a-pizza": [
   "la boite a pizza",
@@ -7775,7 +8537,9 @@
   "livraison",
   "emporter",
   "france",
-  "nantes"
+  "nantes",
+  "livraison repas",
+  "repas"
  ],
  "restauration-et-livraison-de-repas-nyssen": [
   "nyssen",
@@ -7793,7 +8557,9 @@
   "crampon",
   "chamonix",
   "france",
-  "escalade"
+  "escalade",
+  "équipement",
+  "sac dos"
  ],
  "voyage-et-plein-air-alpinestars": [
   "alpinestars",
@@ -7801,7 +8567,8 @@
   "moto",
   "vtt",
   "protection",
-  "italie"
+  "italie",
+  "sac dos"
  ],
  "voyage-et-plein-air-dainese": [
   "dainese",
@@ -7809,7 +8576,9 @@
   "airbag",
   "casque",
   "ski",
-  "italie"
+  "italie",
+  "blouson airbag",
+  "sac dos"
  ],
  "hygiene-sante-spasfon": [
   "spasfon",
@@ -7817,14 +8586,17 @@
   "ventre",
   "douleur",
   "france",
-  "pharmacie"
+  "pharmacie",
+  "comprimés",
+  "santé"
  ],
  "hygiene-sante-strepsils": [
   "strepsils",
   "pastille",
   "gorge",
   "mal de gorge",
-  "reckitt"
+  "reckitt",
+  "santé"
  ],
  "automobile-jeep-stellantis": [
   "jeep",
@@ -7832,6 +8604,7 @@
   "suv",
   "wrangler",
   "usa",
-  "stellantis"
+  "stellantis",
+  "constructeur"
  ]
 }

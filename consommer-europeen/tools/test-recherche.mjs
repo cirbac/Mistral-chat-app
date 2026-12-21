@@ -78,6 +78,8 @@ const T = [
   { q: 'samsong', pref: 'all', top1: /^Samsung/ },
   { q: 'carefour', pref: 'all', top1: /^Carrefour$/ },
   { q: 'nesle', pref: 'all', top1: /^Nestlé$/ },
+  { q: 'écharpe', pref: 'all', top1: /Atelier Paulin/, sameTop1As: 'foulard' },
+  { q: 'echarpe', pref: 'all', top1: /Atelier Paulin/, sameTop1As: 'foulard' },
   // Limites
   { q: 'a', pref: 'all', max: 0 },
   { q: 'homme', pref: 'all', max: 0 },

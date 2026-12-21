@@ -269,7 +269,7 @@ Fichiers : \`extensions-lot${lotTag}.json\`, \`sources-lot${lotTag}.json\`, \`pr
 - Enrichissements : ${enrichAdditions}
 
 ## Vérification (CI)
-- check:data, build tsc, tests recherche 67/67 (lancés aussi en local avant commit)
+- check:data, build tsc et tests recherche stricts (lancés aussi en local avant commit)
 `;
 writeFileSync('/tmp/lot-titre.txt', titre + '\n');
 writeFileSync('/tmp/lot-body.md', body);

@@ -5,10 +5,10 @@ run-name: 'Travail quotidien — ${{ github.event.schedule || inputs.phase }}'
 #   06:30 marques   → lot de nouvelles marques (plan-ajouts.json)
 #   11:30 produits  → batch de produits (plan-ameliorations.json, type=produits)
 #   13:30 fiches   → références, logos, sources, lien site des fiches (type=fiche)
-#   15:30 motscles  → batch de mots-clés croisés (type=motsCles)
+#   15:30 motscles  → jusqu’à 1 000 associations prouvées, avec alerte si le stock est insuffisant
 #   18:30 analyse   → audit cohérence + auto-fix + régénération des tâches manquantes
 #   20:00 cyber     → audit cybersécurité (npm audit, secrets, headers, 403 admin, rate-limit) + issue si findings
-#   21:00 revue     → check:data + build + tests 67/67 + issue de synthèse
+#   21:00 revue     → check:data + build + tests recherche stricts + issue de synthèse
 #   23:00 optimisation → revue des runs du jour + recommandations d’optimisation
 on:
   schedule:
@@ -104,8 +104,38 @@ jobs:
           set -euo pipefail
           if [ "$PHASE" = "analyse" ]; then
             node tools/audit-coherence.mjs --fix
+          elif [ "$PHASE" = "motscles" ]; then
+            node tools/mots-cles-quotidiens.mjs --quota "${QUOTA_MOTS_CLES:-1000}"
           else
             node tools/lot-quotidien.mjs --phase "$PHASE" --n "$N"
+          fi
+
+      - name: Alerter si le stock de mots-clés est insuffisant
+        if: env.PHASE == 'motscles'
+        working-directory: consommer-europeen
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ "$(jq -r '.stockInsuffisant // false' /tmp/phase-metrics.json)" != "true" ]; then
+            exit 0
+          fi
+          TITLE_PREFIX="⚠️ Mots-clés — stock pertinent insuffisant"
+          {
+            echo "## Stock de mots-clés insuffisant le $(date -u +%F)"
+            echo ""
+            jq -r '"- Associations ajoutées : \(.motsCles) / quota \(.quota)\n- Groupes concernés : \(.groupes)\n- Candidats restants : \(.stockRestant)\n- Candidats produits : \(.candidatsProduits)\n- Candidats sectoriels prouvés : \(.candidatsSectoriels)"' /tmp/phase-metrics.json
+            echo ""
+            echo "La phase ne complétera pas le quota avec des associations devinées. Alimenter des produits et sources validés ou suspendre explicitement la phase ; ne pas relâcher les filtres."
+            echo ""
+            echo "Run : $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          } > /tmp/mots-cles-alerte.md
+          gh issue list --repo "$GITHUB_REPOSITORY" --state open --limit 100 --json number,title > /tmp/issues-mots-cles.json
+          EXISTING=$(jq -r --arg prefix "$TITLE_PREFIX" '[.[] | select(.title | startswith($prefix)) | .number][0] // empty' /tmp/issues-mots-cles.json)
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --repo "$GITHUB_REPOSITORY" --body-file /tmp/mots-cles-alerte.md
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE_PREFIX" --body-file /tmp/mots-cles-alerte.md
           fi
 
       - name: Publier une PR et déclencher la CI

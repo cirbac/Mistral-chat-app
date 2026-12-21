@@ -34,6 +34,8 @@ jobs:
           node --check tools/apercu.mjs
           node --check tools/fix-design.mjs
           node tools/test-fix-design.mjs
+          node --check tools/mots-cles-quotidiens.mjs
+          node tools/test-mots-cles-quotidiens.mjs
           node tools/test-reporting-quotidien.mjs
       - name: Tests de pertinence de la recherche (consommer-europeen)
         if: hashFiles('consommer-europeen/package.json') != ''
@@ -115,4 +117,5 @@ jobs:
           fi
           gh pr merge "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --merge
           gh workflow run ci.yml --repo "$GITHUB_REPOSITORY" --ref main
-          echo "PR #$PR_NUMBER fusionnée sur main ; CI post-fusion déclenchée."
+          gh workflow run apercu.yml --repo "$GITHUB_REPOSITORY" --ref main -f validation=true
+          echo "PR #$PR_NUMBER fusionnée sur main ; CI et audit design post-fusion déclenchés."
