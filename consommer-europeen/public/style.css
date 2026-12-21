@@ -1354,21 +1354,33 @@ select option {
 
 @media (max-width: 900px) {
   .topbar {
-    grid-template-columns: auto 1fr;
-    gap: 10px;
-    padding: 10px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
   }
   .topbar-spacer {
     display: none;
   }
+  .topbar-left { flex: 0 0 auto; min-width: 0; }
+  .topbar-left img.logo { height: 28px; }
   .controls {
+    flex-wrap: nowrap;
     gap: 8px;
+    min-width: 0;
+    justify-content: flex-end;
   }
+  .topbar-pref { min-width: 0; }
   .topbar-pref select {
-    height: 28px;
+    min-height: 44px;
+    height: 44px;
     font-size: 0.8rem;
     padding: 4px 10px;
+    min-width: 0;
+    max-width: 46vw;
   }
+  #lang-toggle { flex: 0 0 auto; }
   .topbar-left img.logo {
     height: 28px;
   }
@@ -2328,7 +2340,6 @@ body.hero-compact .pref-summary-title { font-size: var(--fs-12); }
   .hero-inner { grid-template-columns: 1fr; gap: 28px; max-width: 780px; }
   .hero-copy { text-align: center; }
   .hero-kicker { justify-content: center; }
-  .hero-stars { width: 40px; height: 40px; }
   .hero-copy h1 { max-width: none; font-size: 2rem; }
   .hero-copy .hero-sub { margin-right: auto; margin-left: auto; }
   .hero-copy .hero-stats { text-align: center; }
@@ -2341,7 +2352,7 @@ body.hero-compact .pref-summary-title { font-size: var(--fs-12); }
   .category-heading p { text-align: left; }
 }
 @media (max-width: 600px) {
-  .hero { background-size: cover, 64px 64px, cover; background-position: center, right 12px top 4px, center; }
+  .hero { background-size: cover, cover; background-position: center, center; }
   .hero-inner { gap: 24px; }
   .hero-copy h1 { font-size: 1.9rem; }
   .hero-copy .hero-stats { width: 100%; justify-content: center; border-radius: var(--r-carte); font-size: var(--fs-12); }
@@ -2494,3 +2505,25 @@ html, body { overflow-x: clip; }
 /* --- i18n + historique --- */
 #lang-toggle { min-height: 44px; padding: 6px 14px; }
 .histo-list { margin: 8px 0 0; padding-left: 18px; color: var(--texte-doux); font-size: var(--fs-14); line-height: 1.6; }
+
+/* --- Header responsive + bannière étoiles flashy en mobile --------------- */
+@media (max-width: 900px) {
+  .hero-stars {
+    left: auto;
+    right: 10px;
+    top: 6px;
+    transform: none;
+    width: clamp(88px, 24vw, 132px);
+    height: auto;
+    opacity: 1;
+    filter: drop-shadow(0 0 18px rgba(255, 210, 0, 0.55)) drop-shadow(0 0 42px rgba(108, 180, 255, 0.35));
+    animation: stars-pulse 3.2s ease-in-out infinite;
+  }
+}
+@keyframes stars-pulse {
+  0%, 100% { scale: 1; opacity: 0.95; }
+  50% { scale: 1.07; opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-stars { animation: none; }
+}
