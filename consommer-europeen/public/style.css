@@ -169,10 +169,9 @@ h1, h2, h3 {
   background-color: #0a1c44;
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
-    url('assets/eu-stars-pixel.png'),
     url('assets/eu-flag-pixel.png');
-  background-size: cover, auto 38%, cover;
-  background-position: center, right 6% top 12%, center;
+  background-size: cover, cover;
+  background-position: center, center;
   background-repeat: no-repeat, no-repeat, no-repeat;
   image-rendering: pixelated;
   color: var(--cirba-blanc);
@@ -1164,6 +1163,7 @@ button:hover {
 
 [data-theme='dark'] .cat-card:hover {
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
+  border-color: rgba(255, 210, 0, 0.55);
 }
 
 [data-theme='dark'] .hero-search input {
@@ -1660,16 +1660,15 @@ body.hero-compact .chips {
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
   border: 1px solid var(--bordure);
-  border-left: 1px solid var(--bordure);
   border-radius: var(--r-carte);
   padding: 18px 20px;
-  transition: border-color 0.15s, background 0.15s;
+  transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
 }
 .carte.carte-v2:hover,
 .carte.carte-v2:focus-visible {
   background: var(--surface-elevee);
-  border-color: var(--st);
-  border-left-color: var(--st);
+  border-color: color-mix(in srgb, var(--st, var(--bordure)) 55%, var(--bordure));
+  box-shadow: inset 3px 0 0 var(--st, var(--bordure));
 }
 .carte.carte-v2:focus-visible { outline: 2px solid var(--or); outline-offset: 2px; }
 .carte-tuile {
@@ -1859,7 +1858,7 @@ body.hero-compact .chips {
 /* --- Mobile -------------------------------------------------------------- */
 @media (max-width: 600px) {
   /* Les étoiles du drapeau recouvraient le titre : on ne garde que le fond */
-  .hero { background-size: cover, 0 0, cover; }
+  .hero { background-size: cover, cover; }
   .carte.carte-v2 { grid-template-columns: 40px minmax(0, 1fr); padding: 14px 16px; gap: 12px; }
   .carte.carte-v2 .carte-avatar { display: none; }
   .carte-tuile { width: 40px; height: 40px; }
@@ -1921,10 +1920,9 @@ body.hero-compact .chips {
 .hero {
   background-image:
     linear-gradient(100deg, rgba(10, 28, 68, 0.98) 0%, rgba(10, 28, 68, 0.84) 48%, rgba(10, 28, 68, 0.68) 100%),
-    url('assets/eu-stars-pixel.png'),
     url('assets/eu-flag-pixel.png');
-  background-size: cover, auto 30%, cover;
-  background-position: center, left 42% bottom 4%, center;
+  background-size: cover, cover;
+  background-position: center, center;
 }
 .hero-inner {
   display: grid;
@@ -2293,10 +2291,9 @@ body.hero-compact .pref-summary-title { font-size: var(--fs-12); }
   .hero {
     background-image:
       linear-gradient(rgba(10, 28, 68, 0.94), rgba(10, 28, 68, 0.88)),
-      url('assets/eu-stars-pixel.png'),
       url('assets/eu-flag-pixel.png');
-    background-size: cover, auto 18%, cover;
-    background-position: center, right 16px top 12px, center;
+    background-size: cover, cover;
+    background-position: center, center;
   }
   .hero-inner { grid-template-columns: 1fr; gap: 28px; max-width: 780px; }
   .hero-copy { text-align: center; }
@@ -2330,3 +2327,24 @@ body.hero-compact .pref-summary-title { font-size: var(--fs-12); }
   [data-theme='dark'] .home-action, [data-theme='dark'] .search-example { transition: none; }
   [data-theme='dark'] .home-action:hover, [data-theme='dark'] .search-example:hover { transform: none; }
 }
+
+/* --- Symbole européen sur le hero (élément dédié) ----------------------- */
+.hero { position: relative; overflow: hidden; }
+.hero-stars {
+  position: absolute;
+  z-index: 0;
+  left: 50%;
+  top: 46%;
+  transform: translate(-50%, -50%);
+  width: clamp(200px, 24vw, 320px);
+  height: auto;
+  image-rendering: pixelated;
+  pointer-events: none;
+  opacity: 0.95;
+  filter: drop-shadow(0 0 28px rgba(255, 210, 0, 0.28));
+}
+.hero-inner { position: relative; z-index: 1; }
+@media (max-width: 900px) {
+  .hero-stars { left: auto; right: 14px; top: 12px; transform: none; width: 64px; filter: drop-shadow(0 0 14px rgba(255, 210, 0, 0.3)); }
+}
+html, body { overflow-x: clip; }
