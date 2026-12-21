@@ -662,6 +662,7 @@ const SYNONYMES: Record<string, string[]> = {
   ordinateur: ['computer', 'pc'], computer: ['ordinateur', 'pc'], pc: ['ordinateur'],
   botte: ['bottes', 'bottine', 'bottines', 'boots'], bottes: ['botte', 'bottines', 'boots'], boots: ['bottes', 'botte'], bottine: ['bottes', 'botte'], bottines: ['bottes', 'botte'],
   basket: ['baskets', 'sneakers'], baskets: ['basket', 'sneakers'], sneakers: ['baskets'],
+  'écharpe': ['echarpe', 'foulard'], echarpe: ['écharpe', 'foulard'], foulard: ['écharpe', 'echarpe'],
 };
 
 app.get('/api/catalogue', (req, res) => {
