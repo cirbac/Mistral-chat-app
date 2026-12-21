@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "taches": [
+    {
+      "id": "bde8611f7138e0cb",
+      "source": "npm",
+      "titre": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+      "severite": "high",
+      "projet": "racine",
+      "package": "ws",
+      "direct": false,
+      "fixDisponible": true,
+      "majeur": false,
+      "versionCorrective": null,
+      "range": "8.0.0 - 8.22.2",
+      "advisories": [
+        {
+          "source": "1251030",
+          "titre": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+          "url": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr",
+          "severite": "high"
+        }
+      ],
+      "creeLe": "2026-12-21",
+      "statut": "done",
+      "automatable": true,
+      "resoluLe": "2026-12-21",
+      "resolution": {
+        "id": "bde8611f7138e0cb",
+        "titre": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+        "severite": "high",
+        "projet": "racine",
+        "package": "ws",
+        "versionAvant": "8.22.2",
+        "versionApres": "8.23.4",
+        "advisories": [
+          {
+            "source": "1251030",
+            "titre": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+            "url": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr",
+            "severite": "high"
+          }
+        ],
+        "fichiers": [
+          "package-lock.json"
+        ]
+      }
+    }
+  ]
+}

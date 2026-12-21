@@ -24,6 +24,7 @@ jobs:
         working-directory: consommer-europeen
         run: |
           npm ci
+          npm audit --audit-level=critical
           npm run check:data
           npm run build
           node --check tools/lot-quotidien.mjs
@@ -31,6 +32,8 @@ jobs:
           node --check tools/rapport-quotidien.mjs
           node --check tools/alertes-noop.mjs
           node --check tools/audit-cyber.mjs
+          node --check tools/cyber-quotidien.mjs
+          node tools/test-cyber-quotidien.mjs
           node --check tools/apercu.mjs
           node --check tools/fix-design.mjs
           node tools/test-fix-design.mjs
@@ -51,6 +54,7 @@ jobs:
         if: hashFiles('package.json') != ''
         run: |
           npm ci
+          npm audit --audit-level=critical
           npm run build
 
   merge-automatique:

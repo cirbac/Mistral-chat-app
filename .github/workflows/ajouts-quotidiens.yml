@@ -1,23 +1,23 @@
 name: Travail quotidien (phases)
 run-name: 'Travail quotidien — ${{ github.event.schedule || inputs.phase }}'
 
-# Séquence quotidienne (heures UTC) :
+# Séquence quotidienne (heures UTC), cybersécurité prioritaire :
+#   06:00 cyber     → un package corrigé maximum, second audit, PR ; gros chantiers découpés en sous-tâches datées
 #   06:30 marques   → candidats avec source et validation humaine, sinon suspension alertée
 #   11:30 produits  → produits Open Food Facts ou validation officielle/humaine, sinon suspension
 #   13:30 fiches   → URLs revérifiées et contenus validés ; placeholders quarantainés
 #   15:30 motscles  → jusqu’à 1 000 associations prouvées, avec alerte si le stock est insuffisant
 #   18:30 analyse   → audit cohérence + déduplication + quarantaine, sans génération de contenu
-#   20:00 cyber     → audit cybersécurité (npm audit, secrets, headers, 403 admin, rate-limit) + issue si findings
 #   21:00 revue     → check:data + build + tests recherche stricts + issue de synthèse
 #   23:00 optimisation → revue des runs du jour + recommandations d’optimisation
 on:
   schedule:
+    - cron: '0 6 * * *'
     - cron: '30 6 * * *'
     - cron: '30 11 * * *'
     - cron: '30 13 * * *'
     - cron: '30 15 * * *'
     - cron: '30 18 * * *'
-    - cron: '0 20 * * *'
     - cron: '0 21 * * *'
     - cron: '0 23 * * *'
   workflow_dispatch:
@@ -82,7 +82,7 @@ jobs:
               '30 13 * * *') PHASE=fiches ;;
               '30 15 * * *') PHASE=motscles ;;
               '30 18 * * *') PHASE=analyse ;;
-              '0 20 * * *') PHASE=cyber ;;
+              '0 6 * * *') PHASE=cyber ;;
               '0 21 * * *') PHASE=revue ;;
               '0 23 * * *') PHASE=optimisation ;;
               *) echo "Cron inconnu : $SCHEDULE"; exit 1 ;;
@@ -211,7 +211,26 @@ jobs:
           gh workflow run ci.yml --repo "$GITHUB_REPOSITORY" --ref "$BRANCH"
           echo "PR créée et CI déclenchée pour $BRANCH ; la fusion sur main aura lieu après les contrôles."
 
-      - name: Passe cybersécurité (audit + issue si findings)
+      - name: Corriger une vulnérabilité cyber (un package maximum)
+        if: env.PHASE == 'cyber'
+        working-directory: consommer-europeen
+        run: |
+          set -euo pipefail
+          node tools/test-cyber-quotidien.mjs
+          node tools/cyber-quotidien.mjs --date "$(date -u +%F)"
+
+      - name: Valider le correctif cyber
+        if: env.PHASE == 'cyber'
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts
+          npm run build
+          cd consommer-europeen
+          npm ci --ignore-scripts
+          npm run check:data
+          npm run build
+
+      - name: Auditer les contrôles cyber restants (secrets, headers, admin)
         if: env.PHASE == 'cyber'
         working-directory: consommer-europeen
         env:
@@ -247,6 +266,74 @@ jobs:
             echo "Audit cyber : aucun finding."
           fi
           exit "$CODE"
+
+      - name: Consolider les métriques cyber
+        if: always() && env.PHASE == 'cyber'
+        run: |
+          set -euo pipefail
+          if [ -f /tmp/phase-metrics.json ] && [ -f /tmp/cyber-quotidien.json ]; then
+            jq -s '.[0] * .[1]' /tmp/phase-metrics.json /tmp/cyber-quotidien.json > /tmp/phase-metrics-merged.json
+            mv /tmp/phase-metrics-merged.json /tmp/phase-metrics.json
+          elif [ -f /tmp/cyber-quotidien.json ]; then
+            cp /tmp/cyber-quotidien.json /tmp/phase-metrics.json
+          fi
+
+      - name: Publier le correctif cyber et son rapport
+        if: env.PHASE == 'cyber'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          DAY=$(date -u +%F)
+          FICHIERS=(package.json package-lock.json consommer-europeen/package.json consommer-europeen/package-lock.json consommer-europeen/cyber-backlog.json)
+          git restore --source=HEAD -- consommer-europeen/audit-cyber-rapport.md
+          AUTRES=$(git status --porcelain | sed 's/^...//' | grep -vxF "$(printf '%s\n' "${FICHIERS[@]}")" || true)
+          if [ -n "$AUTRES" ]; then
+            printf 'Modifications hors périmètre cyber, publication refusée :\n%s\n' "$AUTRES"
+            exit 1
+          fi
+          PR_URL=''
+          if [ -n "$(git status --porcelain -- "${FICHIERS[@]}")" ]; then
+            BRANCH="bot/cyber-$DAY-$GITHUB_RUN_ID"
+            git checkout -B "$BRANCH"
+            git add -- "${FICHIERS[@]}"
+            if ! git diff --cached --quiet; then
+              if [ "$(jq -r '.corrections' /tmp/cyber-quotidien.json)" -gt 0 ]; then
+                TITLE="🛡️ Cyber $(jq -r '.correction.severite | ascii_upcase' /tmp/cyber-quotidien.json) $(jq -r '.correction.package' /tmp/cyber-quotidien.json) — $DAY"
+              else
+                TITLE="🛡️ Cyber quotidien $DAY — file à jour"
+              fi
+              printf '%s\n' "$TITLE" > /tmp/cyber-title.txt
+              cp /tmp/cyber-quotidien.md /tmp/cyber-pr.md
+              {
+                echo ""
+                echo "## Vérification"
+                echo "- Tests du moteur cyber, npm ci, builds racine et application, check:data."
+                echo "- Un seul package modifié ; second audit obligatoire ; toute modification hors périmètre est restaurée."
+                echo "- Les upgrades majeurs et corrections structurelles restent en revue humaine dans le backlog daté."
+              } >> /tmp/cyber-pr.md
+              git commit -m "$(cat /tmp/cyber-title.txt)"
+              git push -u origin "$BRANCH"
+              PR_URL=$(gh pr create --repo "$GITHUB_REPOSITORY" --draft --base main --head "$BRANCH" --title "$(cat /tmp/cyber-title.txt)" --body-file /tmp/cyber-pr.md)
+              printf '%s\n' "$PR_URL" > /tmp/pr-url.txt
+              echo "PR créée ; la CI pull_request et la fusion conditionnée aux contrôles sont déclenchées."
+            fi
+          fi
+          cp /tmp/cyber-quotidien.md /tmp/cyber-issue.md
+          {
+            echo ""
+            echo "Run : $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            if [ -n "$PR_URL" ]; then echo "PR : $PR_URL"; else echo "Aucune modification à publier : noOp documenté, aucun faux correctif créé."; fi
+          } >> /tmp/cyber-issue.md
+          TITLE_PREFIX="🛡️ Cyber quotidien $DAY"
+          printf '%s\n' "$TITLE_PREFIX" > /tmp/cyber-issue-title.txt
+          gh issue list --repo "$GITHUB_REPOSITORY" --state all --limit 100 --json number,title > /tmp/issues-cyber-quotidien.json
+          EXISTING=$(jq -r --arg prefix "$TITLE_PREFIX" '[.[] | select(.title | startswith($prefix)) | .number][0] // empty' /tmp/issues-cyber-quotidien.json)
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --repo "$GITHUB_REPOSITORY" --body-file /tmp/cyber-issue.md
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$(cat /tmp/cyber-issue-title.txt)" --body-file /tmp/cyber-issue.md
+          fi
 
       - name: Revue (tests + métriques + issue de synthèse)
         if: env.PHASE == 'revue'

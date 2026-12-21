@@ -14,12 +14,12 @@ if (!repo) throw new Error('Dépôt GitHub requis via --repo ou GITHUB_REPOSITOR
 if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error(`Date invalide : ${date}`);
 
 const phases = {
+  '0 6 * * *': { name: 'cyber', time: '06:00' },
   '30 6 * * *': { name: 'marques', time: '06:30' },
   '30 11 * * *': { name: 'produits', time: '11:30' },
   '30 13 * * *': { name: 'fiches', time: '13:30' },
   '30 15 * * *': { name: 'motscles', time: '15:30' },
   '30 18 * * *': { name: 'analyse', time: '18:30' },
-  '0 20 * * *': { name: 'cyber', time: '20:00' },
   '0 21 * * *': { name: 'revue', time: '21:00' },
   '0 23 * * *': { name: 'optimisation', time: '23:00' },
 };
@@ -117,12 +117,13 @@ if (alertesPath) {
 if (!findings.length) findings.push('Aucune anomalie détectée.');
 
 const recommendations = [];
+if (phasesNoop.has('cyber')) recommendations.push('Priorité cybersécurité : traiter la sous-tâche datée la plus ancienne du backlog, avec un seul package par jour et un second audit ; ne jamais créer un faux correctif pour éviter un noOp.');
 if (flags.has('failed')) recommendations.push('Corriger les exécutions en échec ou encore actives listées ci-dessus, puis relancer uniquement la phase concernée.');
 if (flags.has('delayed') || flags.has('missing')) recommendations.push('Examiner la file Actions ; si les retards persistent, regrouper les phases en moins de crons sans revenir à une détection basée sur l’heure réelle.');
 if (flags.has('duplicated')) recommendations.push('Limiter les relances manuelles d’une phase déjà exécutée et conserver la déduplication des issues quotidiennes.');
 if (flags.has('long')) recommendations.push('Mesurer l’apport d’un cache npm et conserver un checkout Git limité aux refs nécessaires.');
 if (flags.has('unidentified')) recommendations.push('À partir des runs avec le nouveau titre, utiliser le cron affiché pour fiabiliser le prochain rapport.');
-if (flags.has('noop') && [...phasesNoop].some((phase) => phase !== 'design')) recommendations.push('Alimenter les phases no-op avec des candidats sourcés et validés, ou les suspendre explicitement ; ne pas augmenter leurs quotas sans stock pertinent.');
+if (flags.has('noop') && [...phasesNoop].some((phase) => phase !== 'design' && phase !== 'cyber')) recommendations.push('Alimenter les phases no-op avec des candidats sourcés et validés, ou les suspendre explicitement ; ne pas augmenter leurs quotas sans stock pertinent.');
 if (phasesNoop.has('design')) recommendations.push('Pour le design no-op, analyser les captures et les référentiels W3C/Apple/web.dev, puis étendre tools/fix-design.mjs uniquement pour un défaut mesuré accompagné de son test ; ne pas appliquer de variation cosmétique artificielle.');
 if (!recommendations.length) recommendations.push('Aucune anomalie détectée : conserver la configuration et comparer les prochaines revues pour repérer une dérive.');
 

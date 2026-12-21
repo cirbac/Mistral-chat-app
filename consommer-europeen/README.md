@@ -102,6 +102,12 @@ Le script écrit des captures (bureau 1280 px, mobile 390 px) et `apercu/rapport
 
 Les tâches en attente dans `plan-ameliorations.json` et `plan-ajouts.json` exigent une validation traçable (`statut`, `methode`, `source`, `validePar`, `valideLe`) ; les pages Wikipedia sont revérifiées par `node tools/validation-contenus.mjs`. Les contenus non prouvés sont conservés dans les fichiers `*-quarantaine.json`, jamais publiés par le serveur. Les produits Open Food Facts restent acceptés quand leur URL est validée, sans réintroduire de produits génériques.
 
+### Cybersécurité quotidienne — priorité à 06:00 UTC
+
+`node tools/cyber-quotidien.mjs` audite les packages racine et `consommer-europeen`, puis traite **au maximum un package par jour**. Le correctif n’est conservé que si un seul package change et si un second audit confirme sa résolution ; sinon les fichiers sont restaurés. Les résultats et les reports sont historisés dans `cyber-backlog.json`.
+
+Les upgrades majeurs, corrections structurelles et cas sans correctif compatible sont découpés en sous-tâches datées pour les jours suivants, avec revue humaine obligatoire. Le workflow contrôle séparément secrets, en-têtes, endpoints admin et rate-limit avant de publier au plus une PR `bot/cyber-*` après validation. Une absence de défaut démontré produit un `noOp` documenté, jamais un faux correctif ; deux `noOp` cyber consécutifs déclenchent une alerte dans la revue de 23:00.
+
 ## Avertissement
 
 Document d'information générale — ni conseil en investissement ni recommandation d'achat de titres (repris du document source).
