@@ -28,12 +28,23 @@
     <section class="hero">
       <div class="hero-inner">
         <p class="hero-kicker">Cirba Consult</p>
-        <h1>Consommer européen</h1>
-        <p class="hero-sub">Quelle marque, quel modèle — d'où vient-il, qui le détient ?</p>
+        <h1>
+          <span class="hero-title-home">Vérifiez l’origine d’une marque ou d’un produit</span>
+          <span class="hero-title-compact">Consommer européen</span>
+        </h1>
+        <p class="hero-sub">Découvrez qui contrôle le capital, où les produits sont fabriqués et consultez les sources.</p>
         <div class="hero-search">
-          <input id="search" type="search" placeholder="Rechercher une marque ou un produit : « Renault », « Nutella », « iPhone »…" autocomplete="off" />
-          <div id="suggestions" class="suggestions hidden"></div>
+          <label class="search-label" for="search">Rechercher dans la base</label>
+          <input id="search" type="search" placeholder="Marque ou produit…" autocomplete="off" aria-controls="suggestions" aria-describedby="search-examples" />
+          <div id="suggestions" class="suggestions hidden" role="region" aria-label="Suggestions de recherche" aria-live="polite"></div>
         </div>
+        <div id="search-examples" class="search-examples">
+          <span>Essayez :</span>
+          <button class="search-example" type="button" data-search-example="Renault">Renault</button>
+          <button class="search-example" type="button" data-search-example="Nutella">Nutella</button>
+          <button class="search-example" type="button" data-search-example="iPhone">iPhone</button>
+        </div>
+        <div id="pref-summary" class="pref-summary" aria-live="polite"></div>
         <div id="secteur-chips" class="chips chips-center"></div>
         <div id="hero-stats" class="hero-stats"></div>
       </div>
@@ -41,12 +52,62 @@
 
     <main class="contenu">
       <section id="home" class="home">
-        <h2 class="home-titre">Explorez par catégorie</h2>
-        <div id="home-grid" class="home-grid"></div>
-        <h2 class="home-titre">Catalogue</h2>
-        <p class="vide">Consultez l'ensemble des marques référencées, classées par secteur et par statut, avec le détail de détention, de production et les sources pour chacune.</p>
-        <button id="btn-catalogue" class="chip chip-active" type="button">Parcourir tout le catalogue →</button>
-        <button id="btn-verifier" class="chip" type="button">Vérifier une liste (copier-coller) →</button>
+        <div class="home-actions" aria-label="Actions principales">
+          <button id="btn-catalogue" class="home-action home-action-primary" type="button">
+            <span class="home-action-text">
+              <strong>Parcourir tout le catalogue</strong>
+              <small>Toutes les marques, classées par secteur et par statut.</small>
+            </span>
+            <span class="home-action-arrow" aria-hidden="true">→</span>
+          </button>
+          <button id="btn-verifier" class="home-action home-action-secondary" type="button">
+            <span class="home-action-text">
+              <strong>Vérifier une liste</strong>
+              <small>Collez plusieurs marques ou produits pour les contrôler en une fois.</small>
+            </span>
+            <span class="home-action-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <section class="trust-panel" aria-labelledby="trust-title">
+          <div class="trust-header">
+            <div>
+              <p class="section-kicker">Méthode et transparence</p>
+              <h2 id="trust-title" class="home-titre">Une information sourcée, pas une recommandation</h2>
+            </div>
+            <p id="data-freshness" class="data-freshness"></p>
+          </div>
+          <ol class="method-steps">
+            <li>
+              <span class="method-step-number" aria-hidden="true">1</span>
+              <div><strong>Recherchez</strong><p>Une marque, un produit ou une catégorie.</p></div>
+            </li>
+            <li>
+              <span class="method-step-number" aria-hidden="true">2</span>
+              <div><strong>Comparez</strong><p>Le contrôle du capital et les lieux de production.</p></div>
+            </li>
+            <li>
+              <span class="method-step-number" aria-hidden="true">3</span>
+              <div><strong>Vérifiez</strong><p>Les sources et les précisions de chaque fiche.</p></div>
+            </li>
+          </ol>
+          <details class="method-details">
+            <summary>Comprendre les statuts et les critères de classement</summary>
+            <div class="method-details-body">
+              <p id="method-text"></p>
+              <ul id="method-criteria" class="method-criteria"></ul>
+              <div id="status-legend" class="status-legend"></div>
+            </div>
+          </details>
+        </section>
+
+        <section class="category-section" aria-labelledby="categories-title">
+          <div class="category-heading">
+            <h2 id="categories-title" class="home-titre">Explorez par catégorie</h2>
+            <p>Retrouvez le détail de la détention, de la production et des sources.</p>
+          </div>
+          <div id="home-grid" class="home-grid"></div>
+        </section>
       </section>
       <section id="results" class="results hidden"></section>
       <section id="catalogue" class="hidden">
