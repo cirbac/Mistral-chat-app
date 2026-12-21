@@ -59,7 +59,6 @@ const el = {
   verifierCount: document.getElementById('verifier-count'),
   verifierResults: document.getElementById('verifier-results'),
   heroStats: document.getElementById('hero-stats'),
-  dataFreshness: document.getElementById('data-freshness'),
   methodText: document.getElementById('method-text'),
   methodCriteria: document.getElementById('method-criteria'),
   statusLegend: document.getElementById('status-legend'),
@@ -268,12 +267,6 @@ function renderPrefSelect() {
 }
 
 function renderTrust() {
-  const donnees = state.meta.meta || {};
-  el.dataFreshness.textContent = [
-    donnees.versionDonnees,
-    donnees.dateDonnees ? `données du ${donnees.dateDonnees}` : '',
-    `${state.meta.nbSources} sources consultables`,
-  ].filter(Boolean).join(' · ');
   el.methodText.textContent = state.meta.methode?.texte || '';
   el.methodCriteria.textContent = '';
   for (const critere of state.meta.methode?.criteres || []) {

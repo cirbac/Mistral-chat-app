@@ -116,15 +116,14 @@ const imagesOff: Record<string, string> = existsSync(imagesOffPath)
 
 const enrichPath = path.join(dataDir, 'marques-enrichies.json');
 if (existsSync(enrichPath)) {
-  const enrich = JSON.parse(readFileSync(enrichPath, 'utf8')) as Record<string, { domaine?: string; histoire?: string }>;
+  const enrich = JSON.parse(readFileSync(enrichPath, 'utf8')) as Record<string, { domaine?: string; logo_domaine?: string; histoire?: string }>;
   for (const s of secteurs) {
     for (const g of s.groupes) {
       const e = enrich[g.id];
       if (e) {
-        if (e.domaine) {
-          g.site = `https://www.${e.domaine}`;
-          g.logo = `https://www.google.com/s2/favicons?domain=${e.domaine}&sz=256`;
-        }
+        if (e.domaine) g.site = `https://www.${e.domaine}`;
+        const logoDomaine = e.logo_domaine || e.domaine;
+        if (logoDomaine) g.logo = `https://www.google.com/s2/favicons?domain=${logoDomaine}&sz=256`;
         if (e.histoire) g.histoire = e.histoire;
       }
     }
@@ -145,9 +144,12 @@ for (const s of secteurs) {
     if (g.site && g.logo && g.logo.includes('google.com/s2/favicons')) {
       const m = g.logo.match(/domain=([^&]+)/);
       if (m) {
-        const file = path.join(logosDir, g.id + '.png');
+        const cacheKey = m[1].replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '');
+        const suffixe = g.site === `https://www.${m[1]}` ? '' : `-${cacheKey}`;
+        const filename = `${g.id}${suffixe}.png`;
+        const file = path.join(logosDir, filename);
         if (!existsSync(file)) {
-          fetch(`https://www.google.com/s2/favicons?domain=${m[1]}&sz=128`, { headers: { 'User-Agent': 'CirbaConsult/1.0' } })
+          fetch(`https://www.google.com/s2/favicons?domain=${m[1]}&sz=256`, { headers: { 'User-Agent': 'ConsommerEuropeen/1.0' } })
             .then(async (r) => {
               if (r.ok) {
                 const buf = Buffer.from(await r.arrayBuffer());
@@ -156,7 +158,7 @@ for (const s of secteurs) {
             })
             .catch(() => {});
         }
-        g.logo = `assets/logos/${g.id}.png`;
+        g.logo = `assets/logos/${filename}`;
       }
     }
     if (!g.logo) {

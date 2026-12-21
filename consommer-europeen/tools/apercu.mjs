@@ -195,7 +195,7 @@ try {
     debord: document.scrollingElement.scrollWidth - window.innerWidth,
   }));
   verifier('Mobile : liste déroulante à la place du sélecteur segmenté', mob.segCache && mob.selectVisible);
-  verifier('Mobile : étoiles du héros masquées (ne recouvrent plus le titre)', /0px 0px/.test(mob.etoiles), mob.etoiles);
+  verifier('Mobile : étoiles du héros conservées', !/0px 0px/.test(mob.etoiles), mob.etoiles);
   verifier('Mobile : pas de défilement horizontal (accueil)', mob.debord <= 0, `${mob.debord} px`);
   await rechercher(m, 'smartphone');
   captures.push(await capture(m, '07-resultats-mobile', true));

@@ -27,26 +27,30 @@
     <div class="page">
     <section class="hero">
       <div class="hero-inner">
-        <p class="hero-intro">À l’heure des enjeux internationaux, consommer européen est plus important que jamais. Découvrez l’origine du capital, les lieux de production et les sources qui vous aident à faire des choix d’achat éclairés.</p>
-        <h1>
-          <span class="hero-title-home">Vérifiez l’origine d’une marque ou d’un produit</span>
-          <span class="hero-title-compact">Consommer européen</span>
-        </h1>
-        <p class="hero-sub">Découvrez qui se cache derrière vos marques préférées et où sont fabriqués les produits.</p>
-        <div class="hero-search">
-          <label class="search-label" for="search">Rechercher dans la base</label>
-          <input id="search" type="search" placeholder="Marque ou produit…" autocomplete="off" aria-controls="suggestions" aria-describedby="search-examples" />
-          <div id="suggestions" class="suggestions hidden" role="region" aria-label="Suggestions de recherche" aria-live="polite"></div>
+        <div class="hero-copy">
+          <p class="hero-kicker">Consommer européen</p>
+          <h1>
+            <span class="hero-title-home">Vérifiez l’origine d’une marque ou d’un produit</span>
+            <span class="hero-title-compact">Consommer européen</span>
+          </h1>
+          <p class="hero-sub">Découvrez qui se cache derrière vos marques préférées et où sont fabriqués les produits.</p>
+          <div id="hero-stats" class="hero-stats"></div>
         </div>
-        <div id="search-examples" class="search-examples">
-          <span>Essayez :</span>
-          <button class="search-example" type="button" data-search-example="Renault">Renault</button>
-          <button class="search-example" type="button" data-search-example="Nutella">Nutella</button>
-          <button class="search-example" type="button" data-search-example="iPhone">iPhone</button>
+        <div class="hero-search-panel">
+          <div class="hero-search">
+            <label class="search-label" for="search">Rechercher dans la base</label>
+            <input id="search" type="search" placeholder="Marque ou produit…" autocomplete="off" aria-controls="suggestions" aria-describedby="search-examples" />
+            <div id="suggestions" class="suggestions hidden" role="region" aria-label="Suggestions de recherche" aria-live="polite"></div>
+          </div>
+          <div id="search-examples" class="search-examples">
+            <span class="search-examples-label">Recherches fréquentes</span>
+            <button class="search-example" type="button" data-search-example="Renault">Renault <span class="search-example-arrow" aria-hidden="true">→</span></button>
+            <button class="search-example" type="button" data-search-example="Nutella">Nutella <span class="search-example-arrow" aria-hidden="true">→</span></button>
+            <button class="search-example" type="button" data-search-example="iPhone">iPhone <span class="search-example-arrow" aria-hidden="true">→</span></button>
+          </div>
+          <div id="pref-summary" class="pref-summary" aria-live="polite"></div>
         </div>
-        <div id="pref-summary" class="pref-summary" aria-live="polite"></div>
         <div id="secteur-chips" class="chips chips-center"></div>
-        <div id="hero-stats" class="hero-stats"></div>
       </div>
     </section>
 
@@ -69,13 +73,28 @@
           </button>
         </div>
 
+        <section class="intro-panel" aria-labelledby="intro-title">
+          <div class="intro-heading">
+            <p class="section-kicker">Le contexte</p>
+            <h2 id="intro-title" class="intro-title">Pourquoi consommer européen ?</h2>
+          </div>
+          <p class="intro-text">À l’heure des enjeux internationaux, consommer européen est plus important que jamais. Découvrez l’origine du capital, les lieux de production et les sources qui vous aident à faire des choix d’achat éclairés.</p>
+        </section>
+
+        <section class="category-section" aria-labelledby="categories-title">
+          <div class="category-heading">
+            <h2 id="categories-title" class="home-titre">Explorez par catégorie</h2>
+            <p>Retrouvez le détail de la détention, de la production et des sources.</p>
+          </div>
+          <div id="home-grid" class="home-grid"></div>
+        </section>
+
         <section class="trust-panel" aria-labelledby="trust-title">
           <div class="trust-header">
             <div>
               <p class="section-kicker">Méthode et transparence</p>
               <h2 id="trust-title" class="home-titre">Une information sourcée, pas une recommandation</h2>
             </div>
-            <p id="data-freshness" class="data-freshness"></p>
           </div>
           <ol class="method-steps">
             <li>
@@ -99,14 +118,6 @@
               <div id="status-legend" class="status-legend"></div>
             </div>
           </details>
-        </section>
-
-        <section class="category-section" aria-labelledby="categories-title">
-          <div class="category-heading">
-            <h2 id="categories-title" class="home-titre">Explorez par catégorie</h2>
-            <p>Retrouvez le détail de la détention, de la production et des sources.</p>
-          </div>
-          <div id="home-grid" class="home-grid"></div>
         </section>
       </section>
       <section id="results" class="results hidden"></section>

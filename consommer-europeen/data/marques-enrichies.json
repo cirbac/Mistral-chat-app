@@ -1,14 +1,17 @@
 {
  "automobile-renault-group": {
   "domaine": "renault.com",
+  "logo_domaine": "renault.fr",
   "histoire": "Fondé en 1899 par Louis Renault, le groupe Renault est l'un des pionniers de l'automobile mondiale, célèbre pour la 4L et la Clio. Positionné sur le segment généraliste européen, il a accéléré sa transition électrique avec la gamme Renault E-Tech (Zoe, Megane E-Tech)."
  },
  "automobile-stellantis": {
   "domaine": "stellantis.com",
+  "logo_domaine": "peugeot.fr",
   "histoire": "Né en 2021 de la fusion entre PSA (Peugeot, Citroën, DS, Opel) et Fiat Chrysler, Stellantis est l'un des plus grands groupes automobiles mondiaux. Il couvre du généraliste (Peugeot 208, C3) au premium (DS) et aux pick-up américains."
  },
  "automobile-volkswagen-group": {
   "domaine": "volkswagen-group.com",
+  "logo_domaine": "volkswagen.fr",
   "histoire": "Créé en 1937 autour de la Coccinelle voulue par le régime nazi, Volkswagen est devenu le premier groupe automobile européen. Il réunit VW, Audi, Škoda, Seat et s'est lancé massivement dans l'électrique avec la plateforme MEB (ID.3, ID.4)."
  },
  "automobile-bmw-group": {
@@ -113,6 +116,7 @@
  },
  "alimentation-et-boissons-nestle": {
   "domaine": "nestle.com",
+  "logo_domaine": "nescafe.com",
   "histoire": "Fondé en 1866 en Suisse par Henri Nestlé (farine lactée infantile), Nestlé est le n°1 mondial de l'agroalimentaire (Nescafé, Nespresso, KitKat, Purina). Présent dans 187 pays."
  },
  "alimentation-et-boissons-barilla": {
@@ -524,7 +528,8 @@
   "domaine": "mars.com"
  },
  "alimentation-ferrero-lot4": {
-  "domaine": "ferrero.com"
+  "domaine": "ferrero.com",
+  "logo_domaine": "nutella.com"
  },
  "alimentation-picard": {
   "domaine": "picard.fr"

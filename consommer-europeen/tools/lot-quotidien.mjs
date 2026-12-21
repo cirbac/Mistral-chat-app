@@ -175,7 +175,7 @@ if (existsSync(amelPath) && PHASE !== 'marques') {
         amelResume.push('mots-clés +' + add.length + ' → ' + gg.groupe);
       }
     } else if ((t.type === 'enrich' || t.type === 'fiche') && t.domaine) {
-      enr[t.gid] = { domaine: String(t.domaine).slice(0, 60), histoire: String(t.histoire ?? '').slice(0, 400) };
+      enr[t.gid] = { ...enr[t.gid], domaine: String(t.domaine).slice(0, 60), histoire: String(t.histoire ?? '').slice(0, 400) };
       amelResume.push('enrich → ' + gg.groupe);
     } else if (t.type === 'produits' && Array.isArray(t.produits)) {
       gg.produits = gg.produits ?? [];
