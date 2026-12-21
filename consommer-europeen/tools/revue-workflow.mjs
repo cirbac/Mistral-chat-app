@@ -1,5 +1,5 @@
 import { execFileSync } from 'node:child_process';
-import { writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 
 const args = process.argv.slice(2);
 const option = (name, fallback) => {
@@ -9,6 +9,7 @@ const option = (name, fallback) => {
 const repo = option('--repo', process.env.GITHUB_REPOSITORY);
 const date = option('--date', new Date().toISOString().slice(0, 10));
 const output = option('--output', '/tmp/revue-workflow.md');
+const alertesPath = option('--alertes', '');
 if (!repo) throw new Error('Dépôt GitHub requis via --repo ou GITHUB_REPOSITORY.');
 if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error(`Date invalide : ${date}`);
 
@@ -102,6 +103,14 @@ if (!dayRuns.length) {
   flags.add('missing');
   findings.push(`Aucune exécution CI, aperçu ou travail quotidien créée le ${date}.`);
 }
+if (alertesPath) {
+  const alertes = JSON.parse(readFileSync(alertesPath, 'utf8'));
+  for (const alerte of alertes.alerts || []) {
+    flags.add('noop');
+    const lien = alerte.lastRunUrl ? ` ([dernier run](${alerte.lastRunUrl}))` : '';
+    findings.push(`Phase **${alerte.phase}** : **${alerte.consecutive} exécutions planifiées consécutives sans modification**${lien}.`);
+  }
+}
 
 if (!findings.length) findings.push('Aucune anomalie détectée.');
 
@@ -111,6 +120,7 @@ if (flags.has('delayed') || flags.has('missing')) recommendations.push('Examiner
 if (flags.has('duplicated')) recommendations.push('Limiter les relances manuelles d’une phase déjà exécutée et conserver la déduplication des issues quotidiennes.');
 if (flags.has('long')) recommendations.push('Mesurer l’apport d’un cache npm et conserver un checkout Git limité aux refs nécessaires.');
 if (flags.has('unidentified')) recommendations.push('À partir des runs avec le nouveau titre, utiliser le cron affiché pour fiabiliser le prochain rapport.');
+if (flags.has('noop')) recommendations.push('Alimenter les phases no-op avec des candidats sourcés et validés, ou les suspendre explicitement ; ne pas augmenter leurs quotas sans stock pertinent.');
 if (!recommendations.length) recommendations.push('Aucune anomalie détectée : conserver la configuration et comparer les prochaines revues pour repérer une dérive.');
 
 const report = [

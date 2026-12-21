@@ -28,6 +28,10 @@ jobs:
           npm run build
           node --check tools/lot-quotidien.mjs
           node --check tools/revue-workflow.mjs
+          node --check tools/rapport-quotidien.mjs
+          node --check tools/alertes-noop.mjs
+          node --check tools/audit-cyber.mjs
+          node tools/test-reporting-quotidien.mjs
       - name: Tests de pertinence de la recherche (consommer-europeen)
         if: hashFiles('consommer-europeen/package.json') != ''
         working-directory: consommer-europeen
