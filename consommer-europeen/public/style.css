@@ -2357,7 +2357,8 @@ body.hero-compact .pref-summary-title { font-size: var(--fs-12); }
   .hero-copy h1 { font-size: 1.9rem; }
   .hero-copy .hero-stats { width: 100%; justify-content: center; border-radius: var(--r-carte); font-size: var(--fs-12); }
   .hero-search-panel { padding: 16px; border-radius: 14px; }
-  .modal-card.detail-card { width: 94vw; max-height: 90vh; padding: 20px; }
+  .modal { padding: 0; align-items: flex-end; }
+  .modal-card.detail-card { width: 100%; max-height: 96dvh; padding: 20px 18px 32px; border-radius: 18px 18px 0 0; }
   .home-actions, .status-legend { grid-template-columns: 1fr; }
   .intro-panel, .trust-panel { padding: 18px; }
   .pref-summary-actions { width: 100%; flex-wrap: wrap; }
@@ -2536,3 +2537,20 @@ html, body { overflow-x: clip; }
 }
 .search-examples-label { text-transform: none; letter-spacing: 0.02em; font-size: var(--fs-12); }
 .search-example { align-items: center; line-height: 1; }
+
+/* --- Fiche mobile : aération (anti "hyper compressé") -------------------- */
+@media (max-width: 600px) {
+  .detail h3 { margin: 26px 0 12px; }
+  .detail dl.en-bref-v2 { gap: 6px 12px; font-size: var(--fs-16); padding: 16px; }
+  .detail .fiche-texte, .detail .fiche-histoire, .detail .sources, .detail .fiche-liens { padding: 16px; }
+  .detail .sources li { padding: 8px 10px; margin-bottom: 8px; }
+  .fiche-head { gap: 12px; }
+  .fiche-logo { width: 48px; height: 48px; }
+  .fiche-statut { padding: 16px; gap: 12px; }
+  .fiche-statut-libelle { font-size: var(--fs-16); }
+  .alt-grille { grid-template-columns: 1fr; }
+  .alt-carte { padding: 12px 14px; }
+  .detail-close { top: 12px; right: 12px; }
+  .carte.carte-v2 { padding: 16px; gap: 12px; }
+  .verif-hit { padding: 10px 12px; }
+}
