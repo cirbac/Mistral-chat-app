@@ -527,6 +527,27 @@ app.get('/api/off/barcode/:code', async (req, res) => {
   }
 });
 
+const statsPath = path.join(dataDir, 'stats.json');
+let stats: Record<string, Record<string, number>> = {};
+try { stats = JSON.parse(readFileSync(statsPath, 'utf8')); } catch {}
+function bumpStats(type: string) {
+  const j = new Date().toISOString().slice(0, 10);
+  stats[j] = stats[j] || {};
+  stats[j][type] = (stats[j][type] || 0) + 1;
+  try { writeFileSync(statsPath, JSON.stringify(stats, null, 1) + '\n'); } catch {}
+}
+app.post('/api/stats', (req, res) => {
+  const t = String(req.body?.type ?? '');
+  if (['vue', 'recherche', 'verif', 'contestation', 'scan'].includes(t)) bumpStats(t);
+  res.json({ ok: true });
+});
+app.get('/api/admin/stats', (req, res) => {
+  if (!requireAdmin(req, res)) return;
+  const totaux: Record<string, number> = {};
+  for (const j of Object.values(stats)) for (const [k, v] of Object.entries(j)) totaux[k] = (totaux[k] || 0) + v;
+  res.json({ jours: stats, totaux, groupes: secteurs.reduce((a, x) => a + x.groupes.length, 0), sources: Object.keys(sources).length });
+});
+
 app.get('/api/meta', (_req, res) => {
   res.json({
     meta: grille.meta,

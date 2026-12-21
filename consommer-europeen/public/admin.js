@@ -207,3 +207,12 @@ function initForm(meta) {
   initForm(meta);
   load(meta);
 })();
+
+document.getElementById('btn-stats')?.addEventListener('click', async () => {
+  const out = document.getElementById('stats-out');
+  out.textContent = 'Chargement…';
+  try {
+    const d = await api('/api/admin/stats');
+    out.textContent = JSON.stringify(d, null, 1);
+  } catch (e) { out.textContent = e.message; }
+});
