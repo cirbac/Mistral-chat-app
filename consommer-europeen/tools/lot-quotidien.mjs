@@ -75,6 +75,9 @@ console.log(`Phase ${PHASE} : ${lot.length} marque(s) (${dispo.length} restantes
 const ext = {};
 const src = {};
 const prod = {};
+let keywordAdditions = 0;
+let productAdditions = 0;
+let enrichAdditions = 0;
 const mots = JSON.parse(readFileSync(join(dataDir, 'mots-cles-marques.json'), 'utf8'));
 const enr = JSON.parse(readFileSync(join(dataDir, 'marques-enrichies.json'), 'utf8'));
 const aujourdhui = new Date().toISOString().slice(0, 10);
@@ -133,8 +136,16 @@ for (const e of lot) {
   }
   (ext[e.num] ??= { groupes: [] }).groupes.push(g);
   if (g.produits.length) prod[gid] = g.produits;
-  if (e.motsCles?.length) mots[gid] = e.motsCles.map((k) => String(k).trim().toLowerCase()).filter(Boolean);
-  if (e.enrich) enr[gid] = e.enrich;
+  productAdditions += g.produits.length;
+  if (e.motsCles?.length) {
+    const add = e.motsCles.map((k) => String(k).trim().toLowerCase()).filter(Boolean);
+    mots[gid] = [...new Set(add)];
+    keywordAdditions += new Set(add.map(normTxt)).size;
+  }
+  if (e.enrich) {
+    enr[gid] = e.enrich;
+    enrichAdditions++;
+  }
   e.fait = true;
   e.faitLe = aujourdhui;
 }
@@ -168,14 +179,18 @@ if (existsSync(amelPath) && PHASE !== 'marques') {
       if (!String(gg.commentaire ?? '').includes(tag)) gg.commentaire = (String(gg.commentaire ?? '') + ' ' + tag).trim();
       amelResume.push('source #' + nextSource + ' → ' + gg.groupe);
     } else if (t.type === 'motsCles' && Array.isArray(t.mots)) {
-      const add = t.mots.map((k) => String(k).trim().toLowerCase()).filter((k) => k.length >= 2 && k.length <= 40);
+      const existantes = new Set([...(mots[t.gid] ?? []), ...(gg.aliases ?? [])].map(normTxt));
+      const add = [...new Map(t.mots.map((k) => String(k).trim().toLowerCase()).filter((k) => k.length >= 2 && k.length <= 40).map((k) => [normTxt(k), k])).values()]
+        .filter((k) => !existantes.has(normTxt(k)));
       if (add.length) {
         mots[t.gid] = [...new Set([...(mots[t.gid] ?? []), ...add])];
         gg.aliases = [...new Set([...(gg.aliases ?? []), ...add])];
+        keywordAdditions += add.length;
         amelResume.push('mots-clés +' + add.length + ' → ' + gg.groupe);
       }
     } else if ((t.type === 'enrich' || t.type === 'fiche') && t.domaine) {
       enr[t.gid] = { ...enr[t.gid], domaine: String(t.domaine).slice(0, 60), histoire: String(t.histoire ?? '').slice(0, 400) };
+      enrichAdditions++;
       amelResume.push('enrich → ' + gg.groupe);
     } else if (t.type === 'produits' && Array.isArray(t.produits)) {
       gg.produits = gg.produits ?? [];
@@ -190,6 +205,7 @@ if (existsSync(amelPath) && PHASE !== 'marques') {
         gg.produits.push({ id: pid, nom: pn, assemblage: pr.assemblage ? String(pr.assemblage).slice(0, 80) : null, origine_pieces: pr.origine_pieces ? String(pr.origine_pieces).slice(0, 80) : null, certifications: Array.isArray(pr.certifications) ? pr.certifications : [], note: pr.note ? String(pr.note).slice(0, 300) : '' });
         n++;
       }
+      productAdditions += n;
       if (n) amelResume.push('+' + n + ' produit(s) → ' + gg.groupe);
     }
     t.fait = true;
@@ -210,6 +226,16 @@ writeFileSync(join(dataDir, 'mots-cles-marques.json'), JSON.stringify(mots, null
 writeFileSync(join(dataDir, 'marques-enrichies.json'), JSON.stringify(enr, null, 1) + '\n');
 writeFileSync(planPath, JSON.stringify(plan, null, 1) + '\n');
 console.log(`Fichiers écrits : extensions-lot${lotTag}.json (${Object.values(ext).reduce((a, b) => a + b.groupes.length, 0)} groupes), sources-lot${lotTag}.json (${Object.keys(src).length} sources), produits-lot${lotTag}.json (${Object.keys(prod).length} groupes avec produits)`);
+const metriques = {
+  marques: lot.length,
+  taches: amelFaites,
+  sources: Object.keys(src).length,
+  produits: productAdditions,
+  motsCles: keywordAdditions,
+  enrichissements: enrichAdditions,
+  noOp: lot.length === 0 && productAdditions === 0 && keywordAdditions === 0 && enrichAdditions === 0 && Object.keys(src).length === 0,
+};
+writeFileSync('/tmp/phase-metrics.json', JSON.stringify(metriques, null, 2) + '\n');
 
 console.log('--- validation : check:data ---');
 execSync('node tools/check-data.mjs', { cwd: root, stdio: 'inherit' });
@@ -234,6 +260,13 @@ ${lot.length} marque(s) piochées dans \`data/plan-ajouts.json\` (${dispo.length
 ${lot.map((e) => `- **${e.groupe.groupe}** (${e.num}${e.groupe.siege_pays ? ', ' + e.groupe.siege_pays : ''}, ${e.groupe.statut})${(e.produits ?? []).length ? ` — ${(e.produits ?? []).length} produit(s)` : ''}`).join('\n')}
 
 Fichiers : \`extensions-lot${lotTag}.json\`, \`sources-lot${lotTag}.json\`, \`produits-lot${lotTag}.json\` + améliorations (sources/mots-clés/enrich/produits) depuis \`plan-ameliorations.json\` + mots-clés + enrichissements + plan marqué fait.
+
+## Métriques réelles
+- Marques : ${lot.length}
+- Sources : ${Object.keys(src).length}
+- Produits : ${productAdditions}
+- Nouvelles associations de mots-clés : ${keywordAdditions}
+- Enrichissements : ${enrichAdditions}
 
 ## Vérification (CI)
 - check:data, build tsc, tests recherche 67/67 (lancés aussi en local avant commit)

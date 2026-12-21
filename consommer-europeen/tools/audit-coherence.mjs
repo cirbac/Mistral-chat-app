@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dataDir = join(root, 'data');
 const FIX = process.argv.includes('--fix');
+const CAP_PAR_TYPE = Math.max(1, Number.parseInt(process.env.AUDIT_CAP_PAR_TYPE || '40', 10) || 40);
 
 const secteurs = readdirSync(dataDir).filter((f) => /^secteurs-.*\.json$/.test(f)).sort()
   .flatMap((f) => JSON.parse(readFileSync(join(dataDir, f), 'utf8')));
@@ -94,16 +95,28 @@ console.log('=== AUDIT COHÉRENCE' + (FIX ? ' (--fix)' : '') + ' ===');
 console.log('groupes: ' + all.length + ' | incohérences statut/siège: ' + rapport.incoherences.length + ' | marques vides: ' + rapport.marquesVides.length + ' | ids produits en double: ' + rapport.produitsDoublons + ' | tâches potentielles: ' + taches.length);
 for (const x of rapport.incoherences.slice(0, 20)) console.log('  ! ' + x);
 
+let tachesEcrites = 0;
 if (FIX) {
   for (const f of touched) writeFileSync(join(dataDir, f), JSON.stringify(JSON.parse(readFileSync(join(dataDir, f), 'utf8')), null, 1) + '\n');
   for (const [f, data] of dirtyProd) writeFileSync(join(dataDir, f), JSON.stringify(data, null, 1) + '\n');
   const perType = {};
   const tachesCap = [];
-  for (const t of taches) { const c = (perType[t.type] = (perType[t.type] || 0) + 1); if (c <= 40) tachesCap.push(t); }
+  for (const t of taches) { const c = (perType[t.type] = (perType[t.type] || 0) + 1); if (c <= CAP_PAR_TYPE) tachesCap.push(t); }
+  tachesEcrites = tachesCap.length;
   if (tachesCap.length) writeFileSync(amelPath, JSON.stringify([...amel, ...tachesCap], null, 1) + '\n');
   if (fixes.length || dirtyProd.size || tachesCap.length) {
-    console.log('Fix appliqués : ' + fixes.length + ' marques, ' + dirtyProd.size + ' fichiers produits dédupliqués, ' + tachesCap.length + ' tâches ajoutées (cap 40/type)');
+    console.log('Fix appliqués : ' + fixes.length + ' marques, ' + dirtyProd.size + ' fichiers produits dédupliqués, ' + tachesCap.length + ' tâches ajoutées (cap ' + CAP_PAR_TYPE + '/type)');
   } else {
     console.log('Aucun fix nécessaire.');
   }
 }
+writeFileSync('/tmp/phase-metrics.json', JSON.stringify({
+  incoherences: rapport.incoherences.length,
+  marquesCorrigees: fixes.length,
+  fichiersProduitsDedupliques: dirtyProd.size,
+  produitsDoublons: rapport.produitsDoublons,
+  tachesPotentielles: taches.length,
+  tachesEcrites,
+  capParType: CAP_PAR_TYPE,
+  noOp: fixes.length === 0 && dirtyProd.size === 0 && tachesEcrites === 0,
+}, null, 2) + '\n');

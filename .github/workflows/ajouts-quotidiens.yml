@@ -142,7 +142,9 @@ jobs:
             } > /tmp/lot-body.md
           fi
           git push -u origin "$BRANCH"
-          gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$BRANCH" --title "$(cat /tmp/lot-titre.txt)" --body-file /tmp/lot-body.md
+          PR_URL=$(gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$BRANCH" --title "$(cat /tmp/lot-titre.txt)" --body-file /tmp/lot-body.md)
+          printf '%s\n' "$PR_URL" > /tmp/pr-url.txt
+          printf '%s\n' "$PR_URL"
           gh workflow run ci.yml --repo "$GITHUB_REPOSITORY" --ref "$BRANCH"
           echo "PR créée et CI déclenchée pour $BRANCH ; la fusion sur main aura lieu après les contrôles."
 
@@ -167,10 +169,19 @@ jobs:
           CODE=$?
           set -e
           cat /tmp/cyber.txt
-          if [ "$CODE" -ne 0 ]; then
-            gh issue create --repo "$GITHUB_REPOSITORY" --title "🛡️ Audit cyber $(date -u +%F) — findings détectés" --body-file /tmp/cyber.txt || echo "issue non créée"
+          DAY=$(date -u +%F)
+          FINDINGS=$(jq '.findings.total // 0' /tmp/phase-metrics.json)
+          if [ "$FINDINGS" -gt 0 ]; then
+            TITLE_PREFIX="🛡️ Audit cyber $DAY"
+            gh issue list --repo "$GITHUB_REPOSITORY" --state all --limit 100 --json number,title > /tmp/issues-cyber.json
+            EXISTING=$(jq -r --arg prefix "$TITLE_PREFIX" '[.[] | select(.title | startswith($prefix)) | .number][0] // empty' /tmp/issues-cyber.json)
+            if [ -z "$EXISTING" ]; then
+              gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE_PREFIX — $FINDINGS finding(s)" --body-file /tmp/cyber.txt
+            else
+              echo "Audit cyber déjà enregistré pour le $DAY : issue #$EXISTING"
+            fi
           else
-            echo "Audit cyber clean — aucune issue."
+            echo "Audit cyber : aucun finding."
           fi
           exit "$CODE"
 
@@ -192,7 +203,8 @@ jobs:
             sleep 1
           done
           node tools/test-recherche.mjs http://localhost:3987 --strict | tee /tmp/tests.txt
-          META=$(node -e "fetch('http://localhost:3987/api/meta').then(r=>r.json()).then(m=>console.log(m.nbGroupes+' groupes, '+m.nbProduits+' produits, '+m.nbSources+' sources')).catch(()=>console.log('?'))")
+          META=$(node -e "fetch('http://localhost:3987/api/meta').then(r=>r.json()).then(m=>{require('fs').writeFileSync('/tmp/revue-meta.json',JSON.stringify(m));console.log(m.nbGroupes+' groupes, '+m.nbProduits+' produits, '+m.nbSources+' sources')}).catch(()=>console.log('?'))")
+          jq -n --slurpfile meta /tmp/revue-meta.json --arg check "$(tail -1 /tmp/checkdata.txt)" --arg tests "$(tail -1 /tmp/tests.txt)" '{meta:$meta[0],check:$check,tests:$tests}' > /tmp/phase-metrics.json
           DAY=$(date -u +%F)
           TITLE_PREFIX="Revue quotidienne $DAY"
           gh issue list --repo "$GITHUB_REPOSITORY" --state all --limit 100 --json number,title > /tmp/issues.json
@@ -207,8 +219,10 @@ jobs:
             echo "- Métriques : $META"
             echo "- check:data : $(tail -1 /tmp/checkdata.txt)"
             echo "- tests recherche : $(tail -1 /tmp/tests.txt)"
+            echo "- Run : $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo "- Artefact de phase : quotidien-revue-$GITHUB_RUN_ID (rétention 30 jours)"
             echo ""
-            echo "Pistes d'amélioration mécaniques/features à creuser : recherche (synonymes, poids), fiche marque (alternatives européennes, historique des statuts), perf (cache, compression), admin (import CSV), accessibilité, PWA, SEO par marque, open data."
+            echo "Les alertes no-op, les retards et les échecs sont consolidés dans la revue d’optimisation de 23:00."
           } > /tmp/revue.md
           gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE_PREFIX — $META" --body-file /tmp/revue.md
 
@@ -220,7 +234,8 @@ jobs:
         run: |
           set -euo pipefail
           DAY=$(date -u +%F)
-          node tools/revue-workflow.mjs --repo "$GITHUB_REPOSITORY" --date "$DAY" --output /tmp/revue-workflow.md
+          node tools/alertes-noop.mjs --repo "$GITHUB_REPOSITORY" --output /tmp/alertes-noop.json
+          node tools/revue-workflow.mjs --repo "$GITHUB_REPOSITORY" --date "$DAY" --output /tmp/revue-workflow.md --alertes /tmp/alertes-noop.json
           cat /tmp/revue-workflow.md >> "$GITHUB_STEP_SUMMARY"
           TITLE_PREFIX="Optimisation du workflow quotidien $DAY"
           gh issue list --repo "$GITHUB_REPOSITORY" --state all --limit 100 --json number,title > /tmp/issues-workflow.json
@@ -230,3 +245,19 @@ jobs:
             exit 0
           fi
           gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE_PREFIX" --body-file /tmp/revue-workflow.md
+
+      - name: Publier le rapport de phase
+        if: always() && env.PHASE != ''
+        working-directory: consommer-europeen
+        env:
+          JOB_STATUS: ${{ job.status }}
+        run: node tools/rapport-quotidien.mjs --phase "$PHASE" --status "$JOB_STATUS" --event "$GITHUB_EVENT_NAME"
+
+      - name: Archiver le rapport de phase
+        if: always() && env.PHASE != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: quotidien-${{ env.PHASE }}-${{ github.run_id }}
+          path: consommer-europeen/rapports/quotidien/rapport.json
+          retention-days: 30
+          if-no-files-found: error
