@@ -100,7 +100,7 @@ try {
     const r = el.getBoundingClientRect();
     return `${Math.round(r.width)}x${Math.round(r.height)} display=${cs.display} opacity=${cs.opacity}`;
   });
-  verifier('Bureau : symbole européen (étoiles) visible dans le hero', /^[1-9]\d{2,}x[1-9]\d{2,}/.test(starsBureau) && !/display=none/.test(starsBureau) && !/opacity=0/.test(starsBureau), starsBureau);
+  verifier('Bureau : symbole européen (étoiles) visible dans le hero', /^[1-9]\d{2,}x[1-9]\d{2,}/.test(starsBureau) && !/display=none/.test(starsBureau) && !/opacity=0(\.0+)?$/.test(starsBureau), starsBureau);
   const seg = await p.evaluate(() => {
     const s = document.querySelector('#pref-seg');
     const actif = s?.querySelector('button[aria-pressed="true"]');
