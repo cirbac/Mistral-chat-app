@@ -512,7 +512,7 @@ app.get('/api/off/barcode/:code', async (req, res) => {
   if (code.length < 8) { res.status(400).json({ error: 'Code-barres invalide (8 chiffres min.).' }); return; }
   try {
     const fields = 'code,product_name,brands,quantity,nutriscore_grade,ecoscore_grade,nova_group,image_front_url,url';
-    const r = await fetch('https://world.openfoodfacts.org/api/v0/product/' + code + '.json?fields=' + fields, { headers: { 'User-Agent': 'CirbaConsult/1.0 (contact alexis.abric@cirbaconsult.com)' } });
+    const r = await fetch('https://world.openfoodfacts.org/api/v0/product/' + code + '.json?fields=' + fields, { headers: { 'User-Agent': 'CirbaConsult/1.0 (contact admin@sirbaconsul.com)' } });
     if (r.status !== 200) { res.json({ disponible: false }); return; }
     const j = (await r.json()) as { status?: number; product?: Record<string, unknown> };
     if (j.status !== 1 || !j.product) { res.json({ disponible: false }); return; }
@@ -1203,7 +1203,7 @@ app.get('/api/produits/:id/off', async (req, res) => {
       try {
         const r = await fetch(
           `https://world.openfoodfacts.org/api/v0/product/${code}.json?fields=${fields}`,
-          { headers: { 'User-Agent': 'CirbaConsult/1.0 (contact alexis.abric@cirbaconsult.com)' } },
+          { headers: { 'User-Agent': 'CirbaConsult/1.0 (contact admin@sirbaconsul.com)' } },
         );
         if (r.status === 200) {
           const j = (await r.json()) as { status?: number; product?: Record<string, unknown> };
