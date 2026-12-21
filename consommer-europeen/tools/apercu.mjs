@@ -93,6 +93,14 @@ try {
   const p = await nouvellePage(navigateur);
   await p.goto(`${BASE}/`, { waitUntil: 'networkidle' });
   captures.push(await capture(p, '01-accueil-bureau'));
+  const starsBureau = await p.evaluate(() => {
+    const el = document.querySelector('.hero-stars');
+    if (!el) return 'absent';
+    const cs = getComputedStyle(el);
+    const r = el.getBoundingClientRect();
+    return `${Math.round(r.width)}x${Math.round(r.height)} display=${cs.display} opacity=${cs.opacity}`;
+  });
+  verifier('Bureau : symbole européen (étoiles) visible dans le hero', /^[1-9]\d{2,}x[1-9]\d{2,}/.test(starsBureau) && !/display=none/.test(starsBureau) && !/opacity=0/.test(starsBureau), starsBureau);
   const seg = await p.evaluate(() => {
     const s = document.querySelector('#pref-seg');
     const actif = s?.querySelector('button[aria-pressed="true"]');
@@ -191,11 +199,11 @@ try {
   const mob = await m.evaluate(() => ({
     segCache: !document.querySelector('#pref-seg') || getComputedStyle(document.querySelector('#pref-seg')).display === 'none',
     selectVisible: getComputedStyle(document.querySelector('.topbar-pref')).display !== 'none',
-    etoiles: getComputedStyle(document.querySelector('.hero')).backgroundSize,
+    etoiles: (() => { const el = document.querySelector('.hero-stars'); if (!el) return 'absent'; const cs = getComputedStyle(el); const r = el.getBoundingClientRect(); return `${Math.round(r.width)}x${Math.round(r.height)} display=${cs.display}`; })(),
     debord: document.scrollingElement.scrollWidth - window.innerWidth,
   }));
   verifier('Mobile : liste déroulante à la place du sélecteur segmenté', mob.segCache && mob.selectVisible);
-  verifier('Mobile : étoiles du héros conservées', !/0px 0px/.test(mob.etoiles), mob.etoiles);
+  verifier('Mobile : étoiles du héros conservées (64 px)', /^64x64/.test(mob.etoiles) && !/display=none/.test(mob.etoiles), mob.etoiles);
   verifier('Mobile : pas de défilement horizontal (accueil)', mob.debord <= 0, `${mob.debord} px`);
   await rechercher(m, 'smartphone');
   captures.push(await capture(m, '07-resultats-mobile', true));
