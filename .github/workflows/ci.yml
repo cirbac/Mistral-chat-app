@@ -5,6 +5,11 @@ on:
     branches: [main, 'vibe/*']
   pull_request:
     branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: read
 
 jobs:
   build:
@@ -21,6 +26,8 @@ jobs:
           npm ci
           npm run check:data
           npm run build
+          node --check tools/lot-quotidien.mjs
+          node --check tools/revue-workflow.mjs
       - name: Tests de pertinence de la recherche (consommer-europeen)
         if: hashFiles('consommer-europeen/package.json') != ''
         working-directory: consommer-europeen
@@ -33,3 +40,25 @@ jobs:
         run: |
           npm ci
           npm run build
+
+  merge-automatique:
+    if: github.event_name == 'workflow_dispatch' && startsWith(github.ref_name, 'bot/')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Fusionner la PR automatique après une CI verte
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          PR_NUMBER=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --head "$BRANCH" --json number --jq '.[0].number // empty')
+          if [ -z "$PR_NUMBER" ]; then
+            echo "Aucune PR ouverte pour $BRANCH"
+            exit 1
+          fi
+          gh pr merge "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --merge
+          echo "PR #$PR_NUMBER fusionnée sur main après validation de la CI."

@@ -1,6 +1,7 @@
 name: Travail quotidien (phases)
+run-name: 'Travail quotidien — ${{ github.event.schedule || inputs.phase }}'
 
-# Séquence quotidienne (heures UTC, décalage GitHub ~+1h) :
+# Séquence quotidienne (heures UTC) :
 #   06:30 marques   → lot de nouvelles marques (plan-ajouts.json)
 #   11:30 produits  → batch de produits (plan-ameliorations.json, type=produits)
 #   13:30 fiches   → références, logos, sources, lien site des fiches (type=fiche)
@@ -8,6 +9,7 @@ name: Travail quotidien (phases)
 #   18:30 analyse   → audit cohérence + auto-fix + régénération des tâches manquantes
 #   20:00 cyber     → audit cybersécurité (npm audit, secrets, headers, 403 admin, rate-limit) + issue si findings
 #   21:00 revue     → check:data + build + tests 67/67 + issue de synthèse
+#   23:00 optimisation → revue des runs du jour + recommandations d’optimisation
 on:
   schedule:
     - cron: '30 6 * * *'
@@ -17,6 +19,7 @@ on:
     - cron: '30 18 * * *'
     - cron: '0 20 * * *'
     - cron: '0 21 * * *'
+    - cron: '0 23 * * *'
   workflow_dispatch:
     inputs:
       phase:
@@ -24,15 +27,21 @@ on:
         type: choice
         required: true
         default: marques
-        options: [marques, produits, fiches, motscles, analyse, cyber, revue]
+        options: [marques, produits, fiches, motscles, analyse, cyber, revue, optimisation]
       n:
         description: 'Nombre de marques (phase marques)'
         required: false
         default: '6'
 
 permissions:
+  actions: write
   contents: write
   issues: write
+  pull-requests: write
+
+concurrency:
+  group: travail-quotidien
+  cancel-in-progress: false
 
 jobs:
   travail:
@@ -40,7 +49,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 1
 
       - name: Identité git du bot
         run: |
@@ -56,53 +65,114 @@ jobs:
         run: npm ci
 
       - name: Déterminer la phase
-        run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "PHASE=${{ inputs.phase }}" >> "$GITHUB_ENV"
-            echo "N=${{ inputs.n }}" >> "$GITHUB_ENV"
-          else
-            HM=$((10#$(date -u +%H%M)))
-            if   (( HM >= 630  && HM < 900  )); then echo "PHASE=marques"  >> "$GITHUB_ENV"; echo "N=6" >> "$GITHUB_ENV"
-            elif (( HM >= 1130 && HM < 1330 )); then echo "PHASE=produits" >> "$GITHUB_ENV"; echo "N=6" >> "$GITHUB_ENV"
-            elif (( HM >= 1330 && HM < 1530 )); then echo "PHASE=fiches"   >> "$GITHUB_ENV"; echo "N=6" >> "$GITHUB_ENV"
-            elif (( HM >= 1530 && HM < 1830 )); then echo "PHASE=motscles" >> "$GITHUB_ENV"; echo "N=6" >> "$GITHUB_ENV"
-            elif (( HM >= 1830 && HM < 2000 )); then echo "PHASE=analyse"  >> "$GITHUB_ENV"; echo "N=6" >> "$GITHUB_ENV"
-            elif (( HM >= 2000 && HM < 2100 )); then echo "PHASE=cyber"    >> "$GITHUB_ENV"; echo "N=6" >> "$GITHUB_ENV"
-            elif (( HM >= 2100 && HM < 2400 )); then echo "PHASE=revue"    >> "$GITHUB_ENV"; echo "N=6" >> "$GITHUB_ENV"
-            fi
-          fi
-          echo "Phase du jour : $PHASE"
-
-      - name: Exécuter la phase (marques/produits/motscles/analyse)
-        if: env.PHASE != 'revue'
-        working-directory: consommer-europeen
         env:
-          LOT_DIRECT_MAIN: '1'
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          INPUT_PHASE: ${{ inputs.phase }}
+          INPUT_N: ${{ inputs.n }}
         run: |
+          set -euo pipefail
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            PHASE="$INPUT_PHASE"
+            N="$INPUT_N"
+          else
+            case "$SCHEDULE" in
+              '30 6 * * *') PHASE=marques ;;
+              '30 11 * * *') PHASE=produits ;;
+              '30 13 * * *') PHASE=fiches ;;
+              '30 15 * * *') PHASE=motscles ;;
+              '30 18 * * *') PHASE=analyse ;;
+              '0 20 * * *') PHASE=cyber ;;
+              '0 21 * * *') PHASE=revue ;;
+              '0 23 * * *') PHASE=optimisation ;;
+              *) echo "Cron inconnu : $SCHEDULE"; exit 1 ;;
+            esac
+            N=6
+          fi
+          case "$PHASE" in
+            marques|produits|fiches|motscles|analyse|cyber|revue|optimisation) ;;
+            *) echo "Phase inconnue : $PHASE"; exit 1 ;;
+          esac
+          echo "PHASE=$PHASE" >> "$GITHUB_ENV"
+          echo "N=$N" >> "$GITHUB_ENV"
+          echo "Phase : $PHASE (cron : ${SCHEDULE:-manuel})"
+
+      - name: Exécuter une phase de données
+        if: env.PHASE == 'marques' || env.PHASE == 'produits' || env.PHASE == 'fiches' || env.PHASE == 'motscles' || env.PHASE == 'analyse'
+        working-directory: consommer-europeen
+        run: |
+          set -euo pipefail
           if [ "$PHASE" = "analyse" ]; then
             node tools/audit-coherence.mjs --fix
           else
             node tools/lot-quotidien.mjs --phase "$PHASE" --n "$N"
           fi
 
-      - name: Passe cybersécurité (audit + issue si findings)
-        if: env.PHASE == 'cyber'
-        working-directory: consommer-europeen
-        continue-on-error: true
+      - name: Publier une PR et déclencher la CI
+        if: env.PHASE == 'marques' || env.PHASE == 'produits' || env.PHASE == 'fiches' || env.PHASE == 'motscles' || env.PHASE == 'analyse'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          set -euo pipefail
+          git fetch --depth=1 origin main:refs/remotes/origin/main
+          BRANCH=$(git branch --show-current)
+          if [ -n "$(git status --porcelain -- consommer-europeen/data)" ]; then
+            if [ ! -s /tmp/lot-titre.txt ]; then
+              printf 'Travail auto %s %s\n' "$PHASE" "$(date -u +%F)" > /tmp/lot-titre.txt
+            fi
+            if [ "$BRANCH" = "main" ]; then
+              BRANCH="bot/${PHASE}-$(date -u +%Y%m%d)-${GITHUB_RUN_ID}"
+              git checkout -B "$BRANCH"
+            fi
+            git add -- consommer-europeen/data
+            git commit -m "$(cat /tmp/lot-titre.txt)"
+          fi
+          if git diff --quiet origin/main...HEAD -- consommer-europeen/data; then
+            echo "Aucun changement pour la phase $PHASE — rien à publier."
+            exit 0
+          fi
+          if [ ! -s /tmp/lot-body.md ]; then
+            {
+              echo "## Lot automatique du $(date -u +%F)"
+              echo ""
+              echo "Phase \`$PHASE\`."
+              echo ""
+              echo "## Vérification (CI)"
+              echo "- check:data, build tsc et tests recherche avant fusion sur main"
+            } > /tmp/lot-body.md
+          fi
+          git push -u origin "$BRANCH"
+          gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$BRANCH" --title "$(cat /tmp/lot-titre.txt)" --body-file /tmp/lot-body.md
+          gh workflow run ci.yml --repo "$GITHUB_REPOSITORY" --ref "$BRANCH"
+          echo "PR créée et CI déclenchée pour $BRANCH ; la fusion sur main aura lieu après les contrôles."
+
+      - name: Passe cybersécurité (audit + issue si findings)
+        if: env.PHASE == 'cyber'
+        working-directory: consommer-europeen
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          npm run build
           PORT=3988 RL_LIMIT=100000 node dist/server.js > /tmp/cyber-server.log 2>&1 &
-          sleep 4
-          node tools/audit-cyber.mjs > /tmp/cyber.txt 2>&1; CODE=$?
-          kill %1 2>/dev/null || true
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:3988/healthz > /dev/null; then break; fi
+            if [ "$i" = 30 ]; then cat /tmp/cyber-server.log; exit 1; fi
+            sleep 1
+          done
+          set +e
+          node tools/audit-cyber.mjs > /tmp/cyber.txt 2>&1
+          CODE=$?
+          set -e
           cat /tmp/cyber.txt
-          if [ $CODE -ne 0 ]; then
-            gh issue create --repo "$GITHUB_REPOSITORY" --title "🛡️ Audit cyber $(date -u +%Y-%m-%d) — findings détectés" --body-file /tmp/cyber.txt || echo "issue non créée"
+          if [ "$CODE" -ne 0 ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "🛡️ Audit cyber $(date -u +%F) — findings détectés" --body-file /tmp/cyber.txt || echo "issue non créée"
           else
             echo "Audit cyber clean — aucune issue."
           fi
-          exit 0
+          exit "$CODE"
 
       - name: Revue (tests + métriques + issue de synthèse)
         if: env.PHASE == 'revue'
@@ -110,15 +180,29 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          set -euo pipefail
           node tools/check-data.mjs | tee /tmp/checkdata.txt
-          rm -rf dist && npx tsc
+          npm run build
           PORT=3987 RL_LIMIT=100000 node dist/server.js > /tmp/revue-server.log 2>&1 &
-          sleep 4
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:3987/healthz > /dev/null; then break; fi
+            if [ "$i" = 30 ]; then cat /tmp/revue-server.log; exit 1; fi
+            sleep 1
+          done
           node tools/test-recherche.mjs http://localhost:3987 --strict | tee /tmp/tests.txt
           META=$(node -e "fetch('http://localhost:3987/api/meta').then(r=>r.json()).then(m=>console.log(m.nbGroupes+' groupes, '+m.nbProduits+' produits, '+m.nbSources+' sources')).catch(()=>console.log('?'))")
-          kill %1 2>/dev/null || true
+          DAY=$(date -u +%F)
+          TITLE_PREFIX="Revue quotidienne $DAY"
+          gh issue list --repo "$GITHUB_REPOSITORY" --state all --limit 100 --json number,title > /tmp/issues.json
+          EXISTING=$(jq -r --arg prefix "$TITLE_PREFIX" '[.[] | select(.title | startswith($prefix)) | .number][0] // empty' /tmp/issues.json)
+          if [ -n "$EXISTING" ]; then
+            echo "Revue déjà enregistrée pour le $DAY : issue #$EXISTING"
+            exit 0
+          fi
           {
-            echo "## Revue quotidienne du $(date -u +%Y-%m-%d)"
+            echo "## Revue quotidienne du $DAY"
             echo ""
             echo "- Métriques : $META"
             echo "- check:data : $(tail -1 /tmp/checkdata.txt)"
@@ -126,18 +210,23 @@ jobs:
             echo ""
             echo "Pistes d'amélioration mécaniques/features à creuser : recherche (synonymes, poids), fiche marque (alternatives européennes, historique des statuts), perf (cache, compression), admin (import CSV), accessibilité, PWA, SEO par marque, open data."
           } > /tmp/revue.md
-          gh issue create --repo "$GITHUB_REPOSITORY" --title "Revue quotidienne $(date -u +%Y-%m-%d) — $META" --body-file /tmp/revue.md || echo "issue non créée (permissions ?)"
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE_PREFIX — $META" --body-file /tmp/revue.md
 
-      - name: Push direct sur main (sauf revue/cyber)
-        if: env.PHASE != 'revue' && env.PHASE != 'cyber'
+      - name: Optimiser le workflow (revue des exécutions)
+        if: env.PHASE == 'optimisation'
+        working-directory: consommer-europeen
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if git diff --quiet HEAD origin/main -- consommer-europeen/data; then
-            echo "Aucun changement pour la phase $PHASE — rien à pousser."
+          set -euo pipefail
+          DAY=$(date -u +%F)
+          node tools/revue-workflow.mjs --repo "$GITHUB_REPOSITORY" --date "$DAY" --output /tmp/revue-workflow.md
+          cat /tmp/revue-workflow.md >> "$GITHUB_STEP_SUMMARY"
+          TITLE_PREFIX="Optimisation du workflow quotidien $DAY"
+          gh issue list --repo "$GITHUB_REPOSITORY" --state all --limit 100 --json number,title > /tmp/issues-workflow.json
+          EXISTING=$(jq -r --arg prefix "$TITLE_PREFIX" '[.[] | select(.title | startswith($prefix)) | .number][0] // empty' /tmp/issues-workflow.json)
+          if [ -n "$EXISTING" ]; then
+            echo "Revue d’optimisation déjà enregistrée pour le $DAY : issue #$EXISTING"
             exit 0
           fi
-          if git push origin HEAD:main; then
-            echo "Phase $PHASE poussée sur main — CI (push) + Render auto-deploy."
-          else
-            echo "Push main refusé — branche bot de secours."
-            git push -u origin HEAD:bot/phase-${PHASE}-$(date +%Y%m%d)
-          fi
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE_PREFIX" --body-file /tmp/revue-workflow.md
