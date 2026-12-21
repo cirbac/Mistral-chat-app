@@ -2492,5 +2492,5 @@ html, body { overflow-x: clip; }
 .scan-box { margin-top: 10px; display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
 
 /* --- i18n + historique --- */
-#lang-toggle { min-height: 32px; }
+#lang-toggle { min-height: 44px; padding: 6px 14px; }
 .histo-list { margin: 8px 0 0; padding-left: 18px; color: var(--texte-doux); font-size: var(--fs-14); line-height: 1.6; }
