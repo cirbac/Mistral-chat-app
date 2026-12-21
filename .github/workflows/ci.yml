@@ -36,6 +36,9 @@ jobs:
           node tools/test-fix-design.mjs
           node --check tools/mots-cles-quotidiens.mjs
           node tools/test-mots-cles-quotidiens.mjs
+          node --check tools/validation-contenus.mjs
+          node --check tools/audit-coherence.mjs
+          node tools/test-validation-contenus.mjs
           node tools/test-reporting-quotidien.mjs
       - name: Tests de pertinence de la recherche (consommer-europeen)
         if: hashFiles('consommer-europeen/package.json') != ''

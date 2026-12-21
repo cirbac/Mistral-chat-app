@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { tacheValidationRequise } from './validation-contenus.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dataDir = join(root, 'data');
@@ -18,7 +19,6 @@ for (const { data } of extDatas) {
   }
 }
 const all = secteurs.flatMap((s) => s.groupes.map((g) => ({ g, s })));
-const mots = JSON.parse(readFileSync(join(dataDir, 'mots-cles-marques.json'), 'utf8'));
 const enr = JSON.parse(readFileSync(join(dataDir, 'marques-enrichies.json'), 'utf8'));
 
 const gidFile = new Map();
@@ -32,7 +32,6 @@ for (const { f, data } of extDatas) {
 
 const UE = new Set(['FR','DE','IT','ES','NL','BE','PT','AT','SE','FI','DK','PL','CZ','SK','HU','RO','BG','HR','SI','EE','LV','LT','LU','IE','GR','CY','MT','GB','CH','NO','IS','MC','LI','SM','VA','AD']);
 const HD = new Set(['JP','KR','TW','CA']);
-const norm = (t) => String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 
 const rapport = { incoherences: [], marquesVides: [], produitsDoublons: 0, tachesAjoutees: 0 };
 const fixes = [];
@@ -69,24 +68,19 @@ for (const f of readdirSync(dataDir).filter((f) => /^produits-(phares|lot|masse)
 
 const amelPath = join(dataDir, 'plan-ameliorations.json');
 const amel = existsSync(amelPath) ? JSON.parse(readFileSync(amelPath, 'utf8')) : [];
-const deja = new Set(amel.map((t) => t.type + '|' + t.gid));
+const quarantainePath = join(dataDir, 'plan-ameliorations-quarantaine.json');
+const quarantaine = existsSync(quarantainePath) ? JSON.parse(readFileSync(quarantainePath, 'utf8')) : { version: 1, taches: [] };
+const deja = new Set([...amel, ...(quarantaine.taches ?? [])].map((t) => t.type + '|' + t.gid));
 const taches = [];
-for (const { g, s } of all) {
+for (const { g } of all) {
   if ((!g.sources || g.sources.length === 0) && !deja.has('source|' + g.id)) {
-    const wiki = 'https://fr.wikipedia.org/wiki/' + encodeURIComponent(g.groupe.replace(/ /g, '_').replace(/['’]/g, '%27'));
-    taches.push({ type: 'source', gid: g.id, texte: 'Wikipédie — ' + g.groupe + ' — ' + wiki, fait: false });
+    taches.push(tacheValidationRequise('source', g.id, 'Source officielle ou page Wikipedia existante à valider'));
   }
   if (!enr[g.id] && !deja.has('fiche|' + g.id) && !deja.has('enrich|' + g.id)) {
-    const slug = g.groupe.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '').slice(0, 24);
-    taches.push({ type: 'fiche', gid: g.id, domaine: slug + '.com', histoire: g.groupe + ' — référencé dans la grille v4 (11/10/2026). À compléter (siège : ' + g.siege + ').', fait: false });
-  }
-  const kws = new Set((mots[g.id] || []).map(norm));
-  const manquants = (s.keywords || []).map(norm).filter((k) => k.length >= 4 && !kws.has(k));
-  if (manquants.length >= 2 && !deja.has('motsCles|' + g.id)) {
-    taches.push({ type: 'motsCles', gid: g.id, mots: manquants.slice(0, 6), fait: false });
+    taches.push(tacheValidationRequise('fiche', g.id, 'Domaine officiel et histoire sourcée à valider'));
   }
   if ((!g.produits || g.produits.length === 0) && !deja.has('produits|' + g.id)) {
-    taches.push({ type: 'produits', gid: g.id, produits: [{ nom: g.groupe + ' — produit phare', note: 'À remplacer par un vrai produit phare sourcé.' }], fait: false });
+    taches.push(tacheValidationRequise('produits', g.id, 'Produit réel avec source officielle ou Open Food Facts requis'));
   }
 }
 rapport.tachesAjoutees = taches.length;
@@ -103,9 +97,9 @@ if (FIX) {
   const tachesCap = [];
   for (const t of taches) { const c = (perType[t.type] = (perType[t.type] || 0) + 1); if (c <= CAP_PAR_TYPE) tachesCap.push(t); }
   tachesEcrites = tachesCap.length;
-  if (tachesCap.length) writeFileSync(amelPath, JSON.stringify([...amel, ...tachesCap], null, 1) + '\n');
+  if (tachesCap.length) writeFileSync(quarantainePath, JSON.stringify({ ...quarantaine, taches: [...(quarantaine.taches ?? []), ...tachesCap] }, null, 1) + '\n');
   if (fixes.length || dirtyProd.size || tachesCap.length) {
-    console.log('Fix appliqués : ' + fixes.length + ' marques, ' + dirtyProd.size + ' fichiers produits dédupliqués, ' + tachesCap.length + ' tâches ajoutées (cap ' + CAP_PAR_TYPE + '/type)');
+    console.log('Fix appliqués : ' + fixes.length + ' marques, ' + dirtyProd.size + ' fichiers produits dédupliqués, ' + tachesCap.length + ' tâches placées en quarantaine (cap ' + CAP_PAR_TYPE + '/type)');
   } else {
     console.log('Aucun fix nécessaire.');
   }
@@ -117,6 +111,8 @@ writeFileSync('/tmp/phase-metrics.json', JSON.stringify({
   produitsDoublons: rapport.produitsDoublons,
   tachesPotentielles: taches.length,
   tachesEcrites,
+  tachesQuarantaine: tachesEcrites,
+  tachesPubliables: 0,
   capParType: CAP_PAR_TYPE,
   noOp: fixes.length === 0 && dirtyProd.size === 0 && tachesEcrites === 0,
 }, null, 2) + '\n');

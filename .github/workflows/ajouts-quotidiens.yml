@@ -2,11 +2,11 @@ name: Travail quotidien (phases)
 run-name: 'Travail quotidien — ${{ github.event.schedule || inputs.phase }}'
 
 # Séquence quotidienne (heures UTC) :
-#   06:30 marques   → lot de nouvelles marques (plan-ajouts.json)
-#   11:30 produits  → batch de produits (plan-ameliorations.json, type=produits)
-#   13:30 fiches   → références, logos, sources, lien site des fiches (type=fiche)
+#   06:30 marques   → candidats avec source et validation humaine, sinon suspension alertée
+#   11:30 produits  → produits Open Food Facts ou validation officielle/humaine, sinon suspension
+#   13:30 fiches   → URLs revérifiées et contenus validés ; placeholders quarantainés
 #   15:30 motscles  → jusqu’à 1 000 associations prouvées, avec alerte si le stock est insuffisant
-#   18:30 analyse   → audit cohérence + auto-fix + régénération des tâches manquantes
+#   18:30 analyse   → audit cohérence + déduplication + quarantaine, sans génération de contenu
 #   20:00 cyber     → audit cybersécurité (npm audit, secrets, headers, 403 admin, rate-limit) + issue si findings
 #   21:00 revue     → check:data + build + tests recherche stricts + issue de synthèse
 #   23:00 optimisation → revue des runs du jour + recommandations d’optimisation
@@ -97,6 +97,11 @@ jobs:
           echo "N=$N" >> "$GITHUB_ENV"
           echo "Phase : $PHASE (cron : ${SCHEDULE:-manuel})"
 
+      - name: Valider et quarantaiser les contenus
+        if: env.PHASE == 'marques' || env.PHASE == 'produits' || env.PHASE == 'fiches'
+        working-directory: consommer-europeen
+        run: node tools/validation-contenus.mjs
+
       - name: Exécuter une phase de données
         if: env.PHASE == 'marques' || env.PHASE == 'produits' || env.PHASE == 'fiches' || env.PHASE == 'motscles' || env.PHASE == 'analyse'
         working-directory: consommer-europeen
@@ -108,6 +113,34 @@ jobs:
             node tools/mots-cles-quotidiens.mjs --quota "${QUOTA_MOTS_CLES:-1000}"
           else
             node tools/lot-quotidien.mjs --phase "$PHASE" --n "$N"
+          fi
+
+      - name: Alerter si le stock validé est insuffisant
+        if: env.PHASE == 'marques' || env.PHASE == 'produits' || env.PHASE == 'fiches'
+        working-directory: consommer-europeen
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ "$(jq -r '.stockInsuffisant // false' /tmp/phase-metrics.json)" != "true" ]; then
+            exit 0
+          fi
+          TITLE_PREFIX="⚠️ Stock validé insuffisant — $PHASE"
+          {
+            echo "## Stock validé insuffisant pour la phase $PHASE le $(date -u +%F)"
+            echo ""
+            jq -r '"- Ajouts publiés : \(.ajouts // .taches // .marques // 0)\n- Sources : \(.sources // 0)\n- Produits : \(.produits // 0)\n- Enrichissements : \(.enrichissements // 0)\n- Candidats restants : \(.restants // 0)\n- Raison : \(.raison // "stock validé épuisé")"' /tmp/phase-metrics.json
+            echo ""
+            echo "La phase est suspendue tant que des candidats sourcés et validés ne sont pas disponibles. Aucun placeholder ne doit être publié pour maintenir artificiellement l’activité."
+            echo ""
+            echo "Run : $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          } > /tmp/alerte-stock.md
+          gh issue list --repo "$GITHUB_REPOSITORY" --state open --limit 100 --json number,title > /tmp/issues-stock.json
+          EXISTING=$(jq -r --arg prefix "$TITLE_PREFIX" '[.[] | select(.title | startswith($prefix)) | .number][0] // empty' /tmp/issues-stock.json)
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --repo "$GITHUB_REPOSITORY" --body-file /tmp/alerte-stock.md
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE_PREFIX" --body-file /tmp/alerte-stock.md
           fi
 
       - name: Alerter si le stock de mots-clés est insuffisant

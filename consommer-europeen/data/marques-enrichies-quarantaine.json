@@ -1,0 +1,13 @@
+{
+ "version": 1,
+ "entrees": {
+  "restauration-et-livraison-de-repas-five-guys": {
+   "domaine": "five guys.com",
+   "histoire": "Chaîne américaine de burgers fondée en 1986 en Virginie, connue pour ses frites fraîches et ses sauces.",
+   "quarantaine": {
+    "raison": "domaine-invalide",
+    "date": "2026-12-21"
+   }
+  }
+ }
+}

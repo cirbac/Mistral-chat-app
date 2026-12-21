@@ -284,7 +284,7 @@ try {
     topbar: (() => { const l = document.querySelector('.topbar-left').getBoundingClientRect(); const c = document.querySelector('.controls').getBoundingClientRect(); return { chevauche: c.left < l.right - 1, droite: c.right - window.innerWidth }; })(),
   }));
   verifier('Mobile : liste déroulante à la place du sélecteur segmenté', mob.segCache && mob.selectVisible);
-  verifier('Mobile : bannière étoiles bien visible (≥ 88 px)', /^([89]\d{2}|[1-9]\d{3})x/.test(mob.etoiles) && !/display=none/.test(mob.etoiles), mob.etoiles);
+  verifier('Mobile : bannière étoiles bien visible (≥ 88 px)', Number.parseInt(mob.etoiles, 10) >= 88 && !/display=none/.test(mob.etoiles), mob.etoiles);
   verifier('Mobile : pas de défilement horizontal (accueil)', mob.debord <= 0, `${mob.debord} px`);
   await auditerCollisions(m, 'Accueil mobile', '.hero-stars, .hero-copy h1, .hero-sub, .hero-stats, .hero-search-panel, .search-label, #search, .search-examples, #pref-summary');
   await auditerAxe(m, 'Accueil mobile');
