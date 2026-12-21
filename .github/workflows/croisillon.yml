@@ -1,0 +1,71 @@
+name: Croisillon GLEIF/Wikidata (hebdo)
+
+# Chaque dimanche 03:00 UTC : vérifie ~40 fiches contre GLEIF (pays du siège légal)
+# et Wikidata, met à jour data/croisillon.json, ajoute des tâches « verif » dans
+# plan-ameliorations.json, publie un artefact de rapport et ouvre une issue si
+# incohérences.
+on:
+  schedule:
+    - cron: '0 3 * * 0'
+  workflow_dispatch:
+    inputs:
+      n:
+        description: 'Nombre de fiches à vérifier'
+        required: false
+        default: '40'
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  croisillon:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Identité git du bot
+        run: |
+          git config user.name "vibe-bot"
+          git config user.email "vibe-bot@mistral.ai"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install
+        working-directory: consommer-europeen
+        run: npm ci
+
+      - name: Croisement GLEIF/Wikidata
+        working-directory: consommer-europeen
+        run: node tools/croisillon-gleif.mjs --n "${{ inputs.n || '40' }}" | tee /tmp/croisillon.txt
+
+      - name: Rapport en artefact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: croisillon-rapport
+          path: |
+            consommer-europeen/croisillon-rapport.md
+            consommer-europeen/data/croisillon.json
+          retention-days: 30
+
+      - name: Issue si incohérences + push main
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          BAD=$(grep -c 'incohérences cumulées: [1-9]' /tmp/croisillon.txt || true)
+          if [ "$BAD" -gt 0 ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "🔎 Croisillon GLEIF — incohérences détectées ($(date -u +%Y-%m-%d))" --body-file consommer-europeen/croisillon-rapport.md || true
+          fi
+          if git diff --quiet HEAD origin/main -- consommer-europeen/data; then
+            echo "Aucun changement de données."
+          else
+            git add consommer-europeen/data
+            git commit --no-gpg-sign -m "croisillon GLEIF/Wikidata $(date +%Y-%m-%d)" || true
+            git push origin HEAD:main || git push -u origin HEAD:bot/croisillon-$(date +%Y%m%d)
+          fi

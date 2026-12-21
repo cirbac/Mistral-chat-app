@@ -244,6 +244,19 @@ async function githubSaveAjouts() {
   }
 }
 
+async function githubCreateIssue(title: string, body: string) {
+  const token = process.env.GITHUB_TOKEN;
+  const repo = process.env.GITHUB_REPO;
+  if (!token || !repo) return;
+  try {
+    await fetch(`https://api.github.com/repos/${repo}/issues`, {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${token}`, 'User-Agent': 'CirbaConsult/1.0', 'Content-Type': 'application/json' },
+      body: JSON.stringify({ title: title.slice(0, 200), body: body.slice(0, 4000), labels: ['contestation'] }),
+    });
+  } catch {}
+}
+
 async function githubLoadAjouts() {
   const token = process.env.GITHUB_TOKEN;
   const repo = process.env.GITHUB_REPO;
@@ -378,6 +391,66 @@ app.use(
 
 app.get('/', (_req, res) => {
   res.sendFile(path.join(rootDir, 'public', 'index.html'));
+});
+
+app.get('/mentions-legales', (_req, res) => {
+  res.sendFile(path.join(rootDir, 'public', 'mentions-legales.html'));
+});
+
+app.get('/marque/:id', (req, res) => {
+  const id = String(req.params.id ?? '');
+  const g = secteurs.flatMap((s2) => s2.groupes).find((x) => x.id === id);
+  const html = readFileSync(path.join(rootDir, 'public', 'index.html'), 'utf8');
+  if (!g) {
+    res.status(404).setHeader('Content-Type', 'text/html; charset=utf-8').send(html);
+    return;
+  }
+  const st = (grille.statuts as { id: string; label: string }[]).find((x) => x.id === g.statut);
+  const label = st?.label ?? g.statut;
+  const desc = (g.commentaire || '').replace(/\[\d+(?:\s*,\s*\d+)*\]/g, '').replace(/\s+/g, ' ').trim().slice(0, 180) || (g.groupe + ' — contrôle ' + g.siege + ', statut « ' + label + ' ». Voir la fiche détaillée.');
+  const host = req.get('host') || 'consommer-europeen.onrender.com';
+  const proto = req.protocol || 'https';
+  const logoRel = existsSync(path.join(rootDir, 'public', 'assets', 'logos', g.id + '.png')) ? '/assets/logos/' + g.id + '.png' : (g.logo || '');
+  const ogImage = logoRel.startsWith('http') ? logoRel : proto + '://' + host + logoRel;
+  const url = proto + '://' + host + '/marque/' + encodeURIComponent(g.id);
+  const meta = [
+    '<meta property="og:type" content="website" />',
+    '<meta property="og:site_name" content="Consommer européen — Cirba Consult" />',
+    '<meta property="og:title" content="' + (g.groupe + ' — ' + label + ' | Consommer européen').replace(/"/g, '&quot;') + '" />',
+    '<meta property="og:description" content="' + desc.replace(/"/g, '&quot;') + '" />',
+    '<meta property="og:url" content="' + url + '" />',
+    ogImage ? '<meta property="og:image" content="' + ogImage + '" />' : '',
+    '<meta name="twitter:card" content="summary" />',
+    '<meta name="twitter:title" content="' + (g.groupe + ' — ' + label).replace(/"/g, '&quot;') + '" />',
+    '<meta name="twitter:description" content="' + desc.replace(/"/g, '&quot;') + '" />',
+    ogImage ? '<meta name="twitter:image" content="' + ogImage + '" />' : '',
+    '<link rel="canonical" href="' + url + '" />',
+  ].filter(Boolean).join('\n    ');
+  res.setHeader('Content-Type', 'text/html; charset=utf-8');
+  res.send(html.replace('</head>', '    ' + meta + '\n    <script>window.__MARQUE_ID=' + JSON.stringify(g.id) + ';</script>\n  </head>'));
+});
+
+const contestationsPath = path.join(dataDir, 'contestations.json');
+app.post('/api/contestations', (req, res) => {
+  const gid = typeof req.body?.gid === 'string' ? req.body.gid.slice(0, 80) : '';
+  const message = typeof req.body?.message === 'string' ? req.body.message.trim().slice(0, 2000) : '';
+  const email = typeof req.body?.email === 'string' ? req.body.email.trim().slice(0, 120) : '';
+  const page = typeof req.body?.page === 'string' ? req.body.page.slice(0, 200) : '';
+  if (message.length < 10) {
+    res.status(400).json({ error: 'Décrivez le problème (10 caractères minimum).' });
+    return;
+  }
+  if (email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+    res.status(400).json({ error: 'Adresse e-mail invalide.' });
+    return;
+  }
+  let list: Record<string, unknown>[] = [];
+  try { list = JSON.parse(readFileSync(contestationsPath, 'utf8')); } catch {}
+  const entry = { date: new Date().toISOString(), gid, page, email, message };
+  list.push(entry);
+  try { writeFileSync(contestationsPath, JSON.stringify(list, null, 1) + '\n'); } catch {}
+  void githubCreateIssue('🚩 Contestation' + (gid ? ' — ' + gid : ''), '**Fiche** : ' + (gid || '-') + '\n**Page** : ' + (page || '-') + '\n**Contact** : ' + (email || '-') + '\n\n' + message);
+  res.json({ ok: true });
 });
 
 app.get('/api/meta', (_req, res) => {

@@ -796,6 +796,68 @@ async function showGroupe(id) {
   }
   if (liens.childNodes.length) el.detail.appendChild(liens);
 
+  const ficheActions = document.createElement('div');
+  ficheActions.className = 'fiche-liens';
+  const share = document.createElement('button');
+  share.type = 'button';
+  share.className = 'chip';
+  share.textContent = 'Copier le lien de la fiche';
+  share.addEventListener('click', async () => {
+    const url = location.origin + '/marque/' + encodeURIComponent(g.id);
+    try { await navigator.clipboard.writeText(url); showNetBanner('Lien copié dans le presse-papiers'); }
+    catch { showNetBanner(url); }
+  });
+  const sigBtn = document.createElement('button');
+  sigBtn.type = 'button';
+  sigBtn.className = 'chip';
+  sigBtn.textContent = 'Signaler une erreur sur cette fiche';
+  ficheActions.append(share, sigBtn);
+  el.detail.appendChild(ficheActions);
+
+  const form = document.createElement('form');
+  form.className = 'contestation-form hidden';
+  const ta = document.createElement('textarea');
+  ta.rows = 3;
+  ta.required = true;
+  ta.minLength = 10;
+  ta.placeholder = 'Décrivez l’erreur constatée (source, date, capture…)';
+  const mail = document.createElement('input');
+  mail.type = 'email';
+  mail.placeholder = 'Votre e-mail (facultatif, pour la réponse)';
+  const row = document.createElement('div');
+  row.className = 'row';
+  const send = document.createElement('button');
+  send.type = 'submit';
+  send.className = 'chip chip-active';
+  send.textContent = 'Envoyer le signalement';
+  const msg = document.createElement('span');
+  msg.className = 'cat-note';
+  row.append(send, msg);
+  form.append(ta, mail, row);
+  sigBtn.addEventListener('click', () => {
+    form.classList.toggle('hidden');
+    if (!form.classList.contains('hidden')) ta.focus();
+  });
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    msg.textContent = 'Envoi…';
+    try {
+      const r = await fetch('/api/contestations', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ gid: g.id, page: location.href, message: ta.value, email: mail.value }),
+      });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(d.error || ('Erreur ' + r.status));
+      msg.textContent = 'Merci, signalement enregistré.';
+      form.reset();
+      setTimeout(() => form.classList.add('hidden'), 2500);
+    } catch (err) {
+      msg.textContent = err.message;
+    }
+  });
+  el.detail.appendChild(form);
+
   if (g.certifications.length > 0) {
     const hc = document.createElement('h3');
     hc.textContent = 'Certifications';
@@ -1377,6 +1439,9 @@ async function init() {
     state.vocab = mc.mots || [];
   } catch {}
   routeFromHash();
+  const mPath = location.pathname.match(/^\/marque\/(.+)/);
+  const mid = (window).__MARQUE_ID || (mPath ? decodeURIComponent(mPath[1]) : '');
+  if (mid) showGroupe(mid);
 }
 
 init();
