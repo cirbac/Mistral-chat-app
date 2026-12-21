@@ -1815,7 +1815,7 @@ body.hero-compact .chips {
   margin: 16px 0 6px;
   padding: 14px 16px;
   border-radius: var(--r-carte);
-  background: color-mix(in srgb, var(--st) 14%, rgba(20, 36, 77, 0.55));
+  background: color-mix(in srgb, var(--st) 16%, rgba(20, 36, 77, 0.35));
   border: 1px solid color-mix(in srgb, var(--st) 45%, var(--bordure));
 }
 .fiche-statut .picto-svg { color: var(--st); flex: 0 0 auto; }
