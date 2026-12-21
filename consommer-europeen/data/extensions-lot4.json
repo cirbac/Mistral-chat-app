@@ -1145,7 +1145,7 @@
     ],
     "siege": "Hong Kong (Jardine)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "",
     "commentaire": "Palaces (Jardine Matheson). [273]",
     "sources": [
@@ -1947,7 +1947,7 @@
     ],
     "siege": "Chine (Baoding)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "",
     "commentaire": "Marque chinoise (ORA électrique). [259]",
     "sources": [
@@ -1975,7 +1975,7 @@
     ],
     "siege": "Chine (Wuhu)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "",
     "commentaire": "Exportateur chinois n°1. [259]",
     "sources": [
@@ -2270,7 +2270,7 @@
     ],
     "siege": "Chine (Shenzhen)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "",
     "commentaire": "Fabricant chinois de TV (OEM). [263]",
     "sources": [
@@ -2290,7 +2290,7 @@
     ],
     "siege": "Chine (Shenzhen)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "",
     "commentaire": "Fabricant chinois de TV. [263]",
     "sources": [
@@ -2380,7 +2380,7 @@
     ],
     "siege": "Chine (Dongguan)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "",
     "commentaire": "Groupe BBK Electronics. [264]",
     "sources": [

@@ -6,7 +6,7 @@ import { join } from 'node:path';
 
 const dataDir = new URL('../data/', import.meta.url).pathname;
 const errors = [];
-const VALID_STATUTS = new Set(['rang1', 'rang2', 'vigilance', 'hors_zones', 'a_ecarter', 'propose']);
+const VALID_STATUTS = new Set(['rang1', 'rang2', 'vigilance', 'hors_zones', 'propose']);
 const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[’']/g, '');
 
 const secteurs = readdirSync(dataDir)

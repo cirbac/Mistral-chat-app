@@ -1629,10 +1629,10 @@ body.hero-compact .chips {
   --st-rang2-fond: #223b69;
   --st-vigilance: #f2b84b;
   --st-vigilance-fond: #383c4d;
-  --st-hors_zones: #a3adc2;
-  --st-hors_zones-fond: #2b3a60;
-  --st-a_ecarter: #ff8080;
-  --st-a_ecarter-fond: #3a3355;
+  --st-hors_zones: #ff8080;
+  --st-hors_zones-fond: #3a3355;
+  --st-a_ecarter: var(--st-hors_zones);
+  --st-a_ecarter-fond: var(--st-hors_zones-fond);
   --st-propose: #b79cff;
   --st-propose-fond: #2f2f5e;
 }
@@ -1642,7 +1642,7 @@ body.hero-compact .chips {
 .st-rang2 { --st: var(--st-rang2); --st-fond: var(--st-rang2-fond); }
 .st-vigilance { --st: var(--st-vigilance); --st-fond: var(--st-vigilance-fond); }
 .st-hors_zones { --st: var(--st-hors_zones); --st-fond: var(--st-hors_zones-fond); }
-.st-a_ecarter { --st: var(--st-a_ecarter); --st-fond: var(--st-a_ecarter-fond); }
+.st-a_ecarter { --st: var(--st-hors_zones); --st-fond: var(--st-hors_zones-fond); }
 .st-propose { --st: var(--st-propose); --st-fond: var(--st-propose-fond); }
 
 .picto-svg { display: inline-flex; line-height: 0; }

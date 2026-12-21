@@ -298,7 +298,7 @@ export class MoteurRecherche<G extends GroupeIndexable, S extends SecteurIndexab
     }
     const meilleur = notes.reduce((m, x) => Math.max(m, x.score), 0);
     if (meilleur >= SCORE.seuilFort) notes = notes.filter((x) => x.score >= SCORE.seuilBruit); // retire le bruit (produits, mentions) quand une marque correspond
-    const ordre = ['rang1', 'rang2', 'vigilance', 'hors_zones', 'a_ecarter', 'propose'];
+    const ordre = ['rang1', 'rang2', 'vigilance', 'hors_zones', 'propose'];
     notes.sort((a, b) => b.score - a.score || ordre.indexOf(a.e.g.statut) - ordre.indexOf(b.e.g.statut) || a.e.g.groupe.localeCompare(b.e.g.groupe));
     const recommandes: { g: G; s: S; score: number }[] = [];
     const masques: { g: G; s: S; score: number }[] = [];

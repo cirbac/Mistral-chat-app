@@ -78,7 +78,7 @@
     ],
     "siege": "Singapour (siège depuis 2022 ; fondée à Nankin, Chine, en 2008)",
     "siege_pays": "SG",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "Prêt-à-porter grand public",
     "commentaire": "Plateforme de fast fashion fondée en Chine en 2008, siège à Singapour depuis 2022, mais production et chaîne d'approvisionnement en Chine (Guangdong) [248]. À écarter (origine/contrôle chinois).",
     "sources": [
@@ -1421,7 +1421,7 @@
     ],
     "siege": "Chine (Shenzhen)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "Marques sous contrôle chinois",
     "commentaire": "Constructeur chinois, n°1 mondial des VE en 2024-2025 (a dépassé Tesla) [190][191].",
     "sources": [
@@ -1571,7 +1571,7 @@
     ],
     "siege": "Chine (Huizhou, Guangdong)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "Marques de téléviseurs",
     "commentaire": "Groupe chinois partiellement public (coté Shenzhen), n°2 mondial des TV. A racheté la branche TV de Thomson en 2003 (marques RCA, Brandt). Usines en Chine, Pologne (Żyrardów), etc.",
     "sources": [
@@ -1595,7 +1595,7 @@
     ],
     "siege": "Chine (Qingdao)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "Marques de téléviseurs",
     "commentaire": "Conglomérat chinois fondé en 1969 à Qingdao ; leader mondial des TV, détenteur de la licence TV Toshiba depuis 2017 et propriétaire de Gorenje (Slovénie). Usine TV pour l'Europe à Velenje (Slovénie) depuis 2021.",
     "sources": [

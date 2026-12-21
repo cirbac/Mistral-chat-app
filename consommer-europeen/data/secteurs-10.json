@@ -434,7 +434,7 @@
     ],
     "siege": "Chine (groupe)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "Luxe et mode haut de gamme",
     "commentaire": "Contrôlé par le conglomérat chinois Fosun [97] [98] . Des sources du secteur citées par la presse évoquent une recherche d'acheteurs, non confirmée [99] .",
     "sources": [
@@ -455,7 +455,7 @@
     ],
     "siege": "Chine (groupe)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "Chaussures",
     "commentaire": "Marques rachetées par Shandong Ruyi [99] . Situation actuelle non revérifiée.",
     "sources": [
@@ -578,7 +578,7 @@
     ],
     "siege": "Royaume-Uni",
     "siege_pays": "GB",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "Chaussures",
     "commentaire": "LionRock Capital, fonds basé à Hong Kong, détient 51 % depuis mars 2021 [100] .",
     "sources": [
@@ -703,7 +703,7 @@
     ],
     "siege": "Finlande (origine)",
     "siege_pays": "FI",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "Sport",
     "commentaire": "Anta Sports est le premier actionnaire d'Amer Sports [25] [26] .",
     "sources": [
@@ -723,7 +723,7 @@
     ],
     "siege": "Chine",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "Sport",
     "commentaire": "Jack Wolfskin appartient à Anta [25] .",
     "sources": [
