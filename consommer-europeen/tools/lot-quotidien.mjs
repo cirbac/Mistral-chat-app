@@ -224,7 +224,8 @@ if (DRY) {
 }
 
 const dateTag = new Date().toISOString().slice(0, 10).replace(/-/g, '');
-let branch = `bot/lot-auto-${dateTag}`;
+const runTag = String(process.env.GITHUB_RUN_ID || lotTag).replace(/[^a-zA-Z0-9_-]/g, '');
+const branch = `bot/lot-auto-${dateTag}-${slugify(PHASE) || 'phase'}-${runTag}`;
 const titre = ('Travail auto ' + PHASE + ' ' + new Date().toISOString().slice(0, 10) + ' : ' + (lot.length ? lot.length + ' marques' : '') + (typeof amelFaites !== 'undefined' && amelFaites ? ' + ' + amelFaites + ' améliorations' : '')).replace(/\s+/g, ' ').trim();
 const body = `## Lot automatique du ${aujourdhui}
 
@@ -232,7 +233,7 @@ ${lot.length} marque(s) piochées dans \`data/plan-ajouts.json\` (${dispo.length
 
 ${lot.map((e) => `- **${e.groupe.groupe}** (${e.num}${e.groupe.siege_pays ? ', ' + e.groupe.siege_pays : ''}, ${e.groupe.statut})${(e.produits ?? []).length ? ` — ${(e.produits ?? []).length} produit(s)` : ''}`).join('\n')}
 
-Fichiers : \`extensions-lot${lotTag}.json\`, \`sources-lot${lotTag}.json\`, \`produits-lot${lotTag}.json\` + améliorations (sources/mots-clés/enrich/produits) depuis \`plan-ameliorations.json\`, \`sources-lot${lotTag}.json\`, \`produits-lot${lotTag}.json\` + mots-clés + enrichissements + plan marqué fait.
+Fichiers : \`extensions-lot${lotTag}.json\`, \`sources-lot${lotTag}.json\`, \`produits-lot${lotTag}.json\` + améliorations (sources/mots-clés/enrich/produits) depuis \`plan-ameliorations.json\` + mots-clés + enrichissements + plan marqué fait.
 
 ## Vérification (CI)
 - check:data, build tsc, tests recherche 67/67 (lancés aussi en local avant commit)
@@ -241,13 +242,8 @@ writeFileSync('/tmp/lot-titre.txt', titre + '\n');
 writeFileSync('/tmp/lot-body.md', body);
 
 execSync('git config user.name "vibe-bot" && git config user.email "vibe-bot@mistral.ai"', { cwd: join(root, '..'), stdio: 'inherit' });
-if (process.env.LOT_DIRECT_MAIN === '1') {
-  branch = 'main';
-  console.log('Mode direct-main : commit sur la branche courante (main)');
-} else {
-  execSync(`git checkout -B ${branch}`, { cwd: join(root, '..'), stdio: 'inherit' });
-}
-execSync('git add consommer-europeen/data', { cwd: join(root, '..'), stdio: 'inherit' });
+execSync(`git checkout -B ${branch}`, { cwd: join(root, '..'), stdio: 'inherit' });
+execSync('git add -- consommer-europeen/data', { cwd: join(root, '..'), stdio: 'inherit' });
 if (execSync('git status --porcelain -- consommer-europeen/data', { cwd: join(root, '..') }).toString().trim() === '') { console.log('Aucun changement — rien à committer.'); process.exit(0); }
 execSync('git commit --no-gpg-sign -m ' + JSON.stringify(titre + `\n\nGénéré automatiquement par tools/lot-quotidien.mjs (plan-ajouts.json).\n\nCo-authored-by: vibe-bot <vibe@mistral.ai>`), { cwd: join(root, '..'), stdio: 'inherit' });
 console.log(`Branche prête : ${branch}`);
