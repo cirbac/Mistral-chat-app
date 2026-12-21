@@ -40,6 +40,7 @@ const scheduledByPhase = new Map();
 const findings = [];
 const rows = [];
 const flags = new Set();
+const phasesNoop = new Set();
 let unidentified = 0;
 
 for (const run of dayRuns) {
@@ -107,6 +108,7 @@ if (alertesPath) {
   const alertes = JSON.parse(readFileSync(alertesPath, 'utf8'));
   for (const alerte of alertes.alerts || []) {
     flags.add('noop');
+    phasesNoop.add(alerte.phase);
     const lien = alerte.lastRunUrl ? ` ([dernier run](${alerte.lastRunUrl}))` : '';
     findings.push(`Phase **${alerte.phase}** : **${alerte.consecutive} exécutions planifiées consécutives sans modification**${lien}.`);
   }
@@ -120,7 +122,8 @@ if (flags.has('delayed') || flags.has('missing')) recommendations.push('Examiner
 if (flags.has('duplicated')) recommendations.push('Limiter les relances manuelles d’une phase déjà exécutée et conserver la déduplication des issues quotidiennes.');
 if (flags.has('long')) recommendations.push('Mesurer l’apport d’un cache npm et conserver un checkout Git limité aux refs nécessaires.');
 if (flags.has('unidentified')) recommendations.push('À partir des runs avec le nouveau titre, utiliser le cron affiché pour fiabiliser le prochain rapport.');
-if (flags.has('noop')) recommendations.push('Alimenter les phases no-op avec des candidats sourcés et validés, ou les suspendre explicitement ; ne pas augmenter leurs quotas sans stock pertinent.');
+if (flags.has('noop') && [...phasesNoop].some((phase) => phase !== 'design')) recommendations.push('Alimenter les phases no-op avec des candidats sourcés et validés, ou les suspendre explicitement ; ne pas augmenter leurs quotas sans stock pertinent.');
+if (phasesNoop.has('design')) recommendations.push('Pour le design no-op, analyser les captures et les référentiels W3C/Apple/web.dev, puis étendre tools/fix-design.mjs uniquement pour un défaut mesuré accompagné de son test ; ne pas appliquer de variation cosmétique artificielle.');
 if (!recommendations.length) recommendations.push('Aucune anomalie détectée : conserver la configuration et comparer les prochaines revues pour repérer une dérive.');
 
 const report = [

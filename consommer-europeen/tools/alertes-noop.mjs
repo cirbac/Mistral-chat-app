@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const PHASES_A_SURVEILLER = new Set(['marques', 'produits', 'fiches', 'motscles', 'analyse']);
+const PHASES_A_SURVEILLER = new Set(['marques', 'produits', 'fiches', 'motscles', 'analyse', 'design']);
 
 export function analyserRapports(reports, threshold = 2) {
   const byPhase = new Map();

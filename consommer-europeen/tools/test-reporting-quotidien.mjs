@@ -38,6 +38,13 @@ result = analyserRapports([
 assert.equal(result.alerts.length, 0);
 
 result = analyserRapports([
+  report('design', '2026-12-21T22:30:00Z', true),
+  report('design', '2026-12-20T22:30:00Z', true),
+]);
+assert.equal(result.alerts.length, 1);
+assert.equal(result.alerts[0].phase, 'design');
+
+result = analyserRapports([
   report('revue', '2026-12-21T21:00:00Z', true),
   report('revue', '2026-12-20T21:00:00Z', true),
 ]);
@@ -63,7 +70,10 @@ try {
   writeFileSync(mockGh, '#!/bin/bash\necho "[]"\n', { mode: 0o755 });
   const alertesPath = join(directory, 'alertes.json');
   writeFileSync(alertesPath, JSON.stringify({
-    alerts: [{ phase: 'motscles', consecutive: 2, lastRunUrl: 'https://example.invalid/run/1' }],
+    alerts: [
+      { phase: 'motscles', consecutive: 2, lastRunUrl: 'https://example.invalid/run/1' },
+      { phase: 'design', consecutive: 2, lastRunUrl: 'https://example.invalid/run/2' },
+    ],
   }));
   const output = join(directory, 'revue.md');
   execFileSync('node', ['tools/revue-workflow.mjs', '--repo', 'test/test', '--date', '2026-12-21', '--output', output, '--alertes', alertesPath], {
@@ -74,6 +84,8 @@ try {
   const revue = readFileSync(output, 'utf8');
   assert.match(revue, /Phase \*\*motscles\*\* : \*\*2 exécutions planifiées consécutives sans modification\*\*/);
   assert.match(revue, /Alimenter les phases no-op/);
+  assert.match(revue, /Pour le design no-op, analyser les captures/);
+  assert.match(revue, /ne pas appliquer de variation cosmétique artificielle/);
 
   const phaseOutput = join(directory, 'phase.json');
   execFileSync('node', ['tools/rapport-quotidien.mjs', '--phase', 'test', '--status', 'success', '--event', 'schedule', '--output', phaseOutput], {

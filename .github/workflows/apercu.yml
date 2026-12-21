@@ -1,67 +1,198 @@
-# Aperçu du design sans navigateur local : à chaque push ou PR qui touche le front,
-# le serveur démarre, tools/apercu.mjs prend des captures (bureau + mobile) et vérifie
-# les règles de la maquette. Résultat lisible en texte dans le résumé de l'exécution,
-# captures téléchargeables dans l'artefact « apercu-design ».
 name: Aperçu design
 
 on:
   schedule:
-    - cron: '30 22 * * *'  # aperçu visuel nocturne
+    - cron: '30 22 * * *'
   workflow_dispatch:
+    inputs:
+      validation:
+        description: 'Auditer sans corriger ni publier (validation d’une branche)'
+        type: boolean
+        default: false
   pull_request:
     paths:
       - 'consommer-europeen/public/**'
-      - 'consommer-europeen/data/grille.json'
+      - 'consommer-europeen/src/server.ts'
       - 'consommer-europeen/tools/apercu.mjs'
+      - 'consommer-europeen/tools/fix-design.mjs'
+      - 'consommer-europeen/tools/test-fix-design.mjs'
+      - '.github/workflows/apercu.yml'
   push:
     branches: [main]
     paths:
       - 'consommer-europeen/public/**'
-      - 'consommer-europeen/data/grille.json'
+      - 'consommer-europeen/src/server.ts'
       - 'consommer-europeen/tools/apercu.mjs'
+      - 'consommer-europeen/tools/fix-design.mjs'
+      - 'consommer-europeen/tools/test-fix-design.mjs'
+      - '.github/workflows/apercu.yml'
 
 permissions:
+  contents: write
   issues: write
+  pull-requests: write
+
+concurrency:
+  group: apercu-design-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
 
 jobs:
   apercu:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: consommer-europeen
+    env:
+      DESIGN_CHANGES: 'false'
+      DESIGN_CORRECTIONS: '0'
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Préparer une branche de correction depuis main
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && !inputs.validation)
+        run: |
+          set -euo pipefail
+          git config user.name "vibe-bot"
+          git config user.email "vibe-bot@mistral.ai"
+          git fetch origin main
+          BRANCH="bot/design-$(date -u +%Y%m%d)-${GITHUB_RUN_ID}"
+          git checkout -B "$BRANCH" origin/main
+          echo "BRANCH=$BRANCH" >> "$GITHUB_ENV"
+
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm ci
-      - run: npm run build
-      - name: Installer Playwright (Chromium)
+
+      - name: Installer les dépendances
+        working-directory: consommer-europeen
         run: |
-          npm i --no-save playwright@1.63.0
+          npm ci
+          npm i --no-save --package-lock=false playwright@1.63.0 axe-core@4.11.0
           npx playwright install --with-deps chromium
-      - name: Démarrer le serveur
+
+      - name: Appliquer uniquement les correctifs design sûrs
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && !inputs.validation)
+        working-directory: consommer-europeen
         run: |
+          set -euo pipefail
+          node tools/fix-design.mjs --output /tmp/design-fixes.json
+          mkdir -p apercu
+          cp /tmp/design-fixes.json apercu/corrections.json
+          if [ "$(jq -r '.noOp' /tmp/design-fixes.json)" = "false" ]; then
+            echo "DESIGN_CHANGES=true" >> "$GITHUB_ENV"
+            echo "DESIGN_CORRECTIONS=$(jq '.corrections | length' /tmp/design-fixes.json)" >> "$GITHUB_ENV"
+          fi
+
+      - name: Vérifier les scripts et compiler
+        working-directory: consommer-europeen
+        run: |
+          set -euo pipefail
+          node --check tools/apercu.mjs
+          node --check tools/fix-design.mjs
+          node tools/test-fix-design.mjs
+          npm run build
+
+      - name: Captures et audit design
+        id: apercu
+        continue-on-error: true
+        working-directory: consommer-europeen
+        run: |
+          set -euo pipefail
           PORT=3999 RL_LIMIT=100000 node dist/server.js > serveur.log 2>&1 &
-          for i in $(seq 1 60); do curl -sf http://localhost:3999/healthz && break; sleep 1; done
-      - name: Captures et vérifications
-        run: node tools/apercu.mjs http://localhost:3999 apercu
-      - name: Résumé
-        if: always()
-        run: cat apercu/rapport.md >> "$GITHUB_STEP_SUMMARY" || true
-      - name: Issue UI/UX si écarts détectés
-        if: failure()
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 60); do
+            if curl -sf http://localhost:3999/healthz > /dev/null; then break; fi
+            if [ "$i" = 60 ]; then cat serveur.log; exit 1; fi
+            sleep 1
+          done
+          node tools/apercu.mjs http://localhost:3999 apercu
+
+      - name: Publier les correctifs validés
+        if: >-
+          env.DESIGN_CHANGES == 'true' && steps.apercu.outcome == 'success' &&
+          (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && !inputs.validation))
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          set -euo pipefail
+          git status --short
+          git add -- consommer-europeen/public/index.html consommer-europeen/public/style.css consommer-europeen/src/server.ts
+          if git diff --cached --quiet; then
+            echo "Aucun correctif à publier."
+            exit 0
+          fi
+          printf '%s\n' 'Corriger le design quotidien' > /tmp/pr-title.txt
           {
-            echo "## Écarts UI/UX détectés le $(date -u +%Y-%m-%d) (passe visuelle 22:30)"
+            echo "## Summary"
+            echo "- Correctifs limités aux patterns sûrs détectés par tools/fix-design.mjs."
+            jq -r '.corrections[] | "- `" + .id + "` : " + (.fichiers | join(", "))' /tmp/design-fixes.json
             echo ""
-            echo 'Captures : artefact « apercu-design » du run + apercu/rapport.md.'
+            echo "## Verification"
+            echo "- Audit Chromium bureau et mobile réussi avant publication."
+            echo "- Collisions, ressources locales, cibles tactiles, clavier, préférences système et axe-core WCAG A/AA."
+          } > /tmp/pr-body.md
+          git commit -m "$(cat /tmp/pr-title.txt) — $(date -u +%F)"
+          git push -u origin "$BRANCH"
+          PR_URL=$(gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$BRANCH" --title "$(cat /tmp/pr-title.txt)" --body-file /tmp/pr-body.md)
+          printf '%s\n' "$PR_URL" | tee /tmp/pr-url.txt
+
+      - name: Enregistrer un échec design sans doublon
+        if: steps.apercu.outcome == 'failure' && (github.event_name == 'schedule' || github.event_name == 'push')
+        working-directory: consommer-europeen
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          DAY=$(date -u +%F)
+          TITLE_PREFIX="🎨 Écarts UI/UX $DAY"
+          {
+            echo "## Écarts UI/UX détectés le $DAY"
             echo ""
-            cat consommer-europeen/apercu/rapport.md 2>/dev/null || echo "(rapport indisponible)"
+            echo "Run : $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo ""
+            echo 'Captures : artefact « apercu-design » du run.'
+            echo ""
+            cat apercu/rapport.md 2>/dev/null || echo "(rapport indisponible)"
           } > /tmp/ux.md
-          gh issue create --repo "$GITHUB_REPOSITORY" --title "🎨 Écarts UI/UX $(date -u +%Y-%m-%d)" --body-file /tmp/ux.md || true
+          gh issue list --repo "$GITHUB_REPOSITORY" --state all --limit 100 --json number,title > /tmp/issues-design.json
+          EXISTING=$(jq -r --arg prefix "$TITLE_PREFIX" '[.[] | select(.title | startswith($prefix)) | .number][0] // empty' /tmp/issues-design.json)
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --repo "$GITHUB_REPOSITORY" --body-file /tmp/ux.md
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE_PREFIX" --body-file /tmp/ux.md
+          fi
+
+      - name: Clore les écarts design résolus
+        if: >-
+          steps.apercu.outcome == 'success' &&
+          (github.event_name == 'push' || (github.event_name == 'schedule' && env.DESIGN_CHANGES == 'false'))
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh issue list --repo "$GITHUB_REPOSITORY" --state open --limit 100 --json number,title > /tmp/issues-design-open.json
+          NUMBERS=$(jq -r '[.[] | select(.title | startswith("🎨 Écarts UI/UX")) | .number] | .[]' /tmp/issues-design-open.json)
+          for NUMBER in $NUMBERS; do
+            gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY" --comment "Audit design vert sur $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID : les écarts suivis sont résolus."
+          done
+
+      - name: Résumé
+        if: always()
+        working-directory: consommer-europeen
+        run: cat apercu/rapport.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+
+      - name: Publier le rapport de phase
+        if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+        working-directory: consommer-europeen
+        env:
+          JOB_STATUS: ${{ job.status }}
+          AUDIT_OUTCOME: ${{ steps.apercu.outcome }}
+        run: |
+          set -euo pipefail
+          STATUS="$JOB_STATUS"
+          if [ "$AUDIT_OUTCOME" = "failure" ]; then STATUS="failure"; fi
+          jq -n --arg changes "$DESIGN_CHANGES" --arg audit "$AUDIT_OUTCOME" --argjson corrections "${DESIGN_CORRECTIONS:-0}" '{noOp: ($changes != "true"), audit: $audit, corrections: $corrections}' > /tmp/phase-metrics.json
+          node tools/rapport-quotidien.mjs --phase design --status "$STATUS" --event "$GITHUB_EVENT_NAME"
 
       - uses: actions/upload-artifact@v4
         if: always()
@@ -71,3 +202,18 @@ jobs:
             consommer-europeen/apercu/
             consommer-europeen/serveur.log
           retention-days: 14
+          if-no-files-found: warn
+
+      - uses: actions/upload-artifact@v4
+        if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+        with:
+          name: quotidien-design-${{ github.run_id }}
+          path: consommer-europeen/rapports/quotidien/rapport.json
+          retention-days: 30
+          if-no-files-found: error
+
+      - name: Faire échouer la passe si l’audit a détecté des écarts
+        if: steps.apercu.outcome == 'failure'
+        run: |
+          echo "L’audit design a détecté des écarts ; consultez le résumé et l’artefact apercu-design."
+          exit 1

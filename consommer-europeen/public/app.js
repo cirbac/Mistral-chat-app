@@ -240,7 +240,7 @@ function show(view) {
   if (view !== 'results') el.search.value = '';
   document.body.classList.toggle('hero-compact', view !== 'home');
   el.home.classList.toggle('hidden', view !== 'home');
-  el.results.classList.toggle('hidden', view === 'home' || view === 'catalogue');
+  el.results.classList.toggle('hidden', view !== 'results' && view !== 'sector');
   el.catalogue.classList.toggle('hidden', view !== 'catalogue');
   el.verifier.classList.toggle('hidden', view !== 'verifier');
   el.favoris.classList.toggle('hidden', view !== 'favoris');
@@ -378,7 +378,13 @@ function carteGroupe(g) {
   lib.className = 'carte-statut';
   lib.textContent = g.statutLabel;
   const h = document.createElement('h3');
-  h.textContent = g.groupe;
+  const ouvrir = document.createElement('button');
+  ouvrir.type = 'button';
+  ouvrir.className = 'carte-open';
+  ouvrir.textContent = g.groupe;
+  ouvrir.setAttribute('aria-label', `Voir la fiche de ${g.groupe}, ${g.statutLabel}`);
+  ouvrir.addEventListener('click', (e) => { e.stopPropagation(); showGroupe(g.id); });
+  h.appendChild(ouvrir);
   const ctrl = document.createElement('p');
   ctrl.className = 'carte-controle';
   ctrl.textContent = `Contrôle : ${g.siege}`;
@@ -407,16 +413,7 @@ function carteGroupe(g) {
     logo.appendChild(img);
   }
   carte.appendChild(logo);
-  carte.setAttribute('role', 'button');
-  carte.tabIndex = 0;
-  carte.setAttribute('aria-label', `${g.groupe}, ${g.statutLabel}`);
   carte.addEventListener('click', () => showGroupe(g.id));
-  carte.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter' || e.key === ' ') {
-      e.preventDefault();
-      showGroupe(g.id);
-    }
-  });
   return carte;
 }
 
@@ -1496,6 +1493,7 @@ function carteFavori(g) {
   cb.className = 'compare-cb';
   cb.checked = state.compare.includes(g.id);
   cb.setAttribute('aria-label', 'Sélectionner pour comparer : ' + g.groupe);
+  cb.addEventListener('click', (e) => e.stopPropagation());
   cb.addEventListener('change', () => {
     if (cb.checked && state.compare.length >= 3) { cb.checked = false; return; }
     const i = state.compare.indexOf(g.id);
@@ -1689,7 +1687,17 @@ async function init() {
   if (!state.meta.preferences.some((p) => p.id === state.pref)) state.pref = 'ue';
   renderPrefSelect();
   renderTrust();
-  el.heroStats.textContent = `${state.meta.secteurs.length} catégories · ${state.meta.nbGroupes} marques référencées · ${state.meta.nbSources} sources`;
+  const stats = [
+    `${state.meta.secteurs.length} catégories`,
+    `${state.meta.nbGroupes} marques référencées`,
+    `${state.meta.nbSources} sources`,
+  ];
+  el.heroStats.replaceChildren(...stats.flatMap((stat, index) => {
+    const item = document.createElement('span');
+    item.className = 'hero-stat';
+    item.textContent = stat;
+    return index ? [document.createTextNode('·'), item] : [item];
+  }));
   try {
     const mc = await api('/api/mots-cles?all=1');
     state.vocab = mc.mots || [];
