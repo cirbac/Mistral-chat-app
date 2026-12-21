@@ -7,7 +7,7 @@
   --surface-elevee: #182e5e;
   --bordure: #22335e;
   --texte: #eef2f7;
-  --texte-doux: #8b98b8;
+  --texte-doux: #aab8d4;
   --accent: #ffd200;
   --carte-bg: #14244d;
   --glass: rgba(255, 255, 255, 0.06);
@@ -357,7 +357,8 @@ h1, h2, h3 {
 }
 
 .topbar-pref select {
-  height: 34px;
+  min-width: 44px;
+  min-height: 44px;
   padding: 5px 12px;
   font-size: 0.85rem;
   border-radius: 999px;
@@ -1653,7 +1654,8 @@ body.hero-compact .chips {
 /* --- Cartes ------------------------------------------------------------- */
 .carte.carte-v2 {
   display: grid;
-  grid-template-columns: 48px minmax(0, 1fr) 48px;
+  grid-template-columns: 48px minmax(0, 1fr) 48px 44px;
+  grid-template-areas: 'statut corps logo favori';
   align-items: start;
   gap: 16px;
   background: var(--surface);
@@ -1664,6 +1666,10 @@ body.hero-compact .chips {
   padding: 18px 20px;
   transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
 }
+.carte.carte-v2 .carte-tuile { grid-area: statut; }
+.carte.carte-v2 .carte-corps { grid-area: corps; }
+.carte.carte-v2 .carte-avatar { grid-area: logo; }
+.carte.carte-v2 .fav-btn { grid-area: favori; }
 .carte.carte-v2:hover,
 .carte.carte-v2:focus-visible {
   background: var(--surface-elevee);
@@ -1691,6 +1697,24 @@ body.hero-compact .chips {
   margin-bottom: 2px;
 }
 .carte.carte-v2 h3 { margin: 0 0 4px; font-size: var(--fs-20); line-height: 1.25; }
+.carte.carte-v2 .carte-open {
+  display: inline-flex;
+  align-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+.carte.carte-v2 .carte-open:hover { color: var(--or); }
+.carte.carte-v2 .carte-open:focus-visible { outline: 2px solid var(--or); outline-offset: 3px; border-radius: 4px; }
 .carte-controle { margin: 0 0 6px; font-size: var(--fs-14); color: var(--texte-doux); }
 .carte-marques {
   margin: 0;
@@ -1705,12 +1729,13 @@ body.hero-compact .chips {
 .carte-avatar {
   width: 48px;
   height: 48px;
+  flex: 0 0 auto;
   border-radius: 12px;
   display: grid;
   place-items: center;
-  background: var(--surface-elevee);
-  border: 1px solid var(--bordure);
-  color: var(--texte-doux);
+  background: #fff;
+  border: 1px solid var(--glass-border);
+  color: var(--surface);
   font-weight: 700;
   font-size: var(--fs-20);
   overflow: hidden;
@@ -1789,7 +1814,7 @@ body.hero-compact .chips {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  min-height: 40px;
+  min-height: 44px;
   padding: 6px 14px 6px 10px;
   border-radius: var(--r-pilule);
   border: 1px solid var(--bordure);
@@ -1825,13 +1850,13 @@ body.hero-compact .chips {
   font-size: var(--fs-16);
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: var(--st);
+  color: color-mix(in srgb, var(--st) 80%, #fff);
 }
 .fiche-statut-desc { margin: 0; font-size: var(--fs-14); color: var(--texte); }
 .detail dl.en-bref-v2 { grid-template-columns: 170px 1fr; gap: 8px 16px; font-size: var(--fs-16); }
 .en-bref-v2 dt { color: var(--texte-doux); }
 .en-bref-v2 dd { margin: 0; }
-.alt-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 10px; }
+.alt-grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 10px; }
 .alt-carte {
   display: flex;
   align-items: center;
@@ -1859,7 +1884,7 @@ body.hero-compact .chips {
 @media (max-width: 600px) {
   /* Les étoiles du drapeau recouvraient le titre : on ne garde que le fond */
   .hero { background-size: cover, cover; }
-  .carte.carte-v2 { grid-template-columns: 40px minmax(0, 1fr); padding: 14px 16px; gap: 12px; }
+  .carte.carte-v2 { grid-template-columns: 40px minmax(0, 1fr) 44px; grid-template-areas: 'statut corps favori'; padding: 14px 16px; gap: 12px; }
   .carte.carte-v2 .carte-avatar { display: none; }
   .carte-tuile { width: 40px; height: 40px; }
   .carte.carte-v2 h3 { font-size: var(--fs-16); }
@@ -1867,8 +1892,7 @@ body.hero-compact .chips {
   .detail dl.en-bref-v2 { grid-template-columns: 1fr; }
 }
 @media (max-width: 600px) {
-  /* Cibles tactiles d'au moins 40 px (puces de secteurs, préférences) */
-  .chip { min-height: 40px; display: inline-flex; align-items: center; }
+  .chip { min-height: 44px; display: inline-flex; align-items: center; }
 }
 .hors-pref-item { text-align: left; flex-wrap: wrap; row-gap: 0; }
 .hors-pref-statut { white-space: nowrap; }
@@ -1936,7 +1960,12 @@ body.hero-compact .chips {
 .hero-copy h1 { max-width: 18ch; font-size: clamp(2.1rem, 3.5vw, 3rem); text-wrap: balance; }
 .hero-copy .hero-sub { max-width: 48ch; margin: 18px 0 0; font-size: 1.05rem; line-height: 1.6; }
 .hero-copy .hero-stats {
-  display: inline-flex;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  width: fit-content;
+  max-width: 100%;
   margin-top: 24px;
   padding: 8px 12px;
   border: 1px solid var(--bordure);
@@ -1946,6 +1975,7 @@ body.hero-compact .chips {
   line-height: 1.5;
   text-align: left;
 }
+.hero-stat { white-space: nowrap; }
 .hero-search-panel {
   min-width: 0;
   padding: 24px;
@@ -2297,6 +2327,8 @@ body.hero-compact .pref-summary-title { font-size: var(--fs-12); }
   }
   .hero-inner { grid-template-columns: 1fr; gap: 28px; max-width: 780px; }
   .hero-copy { text-align: center; }
+  .hero-kicker { justify-content: center; }
+  .hero-stars { width: 40px; height: 40px; }
   .hero-copy h1 { max-width: none; font-size: 2rem; }
   .hero-copy .hero-sub { margin-right: auto; margin-left: auto; }
   .hero-copy .hero-stats { text-align: center; }
@@ -2312,6 +2344,7 @@ body.hero-compact .pref-summary-title { font-size: var(--fs-12); }
   .hero { background-size: cover, 64px 64px, cover; background-position: center, right 12px top 4px, center; }
   .hero-inner { gap: 24px; }
   .hero-copy h1 { font-size: 1.9rem; }
+  .hero-copy .hero-stats { width: 100%; justify-content: center; border-radius: var(--r-carte); font-size: var(--fs-12); }
   .hero-search-panel { padding: 16px; border-radius: 14px; }
   .modal-card.detail-card { width: 94vw; max-height: 90vh; padding: 20px; }
   .home-actions, .status-legend { grid-template-columns: 1fr; }
@@ -2328,24 +2361,19 @@ body.hero-compact .pref-summary-title { font-size: var(--fs-12); }
   [data-theme='dark'] .home-action:hover, [data-theme='dark'] .search-example:hover { transform: none; }
 }
 
-/* --- Symbole européen sur le hero (élément dédié) ----------------------- */
 .hero { position: relative; overflow: hidden; }
-.hero-stars {
-  position: absolute;
-  z-index: 0;
-  left: 50%;
-  top: 46%;
-  transform: translate(-50%, -50%);
-  width: clamp(200px, 24vw, 320px);
-  height: auto;
-  image-rendering: pixelated;
-  pointer-events: none;
-  opacity: 0.95;
-  filter: drop-shadow(0 0 28px rgba(255, 210, 0, 0.28));
-}
 .hero-inner { position: relative; z-index: 1; }
+.hero-kicker { display: flex; align-items: center; gap: 12px; }
+.hero-stars {
+  width: 56px;
+  height: 56px;
+  flex: 0 0 auto;
+  object-fit: contain;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 0 14px rgba(255, 210, 0, 0.3));
+}
 @media (max-width: 900px) {
-  .hero-stars { left: auto; right: 14px; top: 12px; transform: none; width: 64px; filter: drop-shadow(0 0 14px rgba(255, 210, 0, 0.3)); }
+  .hero-stars { width: 40px; height: 40px; }
 }
 html, body { overflow-x: clip; }
 
@@ -2385,11 +2413,12 @@ html, body { overflow-x: clip; }
 /* --- Favoris / comparaison / code-barres ---------------------------------- */
 .carte.carte-v2 { position: relative; }
 .fav-btn {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  width: 34px;
-  height: 34px;
+  position: static;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  padding: 0;
   border-radius: 10px;
   border: 1px solid var(--bordure);
   background: var(--surface);
@@ -2397,13 +2426,32 @@ html, body { overflow-x: clip; }
   font-size: 18px;
   line-height: 1;
   cursor: pointer;
-  z-index: 2;
 }
 .fav-btn:hover { color: var(--or); border-color: var(--or); }
 .fav-btn.fav-active { color: var(--or); border-color: var(--or); background: color-mix(in srgb, var(--or) 12%, var(--surface)); }
 .fav-btn:focus-visible { outline: 2px solid var(--or); outline-offset: 2px; }
 .fiche-head .fav-btn { position: static; margin-left: auto; flex: 0 0 auto; }
-.compare-cb { position: absolute; bottom: 10px; right: 10px; width: 22px; height: 22px; accent-color: var(--or); cursor: pointer; }
+.carte.carte-v2:has(.compare-cb) { padding-bottom: 64px; }
+.compare-cb {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  appearance: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  border: 1px solid var(--bordure);
+  border-radius: 10px;
+  background: var(--surface);
+  color: #0b1630;
+  cursor: pointer;
+}
+.compare-cb:hover { border-color: var(--or); }
+.compare-cb:checked { border-color: var(--or); background: var(--or); }
+.compare-cb:checked::after { content: '✓'; font-size: 26px; font-weight: 700; line-height: 1; }
+.compare-cb:focus-visible { outline: 2px solid var(--or); outline-offset: 2px; }
 .table-compare { width: 100%; border-collapse: collapse; margin-top: 12px; background: var(--surface); border: 1px solid var(--bordure); border-radius: var(--r-carte); overflow: hidden; }
 .table-compare th, .table-compare td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--bordure); font-size: var(--fs-14); vertical-align: top; }
 .table-compare tr:last-child th, .table-compare tr:last-child td { border-bottom: 0; }
@@ -2416,5 +2464,26 @@ html, body { overflow-x: clip; }
 .barcode-result { margin-top: 10px; font-size: var(--fs-14); color: var(--texte); line-height: 1.5; }
 @media (max-width: 600px) {
   .table-compare { display: block; overflow-x: auto; }
-  .fav-btn { width: 38px; height: 38px; }
+  .fav-btn { width: 44px; height: 44px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+  }
+  .home-action:hover, .search-example:hover, .cat-card:hover, .carte:hover { transform: none !important; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .hero, .topbar, .controls, .hero-search-panel, .hero-copy .hero-stats, .intro-panel, .trust-panel,
+  .cat-card, .modal-card.detail-card, .home-action, .search-example, .detail dl.en-bref-v2,
+  .detail .fiche-texte, .detail .fiche-histoire, .detail .sources, .detail .fiche-liens {
+    background: var(--surface) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
 }

@@ -132,7 +132,7 @@ if (existsSync(enrichPath)) {
 
 function avatarDataUri(nom: string, couleur: string): string {
   const initial = (nom.trim()[0] ?? '?').toUpperCase();
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96"><rect width="96" height="96" rx="20" fill="${couleur}"/><text x="48" y="64" font-family="system-ui,sans-serif" font-size="48" font-weight="700" fill="#ffffff" text-anchor="middle">${initial}</text></svg>`;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96"><rect width="96" height="96" rx="20" fill="#ffffff"/><text x="48" y="64" font-family="system-ui,sans-serif" font-size="48" font-weight="700" fill="${couleur}" text-anchor="middle">${initial}</text></svg>`;
   return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
 }
 
@@ -153,13 +153,20 @@ for (const s of secteurs) {
             .then(async (r) => {
               if (r.ok) {
                 const buf = Buffer.from(await r.arrayBuffer());
-                if (buf.length > 200) writeFileSync(file, buf);
+                if (buf.length > 200) {
+                  writeFileSync(file, buf);
+                  g.logo = `assets/logos/${filename}`;
+                }
               }
             })
             .catch(() => {});
         }
         g.logo = `assets/logos/${filename}`;
       }
+    }
+    if (g.logo && !/^(?:https?:|data:)/.test(g.logo)) {
+      const localLogo = path.join(rootDir, 'public', g.logo.replace(/^\/+/, ''));
+      if (!existsSync(localLogo)) g.logo = undefined;
     }
     if (!g.logo) {
       let h = 0;

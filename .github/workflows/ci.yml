@@ -31,13 +31,16 @@ jobs:
           node --check tools/rapport-quotidien.mjs
           node --check tools/alertes-noop.mjs
           node --check tools/audit-cyber.mjs
+          node --check tools/apercu.mjs
+          node --check tools/fix-design.mjs
+          node tools/test-fix-design.mjs
           node tools/test-reporting-quotidien.mjs
       - name: Tests de pertinence de la recherche (consommer-europeen)
         if: hashFiles('consommer-europeen/package.json') != ''
         working-directory: consommer-europeen
         run: |
           PORT=3999 RL_LIMIT=100000 node dist/server.js > /tmp/serveur.log 2>&1 &
-          for i in $(seq 1 30); do curl -sf http://localhost:3999/healthz > /dev/null && break; sleep 1; done
+          for _ in $(seq 1 30); do curl -sf http://localhost:3999/healthz > /dev/null && break; sleep 1; done
           node tools/test-recherche.mjs http://localhost:3999 --strict
       - name: Install + build de l'app racine (chat Mistral)
         if: hashFiles('package.json') != ''
@@ -59,6 +62,39 @@ jobs:
       contents: write
       pull-requests: write
     steps:
+      - name: Attendre la validation des PR design
+        if: >-
+          startsWith(github.head_ref, 'bot/design-') || startsWith(github.head_ref, 'vibe/design-') ||
+          (github.event_name == 'workflow_dispatch' &&
+          (startsWith(github.ref_name, 'bot/design-') || startsWith(github.ref_name, 'vibe/design-')))
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BRANCH: ${{ github.head_ref || github.ref_name }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          if [ -z "$PR_NUMBER" ]; then
+            PR_NUMBER=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --head "$BRANCH" --json number --jq '.[0].number // empty')
+          fi
+          SHA=$(gh pr view "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --json headRefOid --jq .headRefOid)
+          for _ in $(seq 1 90); do
+            gh api "repos/$GITHUB_REPOSITORY/commits/$SHA/check-runs" > /tmp/checks-design.json
+            TOTAL=$(jq '[.check_runs[] | select(.name == "apercu")] | length' /tmp/checks-design.json)
+            TERMINES=$(jq '[.check_runs[] | select(.name == "apercu" and .status == "completed")] | length' /tmp/checks-design.json)
+            if [ "$TOTAL" -gt 0 ] && [ "$TERMINES" = "$TOTAL" ]; then
+              ECHECS=$(jq '[.check_runs[] | select(.name == "apercu" and .conclusion != "success")] | length' /tmp/checks-design.json)
+              if [ "$ECHECS" -gt 0 ]; then
+                jq -r '.check_runs[] | select(.name == "apercu") | "\(.name) : \(.status) / \(.conclusion)"' /tmp/checks-design.json
+                exit 1
+              fi
+              echo "Audit design validé pour $BRANCH."
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "Délai dépassé en attendant le check apercu de $BRANCH."
+          exit 1
+
       - name: Fusionner la PR automatique après une CI verte
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
