@@ -454,6 +454,79 @@ app.post('/api/contestations', (req, res) => {
   res.json({ ok: true });
 });
 
+app.get('/api/export', (req, res) => {
+  const pref = getPref(req);
+  const lignes = secteurs.flatMap((s2) => s2.groupes.map((g) => {
+    const it = withStatut(g, pref, s2);
+    return {
+      id: it.id,
+      groupe: it.groupe,
+      secteur: s2.nom,
+      statut: it.statut,
+      statutLabel: it.statutLabel,
+      controle: it.siege,
+      siege_pays: it.siege_pays,
+      sous_categorie: it.sous_categorie ?? '',
+      marques: (it.marques ?? []).join(' | '),
+      lieux_production: (it.lieux_production ?? []).join(' | '),
+      certifications: (it.certifications ?? []).join(' | '),
+      sources: (it.sources ?? []).join(','),
+      site: it.site ?? '',
+      commentaire: (it.commentaire ?? '').replace(/\[\d+(?:\s*,\s*\d+)*\]/g, '').trim(),
+      produits: (it.produits ?? []).map((p2) => p2.nom).join(' | '),
+    };
+  }));
+  res.json({ version: grille.meta?.version ?? '', dateDonnees: grille.meta?.date ?? '', licence: 'CC BY-SA 4.0', source: 'https://github.com/cirbac/Mistral-chat-app/tree/main/consommer-europeen', total: lignes.length, groupes: lignes });
+});
+
+app.get('/export.csv', (req, res) => {
+  const pref = getPref(req);
+  const cols = ['id', 'groupe', 'secteur', 'statut', 'statutLabel', 'controle', 'siege_pays', 'sous_categorie', 'marques', 'lieux_production', 'certifications', 'sources', 'site', 'commentaire', 'produits'];
+  const esc = (v: unknown) => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+  const lignes = secteurs.flatMap((s2) => s2.groupes.map((g) => {
+    const it = withStatut(g, pref, s2);
+    return { id: it.id, groupe: it.groupe, secteur: s2.nom, statut: it.statut, statutLabel: it.statutLabel, controle: it.siege, siege_pays: it.siege_pays, sous_categorie: it.sous_categorie ?? '', marques: (it.marques ?? []).join(' | '), lieux_production: (it.lieux_production ?? []).join(' | '), certifications: (it.certifications ?? []).join(' | '), sources: (it.sources ?? []).join(','), site: it.site ?? '', commentaire: (it.commentaire ?? '').replace(/\[\d+(?:\s*,\s*\d+)*\]/g, '').trim(), produits: (it.produits ?? []).map((p2) => p2.nom).join(' | ') };
+  }));
+  const csv = [cols.join(';')].concat(lignes.map((l) => cols.map((c: string) => esc((l as Record<string, unknown>)[c])).join(';'))).join('\n');
+  res.setHeader('Content-Type', 'text/csv; charset=utf-8');
+  res.setHeader('Content-Disposition', 'attachment; filename="consommer-europeen-export.csv"');
+  res.send(csv);
+});
+
+app.get('/api/off/barcode/:code', async (req, res) => {
+  const code = String(req.params.code ?? '').replace(/\D/g, '').slice(0, 14);
+  if (code.length < 8) { res.status(400).json({ error: 'Code-barres invalide (8 chiffres min.).' }); return; }
+  try {
+    const fields = 'code,product_name,brands,quantity,nutriscore_grade,ecoscore_grade,nova_group,image_front_url,url';
+    const r = await fetch('https://world.openfoodfacts.org/api/v0/product/' + code + '.json?fields=' + fields, { headers: { 'User-Agent': 'CirbaConsult/1.0 (contact alexis.abric@cirbaconsult.com)' } });
+    if (r.status !== 200) { res.json({ disponible: false }); return; }
+    const j = (await r.json()) as { status?: number; product?: Record<string, unknown> };
+    if (j.status !== 1 || !j.product) { res.json({ disponible: false }); return; }
+    const p2 = j.product;
+    const marque = String(p2.brands ?? '').split(',')[0].trim();
+    let groupeId: string | null = null;
+    if (marque) {
+      const r2 = moteur.rechercher(marque, () => true);
+      if (r2.recommandes.length > 0) groupeId = r2.recommandes[0].g.id;
+    }
+    res.json({
+      disponible: true,
+      code,
+      nom: String(p2.product_name ?? ''),
+      marque,
+      quantite: String(p2.quantity ?? ''),
+      nutriscore: p2.nutriscore_grade ?? null,
+      ecoscore: p2.ecoscore_grade ?? null,
+      nova: p2.nova_group ?? null,
+      image: p2.image_front_url ?? null,
+      url: p2.url ?? null,
+      groupeId,
+    });
+  } catch {
+    res.status(502).json({ error: 'Open Food Facts indisponible.' });
+  }
+});
+
 app.get('/api/meta', (_req, res) => {
   res.json({
     meta: grille.meta,
