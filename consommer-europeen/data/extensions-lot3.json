@@ -856,7 +856,7 @@
     ],
     "siege": "Chine (Singapour, siège opérationnel)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "",
     "commentaire": "Plateforme chinoise de fast fashion en ligne. [342]",
     "sources": [
@@ -876,7 +876,7 @@
     ],
     "siege": "Chine (Pinduoduo)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "",
     "commentaire": "Marketplace chinois (PDD). [342]",
     "sources": [
@@ -1712,7 +1712,7 @@
     ],
     "siege": "Hong Kong",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "",
     "commentaire": "Jouets éducatifs pour enfants. [347]",
     "sources": [
@@ -2404,7 +2404,7 @@
     ],
     "siege": "Chine (Shanghai)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "",
     "commentaire": "Leader chinois du VE premium, batteries échangeables. [331]",
     "sources": [
@@ -2432,7 +2432,7 @@
     ],
     "siege": "Chine (Guangzhou)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "",
     "commentaire": "Constructeur chinois de VE intelligents. [331]",
     "sources": [
@@ -2464,7 +2464,7 @@
     ],
     "siege": "Chine (Hangzhou)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "",
     "commentaire": "Groupe chinois propriétaire de Volvo, Polestar, Lotus. [331]",
     "sources": [
@@ -2622,7 +2622,7 @@
     ],
     "siege": "Chine (Hangzhou)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "",
     "commentaire": "Leader chinois des motos de moyenne cylindrée. [332]",
     "sources": [
@@ -2710,7 +2710,7 @@
     ],
     "siege": "Chine (Shanghai)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "",
     "commentaire": "Fabricant chinois de pneus budget. [333]",
     "sources": [
@@ -2843,7 +2843,7 @@
     ],
     "siege": "Chine (Foshan)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "",
     "commentaire": "N°1 mondial des climatiseurs et petit électroménager. [334]",
     "sources": [
@@ -3003,7 +3003,7 @@
     ],
     "siege": "Chine (Shenzhen)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "",
     "commentaire": "Géant chinois des télécoms et smartphones (Mate, Pura). [336]",
     "sources": [
@@ -3025,7 +3025,7 @@
     ],
     "siege": "Chine (Pékin)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "",
     "commentaire": "N°2 mondial du smartphone, écosystème connecté. [336]",
     "sources": [

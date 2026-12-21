@@ -22,8 +22,7 @@ const STATUTS = {
   rang1: { couleur: 'rgb(76, 195, 138)', fond: 'rgb(29, 61, 87)' },
   rang2: { couleur: 'rgb(108, 180, 255)', fond: 'rgb(34, 59, 105)' },
   vigilance: { couleur: 'rgb(242, 184, 75)', fond: 'rgb(56, 60, 77)' },
-  hors_zones: { couleur: 'rgb(163, 173, 194)', fond: 'rgb(43, 58, 96)' },
-  a_ecarter: { couleur: 'rgb(255, 128, 128)', fond: 'rgb(58, 51, 85)' },
+  hors_zones: { couleur: 'rgb(255, 128, 128)', fond: 'rgb(58, 51, 85)' },
 };
 
 const resultats = [];

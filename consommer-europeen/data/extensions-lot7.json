@@ -206,7 +206,7 @@
     ],
     "siege": "Chine (Hangzhou)",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "",
     "commentaire": "Marque VE premium de Geely. [321, 330]",
     "sources": [
@@ -235,7 +235,7 @@
     ],
     "siege": "Chine",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "",
     "commentaire": "VE chinois abordables. [321, 330]",
     "sources": [

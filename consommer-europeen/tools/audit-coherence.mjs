@@ -42,7 +42,7 @@ for (const { g } of all) {
   const etranger = /contrôl|rachet|filiale|propriét|fonds|actionnair|détenu|participation|maison mère|holding|états-unis|chine|japon|corée|taïwan|canada/i.test(g.commentaire || '');
   if (g.statut === 'rang1' && pays && !UE.has(pays)) rapport.incoherences.push('rang1 hors UE: ' + g.id + ' (' + pays + ')');
   if (g.statut === 'rang2' && pays && !HD.has(pays)) rapport.incoherences.push('rang2 hors HD: ' + g.id + ' (' + pays + ')');
-  if ((g.statut === 'hors_zones' || g.statut === 'a_ecarter') && UE.has(pays) && !etranger) rapport.incoherences.push(g.statut + ' siège UE sans contrôle étranger mentionné: ' + g.id);
+  if (g.statut === 'hors_zones' && UE.has(pays) && !etranger) rapport.incoherences.push(g.statut + ' siège UE sans contrôle étranger mentionné: ' + g.id);
   if (!g.marques || g.marques.length === 0 || g.marques.every((m) => !m || m.trim().length < 2)) {
     rapport.marquesVides.push(g.id);
     if (FIX) { g.marques = [g.groupe]; fixes.push('marques remplies: ' + g.id); touched.add(gidFile.get(g.id)); }

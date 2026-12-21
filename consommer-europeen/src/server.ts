@@ -288,7 +288,7 @@ const sources: Record<string, string> = Object.assign(
 );
 Object.assign(sources, ajoutsSources);
 
-const STATUT_ORDRE = ['rang1', 'rang2', 'vigilance', 'hors_zones', 'a_ecarter'];
+const STATUT_ORDRE = ['rang1', 'rang2', 'vigilance', 'hors_zones'];
 const statutsById = new Map(grille.statuts.map((s) => [s.id, s]));
 
 function recommande(statut: string, siegePays: string, pref: string): boolean {
@@ -520,7 +520,7 @@ for (const s of secteurs) {
 {
   const byName = new Map<string, Groupe>();
   for (const s of secteurs) for (const g of s.groupes) byName.set(norm(g.groupe), g);
-  const PRUDENCE: Record<string, number> = { a_ecarter: 0, hors_zones: 1, vigilance: 2, rang2: 3, rang1: 4, propose: 5 };
+  const PRUDENCE: Record<string, number> = { hors_zones: 1, vigilance: 2, rang2: 3, rang1: 4, propose: 5 };
   for (const s of secteurs) {
     for (const g of s.groupes) {
       const m = /\(([^)]+)\)\s*$/.exec(g.groupe);
@@ -561,7 +561,7 @@ function dedupGroupes() {
         if (!ex.commentaire && g.commentaire) ex.commentaire = g.commentaire;
         if (!ex.site && g.site) { ex.site = g.site; ex.logo = g.logo; }
         if (!ex.histoire && g.histoire) ex.histoire = g.histoire;
-        const PRUDENCE: Record<string, number> = { a_ecarter: 0, hors_zones: 1, vigilance: 2, rang2: 3, rang1: 4, propose: 5 };
+        const PRUDENCE: Record<string, number> = { hors_zones: 1, vigilance: 2, rang2: 3, rang1: 4, propose: 5 };
         if (g.statut !== 'propose' && ex.statut !== 'propose' && PRUDENCE[g.statut] < PRUDENCE[ex.statut]) ex.statut = g.statut;
       } else {
         seen.set(key, g);

@@ -14,8 +14,7 @@
    "rang1": 322,
    "rang2": 119,
    "vigilance": 22,
-   "hors_zones": 90,
-   "a_ecarter": 62
+   "hors_zones": 152
   },
   "nouveautes_v4": [
    "Canada ajouté aux pays de Rang 2 (1Password, GrapheneOS, BRP, Lululemon, Spin Master, Air Canada, McCain, Saputo, Kobo, Restaurant Brands International).",
@@ -88,16 +87,9 @@
   },
   {
    "id": "hors_zones",
-   "label": "Hors zones",
-   "couleur": "#A3ADC2",
-   "description": "Contrôle hors de vos zones mais non chinois (Turquie, États-Unis). À arbitrer selon votre politique.",
-   "pictogramme": "■"
-  },
-  {
-   "id": "a_ecarter",
-   "label": "À écarter",
+   "label": "Hors démocraties",
    "couleur": "#FF8080",
-   "description": "Contrôle chinois, direct ou via un actionnaire majoritaire.",
+   "description": "Contrôle en Chine, aux États-Unis, en Russie, en Turquie ou dans tout autre pays n'appliquant pas de système démocratique établi.",
    "pictogramme": "✖"
   },
   {
@@ -127,7 +119,7 @@
   {
    "id": "all",
    "label": "Tout afficher",
-   "description": "Toutes les lignes, y compris Hors zones et À écarter (affichées barrées)."
+   "description": "Toutes les lignes, y compris « Hors démocraties » (affichées barrées)."
   }
  ]
 }

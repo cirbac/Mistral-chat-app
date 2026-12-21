@@ -166,7 +166,7 @@
     ],
     "siege": "Japon (marque)",
     "siege_pays": "JP",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "Ordinateurs",
     "commentaire": "Lenovo contrôle 51 % de la coentreprise, Fujitsu 44 % et la Banque de développement du Japon 5 % [21] .",
     "sources": [
@@ -185,7 +185,7 @@
     ],
     "siege": "Chine",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "Ordinateurs",
     "commentaire": "Groupe chinois. [606]",
     "sources": [
@@ -239,7 +239,7 @@
     ],
     "siege": "Chine",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "Liseuses",
     "commentaire": "Groupe chinois. Non revérifié. [609]",
     "sources": [
@@ -496,7 +496,7 @@
     ],
     "siege": "États-Unis (Lexington)",
     "siege_pays": "US",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "Audio, photo et impression",
     "commentaire": "Rachat par un consortium chinois selon mes informations. Non revérifié. [622]",
     "sources": [
@@ -514,7 +514,7 @@
     ],
     "siege": "Suède (Göteborg)",
     "siege_pays": "SE",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "Audio, photo et impression",
     "commentaire": "Marque détenue par DJI (Chine) selon mes informations. Non revérifié. [623]",
     "sources": [
@@ -550,7 +550,7 @@
     ],
     "siege": "Chine",
     "siege_pays": "CN",
-    "statut": "a_ecarter",
+    "statut": "hors_zones",
     "sous_categorie": "Réseau et stockage",
     "commentaire": "Groupe d'origine chinoise selon mes informations. Non revérifié. [625]",
     "sources": [

@@ -18,7 +18,7 @@ NOMS = {
     '21': 'Restauration et livraison de repas', '22': 'Sources',
 }
 
-STATUTS = {'rang 1': 'rang1', 'rang 2': 'rang2', 'vigilance': 'vigilance', 'hors zones': 'hors_zones', 'à écarter': 'a_ecarter', 'a écarter': 'a_ecarter', 'a ecarter': 'a_ecarter'}
+STATUTS = {'rang 1': 'rang1', 'rang 2': 'rang2', 'vigilance': 'vigilance', 'hors zones': 'hors_zones', 'à écarter': 'hors_zones', 'a écarter': 'hors_zones', 'a ecarter': 'hors_zones'}
 
 PAYS = {
     'france': 'FR', 'allemagne': 'DE', 'pays-bas': 'NL', 'suède': 'SE', 'italie': 'IT',
@@ -219,7 +219,7 @@ for s in secteurs:
         statuts[g['statut']] = statuts.get(g['statut'], 0) + 1
 print('secteurs:', len(secteurs), 'total groupes:', total)
 print('statuts:', statuts)
-print('attendu (doc): rang1=322 rang2=119 vigilance=22 hors_zones=90 a_ecarter=62 total=615 lignes')
+print('attendu (doc): rang1=322 rang2=119 vigilance=22 hors_zones=152 total=615 lignes')
 print('sources:', len(sources), '| anomalies:', len(anomalies))
 for a in anomalies[:8]:
     print('  ANOM', a['secteur'], a['brut'][:120])
