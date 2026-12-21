@@ -2527,3 +2527,12 @@ html, body { overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) {
   .hero-stars { animation: none; }
 }
+
+/* --- Polish mobile : contraste sous-titre + label recherches --- */
+.hero-copy .hero-sub { color: var(--texte); }
+@media (max-width: 900px) {
+  .hero-copy .hero-sub { font-size: 1rem; }
+  .hero-copy h1 { text-align: center; }
+}
+.search-examples-label { text-transform: none; letter-spacing: 0.02em; font-size: var(--fs-12); }
+.search-example { align-items: center; line-height: 1; }
