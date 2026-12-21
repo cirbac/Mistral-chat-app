@@ -1919,6 +1919,15 @@ body.hero-compact .chips {
 .verif-nom { font-weight: 600; }
 
 .hero { background-size: cover, 0 0, cover; }
+.hero-intro {
+  max-width: 65ch;
+  margin: 0 auto 20px;
+  color: var(--texte-doux);
+  font-size: var(--fs-16);
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+body.hero-compact .hero-intro { display: none; }
 .hero h1 { text-wrap: balance; }
 .hero-title-compact { display: none; }
 .search-label {
