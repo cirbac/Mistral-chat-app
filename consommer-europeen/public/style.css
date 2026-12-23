@@ -2554,3 +2554,10 @@ html, body { overflow-x: clip; }
   .onboarding { flex-direction: column; align-items: stretch; text-align: left; }
   #onboarding-ok { width: 100%; }
 }
+
+/* --- Page /methode --- */
+.statuts-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; margin: 12px 0 8px; }
+.statut-card { display: flex; gap: 10px; align-items: flex-start; background: var(--surface); border: 1px solid var(--bordure); border-radius: var(--r-14); padding: 12px 14px; }
+.statut-card strong { color: var(--texte); font-size: var(--fs-16); }
+.statut-card p { margin: 4px 0 0; color: var(--texte-doux); font-size: var(--fs-14); line-height: 1.5; }
+.statut-picto { font-size: 20px; line-height: 1.2; }
