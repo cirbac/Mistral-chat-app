@@ -325,11 +325,13 @@ function norm(s: string): string {
 
 function withStatut(g: Groupe, pref: string, secteur?: Secteur) {
   const st = statutsById.get(g.statut);
+  const commentaire = (g.commentaire ?? '').replace(/\[\d+(?:\s*,\s*\d+)*\]/g, '').trim();
   return {
     ...g,
     statutLabel: st?.label ?? g.statut,
     statutCouleur: st?.couleur ?? '#6e7781',
     recommande: recommande(g.statut, g.siege_pays, pref),
+    aCompleter: !(g.sources && g.sources.length) || !commentaire || !g.site,
     secteurId: secteur?.id,
     secteurNom: secteur?.nom,
   };

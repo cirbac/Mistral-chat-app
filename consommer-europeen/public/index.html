@@ -72,6 +72,13 @@
 
     <main class="contenu">
       <section id="home" class="home">
+        <div id="onboarding" class="onboarding hidden" role="region" aria-label="Bienvenue">
+          <div class="onboarding-txt">
+            <strong>Bienvenue 👋</strong>
+            <p>Recherchez une marque ou un produit, choisissez votre préférence en haut à droite (France / Europe / Hautes démocraties), puis cliquez sur une carte : la fiche détaille le <b>statut</b>, le <b>contrôle</b>, la <b>production</b> et les <b>sources</b>.</p>
+          </div>
+          <button id="onboarding-ok" class="chip chip-active" type="button">J'ai compris</button>
+        </div>
         <div class="home-actions" aria-label="Actions principales">
           <button id="btn-catalogue" class="home-action home-action-primary" type="button">
             <span class="home-action-text">
@@ -190,7 +197,7 @@
 
     <footer id="footer" class="footer">
       <div class="footer-chonk">fait avec Mistral <img class="chat-pixel" src="assets/chat-pixel.png" alt="chat orange pixelisé" /></div>
-      <p class="footer-links"><a href="#/favoris" data-i18n="footerFav">Mes favoris</a> · <a href="/api/export" download>Export JSON</a> · <a href="/export.csv" download>Export CSV</a> · <a href="/mentions-legales" data-i18n="footerLegal">Mentions légales</a> · <a href="/mentions-legales#charte" data-i18n="footerCharte">Charte d'indépendance</a></p>
+      <p class="footer-links"><a href="#/favoris" data-i18n="footerFav">Mes favoris</a> · <a href="/api/export" download>Export JSON</a> · <a href="/export.csv" download>Export CSV</a> · <a href="#" id="footer-aide" data-i18n="footerAide">Aide</a> · <a href="/mentions-legales" data-i18n="footerLegal">Mentions légales</a> · <a href="/mentions-legales#charte" data-i18n="footerCharte">Charte d'indépendance</a></p>
     </footer>
     </div>
 
