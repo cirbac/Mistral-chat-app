@@ -31,7 +31,7 @@ on:
       n:
         description: 'Nombre de marques (phase marques)'
         required: false
-        default: '6'
+        default: '12'
 
 permissions:
   actions: write

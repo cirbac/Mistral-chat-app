@@ -2543,3 +2543,14 @@ html, body { overflow-x: clip; }
 }
 .search-examples-label { text-transform: none; letter-spacing: 0.02em; font-size: var(--fs-12); }
 .search-example { align-items: center; line-height: 1; }
+
+/* --- Onboarding + badge fiche à compléter --- */
+.onboarding { display: flex; align-items: center; gap: 16px; background: var(--surface); border: 1px solid var(--bordure); border-left: 4px solid var(--or); border-radius: var(--r-carte); padding: 16px 18px; margin-bottom: 20px; }
+.onboarding-txt p { margin: 4px 0 0; color: var(--texte-doux); font-size: var(--fs-14); line-height: 1.55; }
+.onboarding-txt strong { color: var(--texte); }
+#onboarding-ok { flex: 0 0 auto; min-height: 44px; }
+.badge-completer { display: inline-block; margin: 10px 0 0; padding: 6px 12px; border-radius: 999px; background: color-mix(in srgb, var(--or) 10%, var(--surface)); border: 1px solid color-mix(in srgb, var(--or) 45%, var(--bordure)); color: var(--or); font-size: var(--fs-12); }
+@media (max-width: 600px) {
+  .onboarding { flex-direction: column; align-items: stretch; text-align: left; }
+  #onboarding-ok { width: 100%; }
+}

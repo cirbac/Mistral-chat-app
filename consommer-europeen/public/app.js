@@ -78,6 +78,8 @@ const I18N_EN = {
   footerFav: 'My favourites',
   footerLegal: 'Legal notices',
   footerCharte: 'Independence charter',
+  aCompleter: 'Profile being sourced — help us via « Report an error »',
+  footerAide: 'Help',
 };
 function t(k, fr) { return state.lang === 'en' && I18N_EN[k] ? I18N_EN[k] : fr; }
 
@@ -142,6 +144,9 @@ const el = {
   cataloguePlus: document.getElementById('catalogue-plus'),
   btnCatalogue: document.getElementById('btn-catalogue'),
   btnVerifier: document.getElementById('btn-verifier'),
+  onboarding: document.getElementById('onboarding'),
+  onboardingOk: document.getElementById('onboarding-ok'),
+  footerAide: document.getElementById('footer-aide'),
   favoris: document.getElementById('favoris'),
   favorisRetour: document.getElementById('favoris-retour'),
   favorisCount: document.getElementById('favoris-count'),
@@ -743,6 +748,12 @@ async function showGroupe(id) {
   const head = document.createElement('div');
   head.className = 'fiche-head';
   head.appendChild(boutonFavori(g.id));
+  if (g.aCompleter) {
+    const ac = document.createElement('span');
+    ac.className = 'badge-completer';
+    ac.textContent = '⚠ ' + t('aCompleter', 'Fiche en cours de sourcing — aidez-nous via « Signaler une erreur »');
+    el.detail.appendChild(ac);
+  }
   const av = document.createElement('span');
   av.className = 'carte-avatar fiche-avatar';
   av.textContent = (g.groupe || '?').trim().charAt(0).toUpperCase();
@@ -1783,6 +1794,16 @@ if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
 }
 
+el.onboardingOk.addEventListener('click', () => {
+  el.onboarding.classList.add('hidden');
+  try { localStorage.setItem('ce-onboarding', '1'); } catch {}
+});
+el.footerAide.addEventListener('click', (e) => {
+  e.preventDefault();
+  el.onboarding.classList.remove('hidden');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
 async function init() {
   state.meta = await api('/api/meta');
   if (!state.meta.preferences.some((p) => p.id === state.pref)) state.pref = 'ue';
@@ -1800,6 +1821,9 @@ async function init() {
     routeFromHash();
   });
   applyLang();
+  let vu = false;
+  try { vu = localStorage.getItem('ce-onboarding') === '1'; } catch {}
+  if (!vu && el.onboarding) el.onboarding.classList.remove('hidden');
   routeFromHash();
   const mPath = location.pathname.match(/^\/marque\/(.+)/);
   const mid = (window).__MARQUE_ID || (mPath ? decodeURIComponent(mPath[1]) : '');
