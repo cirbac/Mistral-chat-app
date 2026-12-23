@@ -402,6 +402,10 @@ app.get('/', (_req, res) => {
   res.sendFile(path.join(rootDir, 'public', 'index.html'));
 });
 
+app.get('/methode', (_req, res) => {
+  res.sendFile(path.join(rootDir, 'public', 'methode.html'));
+});
+
 app.get('/mentions-legales', (_req, res) => {
   res.sendFile(path.join(rootDir, 'public', 'mentions-legales.html'));
 });

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Méthode — Consommer européen</title>
+    <meta name="description" content="Comment Consommer européen classe les marques : critères, statuts, préférences, sources et contribution." />
+    <meta property="og:title" content="Méthode — Consommer européen" />
+    <meta property="og:description" content="Chaque fiche est classée selon le pays qui contrôle le capital, avec ses sources affichées." />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="topbar-left" href="/" aria-label="Accueil">
+        <img class="logo" src="assets/logo-white.png" alt="Cirba Consult — accueil" />
+      </a>
+      <div class="topbar-spacer"></div>
+    </header>
+    <div class="page">
+      <main class="contenu legal-page" id="methode-contenu">
+        <p class="section-kicker">Méthode et transparence</p>
+        <h1>Comment sont classées les marques ?</h1>
+        <p id="methode-texte" class="intro-text"></p>
+        <ol id="methode-criteres" class="method-steps"></ol>
+        <h2>Les statuts</h2>
+        <div id="statuts-grid" class="statuts-grid"></div>
+        <h2>Les préférences d'affichage</h2>
+        <div id="prefs-grid" class="statuts-grid"></div>
+        <h2>Contribuer</h2>
+        <p>Chaque fiche affiche ses sources et un bouton « Signaler une erreur ». Les données sont ouvertes (export JSON/CSV), la méthode et la charte d'indépendance sont publiques.</p>
+        <p class="footer-links">
+          <a href="/api/export" download>Export JSON</a> · <a href="/export.csv" download>Export CSV</a> ·
+          <a href="/mentions-legales#charte">Charte d'indépendance</a> · <a href="/mentions-legales">Mentions légales</a> ·
+          <a href="https://github.com/cirbac/Mistral-chat-app/tree/main/consommer-europeen">Code source</a>
+        </p>
+        <p><a href="/">← Retour à l'accueil</a></p>
+      </main>
+      <footer id="footer" class="footer">
+        <div class="footer-chonk">fait avec Mistral <img class="chat-pixel" src="assets/chat-pixel.png" alt="chat orange pixelisé" /></div>
+        <p class="footer-links"><a href="/methode">Méthode</a> · <a href="/mentions-legales">Mentions légales</a></p>
+      </footer>
+    </div>
+    <script src="methode.js"></script>
+  </body>
+</html>
