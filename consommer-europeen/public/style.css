@@ -2636,3 +2636,12 @@ html, body { overflow-x: clip; }
 [data-theme='light'] .cat-body strong { color: var(--texte); }
 [data-theme='light'] .cat-body small { color: var(--texte-doux); }
 [data-theme='light'] .cat-num { color: #8f7200; }
+[data-theme='light'] .footer-chonk { color: var(--texte-doux); }
+[data-theme='light'] .footer-links a { color: var(--texte-doux); }
+[data-theme='light'] .footer-links a:hover { color: #8f7200; }
+[data-theme='light'] .legal-page p strong, [data-theme='light'] .legal-page strong { color: var(--texte); }
+[data-theme='light'] .method-step-number { background: #ffd200; color: #0b1630; }
+[data-theme='light'] .method-steps strong { color: var(--texte); }
+[data-theme='light'] .method-steps p { color: var(--texte-doux); }
+[data-theme='light'] .intro-text { color: var(--texte-doux); }
+[data-theme='light'] .home-titre { color: var(--texte); }
