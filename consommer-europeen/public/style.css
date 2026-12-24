@@ -2632,3 +2632,7 @@ html, body { overflow-x: clip; }
 [data-theme='light'] .pref-seg button[aria-pressed='true'] { background: #ffd200; color: #0b1630; }
 [data-theme='light'] .cat-card small, [data-theme='light'] .category-heading p { color: var(--texte-doux); }
 [data-theme='light'] .section-kicker { color: #8f7200; }
+[data-theme='light'] .cat-card { color: var(--texte); }
+[data-theme='light'] .cat-body strong { color: var(--texte); }
+[data-theme='light'] .cat-body small { color: var(--texte-doux); }
+[data-theme='light'] .cat-num { color: #8f7200; }
