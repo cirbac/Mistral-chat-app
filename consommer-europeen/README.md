@@ -106,7 +106,9 @@ Les tâches en attente dans `plan-ameliorations.json` et `plan-ajouts.json` exig
 
 `node tools/cyber-quotidien.mjs` audite les packages racine et `consommer-europeen`, puis traite **au maximum un package par jour**. Le correctif n’est conservé que si un seul package change et si un second audit confirme sa résolution ; sinon les fichiers sont restaurés. Les résultats et les reports sont historisés dans `cyber-backlog.json`.
 
-Les upgrades majeurs, corrections structurelles et cas sans correctif compatible sont découpés en sous-tâches datées pour les jours suivants, avec revue humaine obligatoire. Le workflow contrôle séparément secrets, en-têtes, endpoints admin et rate-limit avant de publier au plus une PR `bot/cyber-*` après validation. Une absence de défaut démontré produit un `noOp` documenté, jamais un faux correctif ; deux `noOp` cyber consécutifs déclenchent une alerte dans la revue de 23:00.
+Les upgrades majeurs, corrections structurelles et cas sans correctif compatible sont découpés en sous-tâches datées pour les jours suivants, avec revue humaine obligatoire. Le workflow contrôle séparément secrets, en-têtes, endpoints admin et rate-limit avant de publier au plus une PR `bot/cyber-*` après validation. Une absence de défaut démontré produit un `noOp` documenté, jamais un faux correctif ; tout finding ou contrôle inconclusif invalide ce `noOp`, et deux noOp cyber consécutifs déclenchent une alerte dans la revue de 23:00.
+
+Avant chaque push `bot/*`, le workflow vérifie que GitHub Actions est autorisé à créer des PR et s’arrête **avant le push** si ce n’est pas le cas. Les noms de branches incluent le numéro de tentative pour permettre les reruns sans collision, et la création de la PR déclenche directement la CI sans dispatch redundant.
 
 ## Avertissement
 

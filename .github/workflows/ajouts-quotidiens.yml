@@ -184,7 +184,7 @@ jobs:
               printf 'Travail auto %s %s\n' "$PHASE" "$(date -u +%F)" > /tmp/lot-titre.txt
             fi
             if [ "$BRANCH" = "main" ]; then
-              BRANCH="bot/${PHASE}-$(date -u +%Y%m%d)-${GITHUB_RUN_ID}"
+              BRANCH="bot/${PHASE}-$(date -u +%Y%m%d)-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
               git checkout -B "$BRANCH"
             fi
             git add -- consommer-europeen/data
@@ -204,12 +204,19 @@ jobs:
               echo "- check:data, build tsc et tests recherche avant fusion sur main"
             } > /tmp/lot-body.md
           fi
+          if ! gh api "repos/$GITHUB_REPOSITORY/actions/permissions/workflow" > /tmp/workflow-permissions.json; then
+            echo "Publication annulée avant push : permission Actions insuffisante pour vérifier la création des PR."
+            exit 1
+          fi
+          if [ "$(jq -r '.can_approve_pull_request_tasks // false' /tmp/workflow-permissions.json)" != "true" ]; then
+            echo "Publication annulée avant push : activez Settings > Actions > General > Workflow permissions > Allow GitHub Actions to create and approve pull requests."
+            exit 1
+          fi
           git push -u origin "$BRANCH"
           PR_URL=$(gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$BRANCH" --title "$(cat /tmp/lot-titre.txt)" --body-file /tmp/lot-body.md)
           printf '%s\n' "$PR_URL" > /tmp/pr-url.txt
           printf '%s\n' "$PR_URL"
-          gh workflow run ci.yml --repo "$GITHUB_REPOSITORY" --ref "$BRANCH"
-          echo "PR créée et CI déclenchée pour $BRANCH ; la fusion sur main aura lieu après les contrôles."
+          echo "PR créée ; la CI pull_request est déclenchée pour $BRANCH et la fusion aura lieu après les contrôles."
 
       - name: Corriger une vulnérabilité cyber (un package maximum)
         if: env.PHASE == 'cyber'
@@ -277,6 +284,10 @@ jobs:
           elif [ -f /tmp/cyber-quotidien.json ]; then
             cp /tmp/cyber-quotidien.json /tmp/phase-metrics.json
           fi
+          if [ -f /tmp/phase-metrics.json ] && [ "$(jq '.findings.total // 0' /tmp/phase-metrics.json)" -gt 0 ]; then
+            jq '.noOp = false | .auditInconclusif = ((.inconclusive // []) | length > 0)' /tmp/phase-metrics.json > /tmp/phase-metrics-attention.json
+            mv /tmp/phase-metrics-attention.json /tmp/phase-metrics.json
+          fi
 
       - name: Publier le correctif cyber et son rapport
         if: env.PHASE == 'cyber'
@@ -294,7 +305,7 @@ jobs:
           fi
           PR_URL=''
           if [ -n "$(git status --porcelain -- "${FICHIERS[@]}")" ]; then
-            BRANCH="bot/cyber-$DAY-$GITHUB_RUN_ID"
+            BRANCH="bot/cyber-$DAY-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
             git checkout -B "$BRANCH"
             git add -- "${FICHIERS[@]}"
             if ! git diff --cached --quiet; then
@@ -313,6 +324,14 @@ jobs:
                 echo "- Les upgrades majeurs et corrections structurelles restent en revue humaine dans le backlog daté."
               } >> /tmp/cyber-pr.md
               git commit -m "$(cat /tmp/cyber-title.txt)"
+              if ! gh api "repos/$GITHUB_REPOSITORY/actions/permissions/workflow" > /tmp/workflow-permissions-cyber.json; then
+                echo "Publication annulée avant push : permission Actions insuffisante pour vérifier la création des PR."
+                exit 1
+              fi
+              if [ "$(jq -r '.can_approve_pull_request_tasks // false' /tmp/workflow-permissions-cyber.json)" != "true" ]; then
+                echo "Publication annulée avant push : activez Settings > Actions > General > Workflow permissions > Allow GitHub Actions to create and approve pull requests."
+                exit 1
+              fi
               git push -u origin "$BRANCH"
               PR_URL=$(gh pr create --repo "$GITHUB_REPOSITORY" --draft --base main --head "$BRANCH" --title "$(cat /tmp/cyber-title.txt)" --body-file /tmp/cyber-pr.md)
               printf '%s\n' "$PR_URL" > /tmp/pr-url.txt
@@ -323,7 +342,13 @@ jobs:
           {
             echo ""
             echo "Run : $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
-            if [ -n "$PR_URL" ]; then echo "PR : $PR_URL"; else echo "Aucune modification à publier : noOp documenté, aucun faux correctif créé."; fi
+            if [ -n "$PR_URL" ]; then
+              echo "PR : $PR_URL"
+            elif [ "$(jq -r '.noOp // false' /tmp/phase-metrics.json)" = "true" ]; then
+              echo "Aucune modification à publier : noOp documenté, aucun faux correctif créé."
+            else
+              echo "Aucune modification à publier ; les findings cyber sont consignés dans le rapport et l’issue d’audit."
+            fi
           } >> /tmp/cyber-issue.md
           TITLE_PREFIX="🛡️ Cyber quotidien $DAY"
           printf '%s\n' "$TITLE_PREFIX" > /tmp/cyber-issue-title.txt
