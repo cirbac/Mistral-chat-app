@@ -2645,3 +2645,5 @@ html, body { overflow-x: clip; }
 [data-theme='light'] .method-steps p { color: var(--texte-doux); }
 [data-theme='light'] .intro-text { color: var(--texte-doux); }
 [data-theme='light'] .home-titre { color: var(--texte); }
+[data-theme='light'] .topbar-pref select { background: #0b1630; color: #ffffff; border-color: rgba(255, 255, 255, 0.3); }
+[data-theme='light'] .topbar-pref label { color: #c3cee6; }
