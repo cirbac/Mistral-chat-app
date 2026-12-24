@@ -2620,3 +2620,16 @@ html, body { overflow-x: clip; }
 #theme-toggle { min-height: 44px; }
 [data-theme='light'] .topbar .chip { color: #ffffff; }
 [data-theme='light'] .topbar .chip:hover { color: var(--or); }
+
+/* --- Thème clair : corrections contraste (page, actions, pref) --------- */
+[data-theme='light'] .page { background: var(--fond); }
+[data-theme='light'] .home-action { background: var(--surface); color: var(--texte); border-color: var(--bordure); }
+[data-theme='light'] .home-action small { color: var(--texte-doux); }
+[data-theme='light'] .home-action-primary { background: #ffd200; color: #0b1630; border-color: #ffd200; }
+[data-theme='light'] .home-action-primary:hover { background: #ffdc4d; color: #0b1630; border-color: #ffdc4d; }
+[data-theme='light'] .home-action-secondary:hover { background: var(--surface-elevee); color: var(--texte); }
+[data-theme='light'] .home-action:hover { border-color: #b99a00; }
+[data-theme='light'] .pref-seg button { color: #eef2f7; }
+[data-theme='light'] .pref-seg button[aria-pressed='true'] { background: #ffd200; color: #0b1630; }
+[data-theme='light'] .cat-card small, [data-theme='light'] .category-heading p { color: var(--texte-doux); }
+[data-theme='light'] .section-kicker { color: #8f7200; }
