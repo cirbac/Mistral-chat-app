@@ -218,6 +218,19 @@ try {
   verifier('Interactions : survol avec feedback visuel mesurable', feedbackAvant !== feedbackApres, `${feedbackAvant} → ${feedbackApres}`);
   await auditerClavier(p, 'Accueil bureau');
 
+  // 1b. Thème clair : capture + axe + contraste texte/fond
+  await p.evaluate(() => document.documentElement.setAttribute('data-theme', 'light'));
+  await p.waitForTimeout(250);
+  captures.push(await capture(p, '09-accueil-clair-bureau'));
+  await auditerAxe(p, 'Accueil clair');
+  const contraste = await p.evaluate(() => {
+    const t = getComputedStyle(document.querySelector('.hero-copy h1')).color;
+    const f = getComputedStyle(document.body).backgroundColor;
+    return { texte: t, fond: f };
+  });
+  verifier('Thème clair : attribut appliqué et fond clair', contraste.fond !== 'rgb(11, 22, 48)', JSON.stringify(contraste));
+  await p.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
+
   // 2. Résultats « smartphone » (bureau)
   await rechercher(p, 'smartphone');
   captures.push(await capture(p, '02-resultats-smartphone-bureau', true));

@@ -2561,3 +2561,62 @@ html, body { overflow-x: clip; }
 .statut-card strong { color: var(--texte); font-size: var(--fs-16); }
 .statut-card p { margin: 4px 0 0; color: var(--texte-doux); font-size: var(--fs-14); line-height: 1.5; }
 .statut-picto { font-size: 20px; line-height: 1.2; }
+
+/* ==========================================================================
+   Thème clair — surcharge des tokens + composants à fond sombre codé en dur
+   ========================================================================== */
+[data-theme='light'] {
+  --fond: #eef1f8;
+  --surface: #ffffff;
+  --surface-elevee: #f2f5fb;
+  --bordure: #d7dfee;
+  --texte: #0b1630;
+  --texte-doux: #4a5878;
+  --or: #8f7200;
+  --accent: #0b1630;
+  --carte-bg: #ffffff;
+  --glass: rgba(11, 22, 48, 0.05);
+  --glass-border: #d7dfee;
+  --st-rang1: #157347;
+  --st-rang1-fond: #d9f2e3;
+  --st-rang2: #1d4ed8;
+  --st-rang2-fond: #dceafe;
+  --st-vigilance: #b45309;
+  --st-vigilance-fond: #fdeecd;
+  --st-hors_zones: #dc2626;
+  --st-hors_zones-fond: #fbdcdc;
+  --st-propose: #7c3aed;
+  --st-propose-fond: #e9e0fd;
+}
+[data-theme='light'] body { background: var(--fond); }
+[data-theme='light'] .chip { color: var(--texte); }
+[data-theme='light'] .chip-active { background: var(--surface-elevee); color: var(--texte); }
+[data-theme='light'] .sources a { color: #1d4ed8; }
+[data-theme='light'] .legal-page a, [data-theme='light'] .footer-links a:hover { color: #8f7200; }
+/* le hero et la topbar restent bleu marine (marque) : texte clair dessus */
+[data-theme='light'] .hero-copy,
+[data-theme='light'] .hero-copy h1,
+[data-theme='light'] .hero-kicker,
+[data-theme='light'] .hero-copy .hero-sub,
+[data-theme='light'] .hero-copy .hero-stats { color: #eef2f7; }
+[data-theme='light'] .hero-copy .hero-sub { color: #c3cee6; }
+[data-theme='light'] .search-label,
+[data-theme='light'] .search-examples-label,
+[data-theme='light'] .barcode-result,
+[data-theme='light'] .pref-summary { color: #eef2f7; }
+[data-theme='light'] .hero-search-panel input,
+[data-theme='light'] .barcode-form input { background: rgba(255, 255, 255, 0.1); color: #eef2f7; border-color: rgba(255, 255, 255, 0.3); }
+[data-theme='light'] .hero-search-panel input::placeholder,
+[data-theme='light'] .barcode-form input::placeholder { color: #aab8d4; }
+[data-theme='light'] .search-example { background: rgba(255, 255, 255, 0.08); color: #eef2f7; border-color: rgba(255, 255, 255, 0.22); }
+[data-theme='light'] .search-example:hover { background: rgba(255, 255, 255, 0.16); }
+[data-theme='light'] .pref-summary-button { background: rgba(255, 255, 255, 0.08); color: #eef2f7; border-color: rgba(255, 255, 255, 0.22); }
+[data-theme='light'] .hero-stars { filter: drop-shadow(0 0 14px rgba(255, 210, 0, 0.8)); }
+[data-theme='light'] .modal { background: rgba(8, 22, 48, 0.55); }
+[data-theme='light'] .cat-note, [data-theme='light'] .detail .cat-note { color: var(--texte-doux); }
+[data-theme='light'] .badge-completer { color: #8f7200; }
+[data-theme='light'] .fav-btn.fav-active, [data-theme='light'] .fav-btn:hover { color: #8f7200; border-color: #8f7200; }
+[data-theme='light'] .compare-titre, [data-theme='light'] .carte-statut { text-shadow: none; }
+#theme-toggle { min-height: 44px; }
+[data-theme='light'] .topbar .chip { color: #ffffff; }
+[data-theme='light'] .topbar .chip:hover { color: var(--or); }
