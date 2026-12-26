@@ -8,7 +8,6 @@ const state = {
   secteurId: null,
   favoris: (() => { try { return JSON.parse(localStorage.getItem('ce-favoris') || '[]'); } catch { return []; } })(),
   lang: (() => { try { return localStorage.getItem('ce-lang') || 'fr'; } catch { return 'fr'; } })(),
-  theme: (() => { try { return localStorage.getItem('ce-theme') || 'dark'; } catch { return 'dark'; } })(),
   compare: (() => { try { return JSON.parse(localStorage.getItem('ce-compare') || '[]'); } catch { return []; } })(),
 };
 
@@ -100,16 +99,6 @@ function applyLang() {
   });
   const b = document.getElementById('lang-toggle');
   if (b) b.textContent = state.lang === 'en' ? 'FR' : 'EN';
-  const tt = document.getElementById('theme-toggle');
-  if (tt) tt.textContent = state.theme === 'light' ? '\u{1F319}' : '\u2600\uFE0F';
-}
-function applyTheme() {
-  document.documentElement.setAttribute('data-theme', state.theme);
-  const tt = document.getElementById('theme-toggle');
-  if (tt) {
-    tt.textContent = state.theme === 'light' ? '\u{1F319}' : '\u2600\uFE0F';
-    tt.setAttribute('aria-pressed', String(state.theme === 'light'));
-  }
 }
 
 const IMAGES = {
@@ -1824,13 +1813,6 @@ async function init() {
     const mc = await api('/api/mots-cles?all=1');
     state.vocab = mc.mots || [];
   } catch {}
-  const tt0 = document.getElementById('theme-toggle');
-  if (tt0) tt0.addEventListener('click', () => {
-    state.theme = state.theme === 'light' ? 'dark' : 'light';
-    try { localStorage.setItem('ce-theme', state.theme); } catch {}
-    applyTheme();
-  });
-  applyTheme();
   const lt = document.getElementById('lang-toggle');
   if (lt) lt.addEventListener('click', () => {
     state.lang = state.lang === 'en' ? 'fr' : 'en';
