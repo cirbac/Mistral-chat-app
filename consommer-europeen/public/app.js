@@ -131,7 +131,6 @@ const el = {
   prefSeg: document.getElementById('pref-seg'),
   prefSummary: document.getElementById('pref-summary'),
   search: document.getElementById('search'),
-  mobileSearch: document.getElementById('mobile-search'),
   suggestions: document.getElementById('suggestions'),
   chips: document.getElementById('secteur-chips'),
   home: document.getElementById('home'),
@@ -179,11 +178,6 @@ const el = {
   footer: document.getElementById('footer'),
   logoHome: document.getElementById('logo-home'),
 };
-
-function setSearchValue(v) {
-  el.search.value = v;
-  if (el.mobileSearch) el.mobileSearch.value = v;
-}
 
 let netBannerTimer;
 function showNetBanner(msg) {
@@ -309,7 +303,7 @@ function esc(text) {
 function show(view) {
   state.view = view;
   hideSuggestions();
-  if (view !== 'results') setSearchValue('');
+  if (view !== 'results') el.search.value = '';
   document.body.classList.toggle('hero-compact', view !== 'home');
   el.home.classList.toggle('hidden', view !== 'home');
   el.results.classList.toggle('hidden', view !== 'results' && view !== 'sector');
@@ -318,7 +312,7 @@ function show(view) {
   el.favoris.classList.toggle('hidden', view !== 'favoris');
   el.comparer.classList.toggle('hidden', view !== 'comparer');
   closeDetail();
-  if (view === 'home') setSearchValue('');
+  if (view === 'home') el.search.value = '';
 }
 
 function renderPrefSummary() {
@@ -1047,7 +1041,7 @@ async function showProduit(id) {
     if (!prec || prec.type === 'home') renderHome();
     else if (prec.type === 'sector') showSecteur(prec.id);
     else {
-      setSearchValue(prec.q);
+      el.search.value = prec.q;
       runSearch();
     }
   });
@@ -1228,7 +1222,7 @@ function renderLocalKeywords() {
     b.className = 'sug-kw';
     b.textContent = m;
     b.addEventListener('click', () => {
-      setSearchValue(m);
+      el.search.value = m;
       hideSuggestions();
       runSearch();
     });
@@ -1249,27 +1243,6 @@ el.search.addEventListener('focus', () => {
   if (el.search.value.trim().length >= 2) runSearch();
 });
 el.search.addEventListener('blur', () => setTimeout(hideSuggestions, 150));
-
-/* Synchronisation barre de recherche mobile (fixe en bas) <-> champ principal */
-if (el.mobileSearch) {
-  el.mobileSearch.addEventListener('input', () => {
-    el.search.value = el.mobileSearch.value;
-    el.search.dispatchEvent(new Event('input', { bubbles: true }));
-  });
-  el.mobileSearch.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter') {
-      e.preventDefault();
-      el.search.value = el.mobileSearch.value;
-      clearTimeout(searchTimer);
-      hideSuggestions();
-      runSearch(true);
-      el.mobileSearch.blur();
-    }
-  });
-  el.search.addEventListener('input', () => {
-    if (el.mobileSearch.value !== el.search.value) el.mobileSearch.value = el.search.value;
-  });
-}
 
 const searchClientCache = new Map();
 let searchSeq = 0;
@@ -1325,7 +1298,7 @@ function renderSuggestions(data, q) {
       b.className = 'sug-kw';
       b.textContent = m;
       b.addEventListener('click', () => {
-        setSearchValue(m);
+        el.search.value = m;
         hideSuggestions();
         runSearch();
       });
@@ -1428,7 +1401,7 @@ function routeFromHash() {
   }
   const mq = h.match(/^#\/recherche\?q=(.*)$/);
   if (mq) {
-    setSearchValue(decodeURIComponent(mq[1]));
+    el.search.value = decodeURIComponent(mq[1]);
     runSearch();
     return;
   }
@@ -1454,7 +1427,7 @@ window.addEventListener('hashchange', routeFromHash);
 
 document.querySelectorAll('[data-search-example]').forEach((button) => {
   button.addEventListener('click', () => {
-    setSearchValue(button.dataset.searchExample || '');
+    el.search.value = button.dataset.searchExample || '';
     hideSuggestions();
     runSearch(true);
   });

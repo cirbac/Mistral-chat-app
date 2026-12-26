@@ -2562,7 +2562,7 @@ html, body { overflow-x: clip; }
 .statut-picto { font-size: 20px; line-height: 1.2; }
 
 /* ==========================================================================
-   Home aéré + barre de recherche fixe en bas sur mobile
+   Home aéré + hero mobile plein écran avec la recherche en bas du viewport
    ========================================================================== */
 
 /* --- Home plus aéré : respirations augmentées --- */
@@ -2623,24 +2623,11 @@ html, body { overflow-x: clip; }
   padding: 20px 24px;
 }
 
-/* --- Barre de recherche fixe en bas (mobile uniquement) --- */
-.mobile-search-bar {
-  display: none;
-}
-
+/* --- Mobile : hero pleine hauteur, recherche en bas du 1er écran --- */
 @media (max-width: 900px) {
-  .hero {
-    padding: 56px 20px 48px;
-  }
-  .hero-inner {
-    gap: 36px;
-  }
-  .hero-search-panel {
-    padding: 24px;
-  }
   .contenu {
     gap: 32px;
-    padding: 32px 20px 120px;
+    padding: 32px 20px 48px;
   }
   .home-actions {
     margin: 4px 0 32px;
@@ -2664,71 +2651,60 @@ html, body { overflow-x: clip; }
     margin: 24px 0;
   }
 
-  .mobile-search-bar {
-    display: block;
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 45;
-    padding: 10px 14px;
-    padding-bottom: calc(10px + env(safe-area-inset-bottom, 0px));
-    background: rgba(10, 22, 48, 0.82);
-    backdrop-filter: blur(18px);
-    -webkit-backdrop-filter: blur(18px);
-    border-top: 1px solid var(--glass-panel-border, var(--bordure));
-  }
-  .mobile-search-inner {
+  /* Sur le home uniquement : le hero remplit l'écran et la recherche
+     est poussée en bas du viewport. Exemples, préférence, code-barres
+     et chips passent sous la ligne de flottaison (scroll requis). */
+  body:not(.hero-compact) .hero {
     display: flex;
-    align-items: center;
-    gap: 10px;
-    max-width: 780px;
-    margin: 0 auto;
-    padding: 0 16px;
-    border: 1px solid rgba(255, 255, 255, 0.22);
-    border-radius: var(--r-pilule);
-    background: rgba(8, 22, 48, 0.72);
+    flex-direction: column;
+    min-height: calc(100dvh - 59px);
+    padding: 36px 20px 28px;
   }
-  .mobile-search-icon {
-    flex: 0 0 auto;
-    width: 20px;
-    height: 20px;
-    color: var(--texte-doux);
-  }
-  .mobile-search-inner input {
+  body:not(.hero-compact) .hero-inner {
     flex: 1;
-    min-width: 0;
-    padding: 13px 0;
-    border: 0;
-    background: transparent;
-    color: var(--cirba-blanc);
-    font: inherit;
-    font-size: 1rem;
-    outline: none;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    max-width: 780px;
   }
-  .mobile-search-inner input::placeholder {
-    color: #9aa0a6;
+  body:not(.hero-compact) .hero-search-panel {
+    display: contents;
   }
-  .mobile-search-inner:focus-within {
-    border-color: var(--or);
-    outline: 2px solid var(--or);
-    outline-offset: 2px;
+  body:not(.hero-compact) .hero-copy {
+    order: 1;
   }
-
+  body:not(.hero-compact) .hero-search {
+    order: 2;
+    margin-top: auto;
+    padding-top: 32px;
+  }
+  body:not(.hero-compact) .search-examples {
+    order: 3;
+    margin-top: 4px;
+  }
+  body:not(.hero-compact) .hero-search-panel .pref-summary {
+    order: 4;
+    margin-top: 4px;
+  }
+  body:not(.hero-compact) .barcode-zone {
+    order: 5;
+  }
+  body:not(.hero-compact) #secteur-chips {
+    order: 6;
+  }
+  /* Recherche en bas du viewport : l'autocomplétion s'ouvre vers le haut
+     pour rester visible au-dessus du clavier mobile. */
+  body:not(.hero-compact) .suggestions {
+    top: auto;
+    bottom: calc(100% + 8px);
+    max-height: 50dvh;
+  }
 }
 
 @media (max-width: 600px) {
-  .hero {
-    padding: 44px 16px 40px;
-  }
-  .hero-inner {
-    gap: 28px;
-  }
-  .hero-search-panel {
-    padding: 20px;
-  }
   .contenu {
-    padding: 28px 16px 120px;
+    padding: 28px 16px 40px;
   }
   [data-theme='dark'] .home-action {
     padding: 20px;
@@ -2736,5 +2712,8 @@ html, body { overflow-x: clip; }
   .intro-panel,
   .trust-panel {
     padding: 20px;
+  }
+  body:not(.hero-compact) .hero {
+    padding: 28px 16px 24px;
   }
 }
