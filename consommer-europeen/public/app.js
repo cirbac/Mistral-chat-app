@@ -1763,7 +1763,7 @@ async function scannerCamera() {
   box.className = 'scan-box';
   const video = document.createElement('video');
   video.setAttribute('playsinline', '');
-  video.style.cssText = 'width:100%;max-width:420px;border-radius:12px;border:1px solid var(--bordure);background:#000';
+  video.className = 'scan-video';
   const fermer = document.createElement('button');
   fermer.type = 'button';
   fermer.className = 'chip';
