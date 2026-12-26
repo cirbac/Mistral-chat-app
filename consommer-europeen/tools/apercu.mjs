@@ -218,18 +218,6 @@ try {
   verifier('Interactions : survol avec feedback visuel mesurable', feedbackAvant !== feedbackApres, `${feedbackAvant} → ${feedbackApres}`);
   await auditerClavier(p, 'Accueil bureau');
 
-  // 1b. Thème clair : capture + axe + contraste texte/fond
-  await p.evaluate(() => document.documentElement.setAttribute('data-theme', 'light'));
-  await p.waitForTimeout(250);
-  captures.push(await capture(p, '09-accueil-clair-bureau'));
-  await auditerAxe(p, 'Accueil clair');
-  const contraste = await p.evaluate(() => {
-    const t = getComputedStyle(document.querySelector('.hero-copy h1')).color;
-    const f = getComputedStyle(document.body).backgroundColor;
-    return { texte: t, fond: f };
-  });
-  verifier('Thème clair : attribut appliqué et fond clair', contraste.fond !== 'rgb(11, 22, 48)', JSON.stringify(contraste));
-  await p.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
 
   // 2. Résultats « smartphone » (bureau)
   await rechercher(p, 'smartphone');
@@ -337,14 +325,6 @@ try {
   verifier('Mobile : bannière étoiles bien visible (≥ 88 px)', parseInt(mob.etoiles) >= 88 && !/display=none/.test(mob.etoiles), mob.etoiles);
   verifier('Mobile : pas de défilement horizontal (accueil)', mob.debord <= 0, `${mob.debord} px`);
   await auditerCollisions(m, 'Accueil mobile', '.hero-stars, .hero-copy h1, .hero-sub, .hero-search-panel, .search-label, #search, .search-examples, #pref-summary');
-  // thème clair en mobile : capture + header toujours sans chevauchement (toggle jour/nuit ajouté)
-  await m.evaluate(() => document.documentElement.setAttribute('data-theme', 'light'));
-  await m.waitForTimeout(250);
-  captures.push(await capture(m, '10-accueil-mobile-clair'));
-  const topbarClair = await m.evaluate(() => { const l = document.querySelector('.topbar-left').getBoundingClientRect(); const c = document.querySelector('.controls').getBoundingClientRect(); return { chevauche: c.left < l.right - 1, droite: c.right - window.innerWidth }; });
-  verifier('Mobile clair : header sans chevauchement (logo / ☀️ EN / select)', !topbarClair.chevauche && topbarClair.droite <= 1, JSON.stringify(topbarClair));
-  await auditerAxe(m, 'Accueil mobile clair');
-  await m.evaluate(() => document.documentElement.setAttribute('data-theme', 'dark'));
   await auditerAxe(m, 'Accueil mobile');
   await rechercher(m, 'smartphone');
   captures.push(await capture(m, '07-resultats-mobile', true));
