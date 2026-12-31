@@ -204,16 +204,12 @@ jobs:
               echo "- check:data, build tsc et tests recherche avant fusion sur main"
             } > /tmp/lot-body.md
           fi
-          if ! gh api "repos/$GITHUB_REPOSITORY/actions/permissions/workflow" > /tmp/workflow-permissions.json; then
-            echo "Publication annulée avant push : permission Actions insuffisante pour vérifier la création des PR."
-            exit 1
-          fi
-          if [ "$(jq -r '.can_approve_pull_request_tasks // false' /tmp/workflow-permissions.json)" != "true" ]; then
-            echo "Publication annulée avant push : activez Settings > Actions > General > Workflow permissions > Allow GitHub Actions to create and approve pull requests."
-            exit 1
-          fi
           git push -u origin "$BRANCH"
-          PR_URL=$(gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$BRANCH" --title "$(cat /tmp/lot-titre.txt)" --body-file /tmp/lot-body.md)
+          if ! PR_URL=$(gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$BRANCH" --title "$(cat /tmp/lot-titre.txt)" --body-file /tmp/lot-body.md 2>/tmp/pr-create-error.log); then
+            cat /tmp/pr-create-error.log >&2
+            echo "PR non créée. Vérifiez Settings > Actions > General > Workflow permissions > Allow GitHub Actions to create and approve pull requests." >&2
+            exit 1
+          fi
           printf '%s\n' "$PR_URL" > /tmp/pr-url.txt
           printf '%s\n' "$PR_URL"
           echo "PR créée ; la CI pull_request est déclenchée pour $BRANCH et la fusion aura lieu après les contrôles."
@@ -324,16 +320,12 @@ jobs:
                 echo "- Les upgrades majeurs et corrections structurelles restent en revue humaine dans le backlog daté."
               } >> /tmp/cyber-pr.md
               git commit -m "$(cat /tmp/cyber-title.txt)"
-              if ! gh api "repos/$GITHUB_REPOSITORY/actions/permissions/workflow" > /tmp/workflow-permissions-cyber.json; then
-                echo "Publication annulée avant push : permission Actions insuffisante pour vérifier la création des PR."
-                exit 1
-              fi
-              if [ "$(jq -r '.can_approve_pull_request_tasks // false' /tmp/workflow-permissions-cyber.json)" != "true" ]; then
-                echo "Publication annulée avant push : activez Settings > Actions > General > Workflow permissions > Allow GitHub Actions to create and approve pull requests."
-                exit 1
-              fi
               git push -u origin "$BRANCH"
-              PR_URL=$(gh pr create --repo "$GITHUB_REPOSITORY" --draft --base main --head "$BRANCH" --title "$(cat /tmp/cyber-title.txt)" --body-file /tmp/cyber-pr.md)
+              if ! PR_URL=$(gh pr create --repo "$GITHUB_REPOSITORY" --draft --base main --head "$BRANCH" --title "$(cat /tmp/cyber-title.txt)" --body-file /tmp/cyber-pr.md 2>/tmp/cyber-pr-create-error.log); then
+                cat /tmp/cyber-pr-create-error.log >&2
+                echo "PR non créée. Vérifiez Settings > Actions > General > Workflow permissions > Allow GitHub Actions to create and approve pull requests." >&2
+                exit 1
+              fi
               printf '%s\n' "$PR_URL" > /tmp/pr-url.txt
               echo "PR créée ; la CI pull_request et la fusion conditionnée aux contrôles sont déclenchées."
             fi
