@@ -19,14 +19,6 @@
  ],
  "automobile-stellantis": [
   {
-   "id": "automobile-stellantis-peugeot-208",
-   "nom": "Peugeot 208",
-   "assemblage": "France (Poissy)",
-   "origine_pieces": null,
-   "certifications": [],
-   "note": "Produit phare de la marque."
-  },
-  {
    "id": "automobile-stellantis-citro-n-c3",
    "nom": "Citroën C3",
    "assemblage": "Espagne (Madrid)",
