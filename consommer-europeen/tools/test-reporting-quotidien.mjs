@@ -114,11 +114,13 @@ try {
 
 const workflow = readFileSync(join(root, '..', '.github', 'workflows', 'ajouts-quotidiens.yml'), 'utf8');
 assert.equal((workflow.match(/\$\{GITHUB_RUN_ATTEMPT\}/g) || []).length, 2);
-assert.equal((workflow.match(/can_approve_pull_request_tasks/g) || []).length, 2);
-assert.equal((workflow.match(/Publication annulée avant push/g) || []).length, 4);
+assert.equal((workflow.match(/gh pr create/g) || []).length, 2);
+assert.equal((workflow.match(/Vérifiez Settings > Actions > General > Workflow permissions/g) || []).length, 2);
+assert.ok(!workflow.includes('/actions/permissions/workflow'));
+assert.ok(!workflow.includes('can_approve_pull_request_tasks'));
 assert.ok(!workflow.includes('gh workflow run ci.yml'));
 assert.match(workflow, /\.noOp = false \| \.auditInconclusif/);
 assert.ok(workflow.indexOf('Auditer les contrôles cyber restants') < workflow.indexOf('Consolider les métriques cyber'));
 assert.ok(workflow.indexOf('Consolider les métriques cyber') < workflow.indexOf('Publier le correctif cyber et son rapport'));
 
-console.log('OK reporting quotidien, alertes no-op et publication sécurisée');
+console.log('OK reporting quotidien, alertes no-op et publication directe');
