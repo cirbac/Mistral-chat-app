@@ -1401,8 +1401,11 @@ function routeFromHash() {
   }
   const mq = h.match(/^#\/recherche\?q=(.*)$/);
   if (mq) {
-    el.search.value = decodeURIComponent(mq[1]);
-    runSearch();
+    const q = decodeURIComponent(mq[1]);
+    // Ne jamais écraser la saisie en cours : si le champ est focus, le hash vient du debounce de runSearch
+    const enCours = document.activeElement === el.search;
+    if (!enCours && el.search.value !== q) el.search.value = q;
+    if (!enCours) runSearch();
     return;
   }
   if (h === '#/catalogue') {

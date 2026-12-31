@@ -218,6 +218,14 @@ try {
   verifier('Interactions : survol avec feedback visuel mesurable', feedbackAvant !== feedbackApres, `${feedbackAvant} → ${feedbackApres}`);
   await auditerClavier(p, 'Accueil bureau');
 
+  // Régression : taper vite dans la recherche ne doit pas effacer de caractères (hashchange)
+  await p.locator('#search').click();
+  await p.locator('#search').pressSequentially('samsung', { delay: 120 });
+  await p.waitForTimeout(700);
+  const valApres = await p.locator('#search').inputValue();
+  verifier('Récherche : la frappe rapide conserve tous les caractères', valApres === 'samsung', `valeur = "${valApres}"`);
+  await p.locator('#search').fill('');
+
 
   // 2. Résultats « smartphone » (bureau)
   await rechercher(p, 'smartphone');
