@@ -1,4 +1,1090 @@
 {
+ "10": {
+  "groupes": [
+   {
+    "id": "fashion-barbour",
+    "groupe": "Barbour",
+    "marques": [
+     "Barbour"
+    ],
+    "siege": "Royaume-Uni (Northumberland)",
+    "siege_pays": "GB",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Vestes cirées anglaises (1894). [362, 320]",
+    "sources": [
+     362,
+     320
+    ],
+    "lieux_production": [
+     "Royaume-Uni",
+     "Chine",
+     "Moldavie"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "fashion-belstaff",
+    "groupe": "Belstaff",
+    "marques": [
+     "Belstaff"
+    ],
+    "siege": "Royaume-Uni (Londres)",
+    "siege_pays": "GB",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Vestes moto luxe (groupe italien). [362, 320]",
+    "sources": [
+     362,
+     320
+    ],
+    "lieux_production": [
+     "Royaume-Uni",
+     "Italie",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "fashion-hackett",
+    "groupe": "Hackett",
+    "marques": [
+     "Hackett"
+    ],
+    "siege": "Royaume-Uni (Londres)",
+    "siege_pays": "GB",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Prêt-à-porter britannique. [362, 320]",
+    "sources": [
+     362,
+     320
+    ],
+    "lieux_production": [
+     "Royaume-Uni",
+     "Italie"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "fashion-fredperry",
+    "groupe": "Fred Perry",
+    "marques": [
+     "Fred Perry"
+    ],
+    "siege": "Royaume-Uni (Londres)",
+    "siege_pays": "GB",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Polo à laurier (tennis). [362, 320]",
+    "sources": [
+     362,
+     320
+    ],
+    "lieux_production": [
+     "Royaume-Uni",
+     "Japon",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "fashion-isabelmarant",
+    "groupe": "Isabel Marant",
+    "marques": [
+     "Isabel Marant",
+     "Ami",
+     "Étoile"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Créatrice parisienne (Ami, Étoile). [362, 320]",
+    "sources": [
+     362,
+     320
+    ],
+    "lieux_production": [
+     "France",
+     "Italie",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "fashion-jacquemus",
+    "groupe": "Jacquemus",
+    "marques": [
+     "Jacquemus"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Créateur marseillais (Le Chiquito). [362, 320]",
+    "sources": [
+     362,
+     320
+    ],
+    "lieux_production": [
+     "France",
+     "Italie",
+     "Portugal"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "fashion-alaia",
+    "groupe": "Alaïa (Richemont)",
+    "marques": [
+     "Alaïa",
+     "Jil Sander (OTB), Miu Miu"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Maison d'Azzedine Alaïa (Richemont). [362, 320]",
+    "sources": [
+     362,
+     320
+    ],
+    "lieux_production": [
+     "France",
+     "Italie"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "11": {
+  "groupes": [
+   {
+    "id": "poussette-bugaboo",
+    "groupe": "Bugaboo",
+    "marques": [
+     "Bugaboo"
+    ],
+    "siege": "Pays-Bas (Amsterdam)",
+    "siege_pays": "NL",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Poussettes design néerlandaises. [363]",
+    "sources": [
+     363
+    ],
+    "lieux_production": [
+     "Pays-Bas",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "poussette-stokke",
+    "groupe": "Stokke",
+    "marques": [
+     "Stokke"
+    ],
+    "siege": "Norvège (Ålesund)",
+    "siege_pays": "NO",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Tripp Trapp, poussettes scandinaves. [363]",
+    "sources": [
+     363
+    ],
+    "lieux_production": [
+     "Norvège",
+     "Pays-Bas",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "siege-maxicosi",
+    "groupe": "Maxi-Cosi / Bébé Confort",
+    "marques": [
+     "Maxi-Cosi",
+     "Bébé Confort",
+     "Dorel"
+    ],
+    "siege": "Pays-Bas/France",
+    "siege_pays": "NL",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Sièges auto (Dorel Juvenile). [363]",
+    "sources": [
+     363
+    ],
+    "lieux_production": [
+     "Pays-Bas",
+     "France",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "maroquinerie-lancel",
+    "groupe": "Lancel",
+    "marques": [
+     "Lancel",
+     "Lipault"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Maroquinerie parisienne (1876). [363]",
+    "sources": [
+     363
+    ],
+    "lieux_production": [
+     "France",
+     "Italie",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "12": {
+  "groupes": [
+   {
+    "id": "mode-enfant-orchestra",
+    "groupe": "Orchestra (Kiabi? non — groupe)",
+    "marques": [
+     "Orchestra",
+     "Sergent Major",
+     "Cyrillus",
+     "Tape à l'œil"
+    ],
+    "siege": "France",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Mode enfant française. [364]",
+    "sources": [
+     364
+    ],
+    "lieux_production": [
+     "France",
+     "Asie"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "mode-enfant-gemo",
+    "groupe": "Gémo / La Halle",
+    "marques": [
+     "Gémo",
+     "La Halle"
+    ],
+    "siege": "France",
+    "siege_pays": "FR",
+    "statut": "vigilance",
+    "sous_categorie": "",
+    "commentaire": "Enseignes du groupe (actionnariat à vérifier). [364]",
+    "sources": [
+     364
+    ],
+    "lieux_production": [
+     "France",
+     "Asie"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "auto-euromaster",
+    "groupe": "Euromaster (Michelin)",
+    "marques": [
+     "Euromaster",
+     "Point S",
+     "Speedy",
+     "Vulco"
+    ],
+    "siege": "France (Clermont)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Réseau de centres pneus (Michelin). [364]",
+    "sources": [
+     364
+    ],
+    "lieux_production": [
+     "France",
+     "Europe"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "13": {
+  "groupes": [
+   {
+    "id": "gaz-antargaz",
+    "groupe": "Antargaz / Primagaz",
+    "marques": [
+     "Antargaz",
+     "Primagaz"
+    ],
+    "siege": "France",
+    "siege_pays": "FR",
+    "statut": "vigilance",
+    "sous_categorie": "",
+    "commentaire": "Gaz en bouteille (groupe américain? vérifier). [365]",
+    "sources": [
+     365
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "14": {
+  "groupes": [
+   {
+    "id": "banque-hsbc-fr",
+    "groupe": "HSBC France (CCF)",
+    "marques": [
+     "HSBC France",
+     "CCF"
+    ],
+    "siege": "Royaume-Uni (Londres)",
+    "siege_pays": "GB",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Ex-CCF, filiale du groupe britannique HSBC. [366]",
+    "sources": [
+     366
+    ],
+    "lieux_production": [
+     "France",
+     "Royaume-Uni"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "bourse-etoro",
+    "groupe": "eToro",
+    "marques": [
+     "eToro"
+    ],
+    "siege": "Israël (Tel Aviv)",
+    "siege_pays": "IL",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Plateforme de trading social. [366]",
+    "sources": [
+     366
+    ],
+    "lieux_production": [
+     "Israël",
+     "UK"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "15": {
+  "groupes": [
+   {
+    "id": "croisiere-costa",
+    "groupe": "Costa (Carnival)",
+    "marques": [
+     "Costa",
+     "Cunard"
+    ],
+    "siege": "Royaume-Uni/Italie",
+    "siege_pays": "GB",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Croisières européennes (Carnival). [367]",
+    "sources": [
+     367
+    ],
+    "lieux_production": [
+     "Italie",
+     "Europe"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "croisiere-princess",
+    "groupe": "Princess Cruises",
+    "marques": [
+     "Princess",
+     "Celebrity",
+     "Norwegian Cruise Line"
+    ],
+    "siege": "États-Unis (Santa Clarita)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Croisières premium (Carnival Corp). [367]",
+    "sources": [
+     367
+    ],
+    "lieux_production": [
+     "USA",
+     "Europe"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "velo-winora",
+    "groupe": "Winora (Derby Cycle)",
+    "marques": [
+     "Winora"
+    ],
+    "siege": "Allemagne",
+    "siege_pays": "DE",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "VAE (groupe Derby Cycle). [367]",
+    "sources": [
+     367
+    ],
+    "lieux_production": [
+     "Allemagne",
+     "Taïwan"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "16": {
+  "groupes": [
+   {
+    "id": "hotellerie-barcelo",
+    "groupe": "Barceló Hotels",
+    "marques": [
+     "Barceló"
+    ],
+    "siege": "Espagne (Palma)",
+    "siege_pays": "ES",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Groupe hôtelier espagnol familial. [368]",
+    "sources": [
+     368
+    ],
+    "lieux_production": [
+     "Espagne",
+     "Monde"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "ota-expedia",
+    "groupe": "Expedia (Vrbo, Hotels.com)",
+    "marques": [
+     "Expedia",
+     "Vrbo",
+     "Hotels.com"
+    ],
+    "siege": "États-Unis (Seattle)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "OTA américaine. [368]",
+    "sources": [
+     368
+    ],
+    "lieux_production": [
+     "USA",
+     "Europe"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "palace-raffles",
+    "groupe": "Raffles (Accor)",
+    "marques": [
+     "Raffles",
+     "Peninsula",
+     "Shangri-La",
+     "Rosewood",
+     "One&Only"
+    ],
+    "siege": "Singapour/France",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Palaces asiatiques (Accor pour Raffles). [368]",
+    "sources": [
+     368
+    ],
+    "lieux_production": [
+     "Singapour",
+     "France",
+     "Monde"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "hotellerie-wyndham",
+    "groupe": "Wyndham (Choice)",
+    "marques": [
+     "Wyndham",
+     "Choice Hotels"
+    ],
+    "siege": "États-Unis",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Groupes hôteliers américains. [368]",
+    "sources": [
+     368
+    ],
+    "lieux_production": [
+     "USA",
+     "Monde"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "17": {
+  "groupes": [
+   {
+    "id": "jeux-goliath",
+    "groupe": "Goliath (Time's Up)",
+    "marques": [
+     "Goliath",
+     "Dujardin",
+     "Nathan"
+    ],
+    "siege": "France",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Time's Up!, 1000 Bornes (Dujardin), Nathan. [369]",
+    "sources": [
+     369
+    ],
+    "lieux_production": [
+     "France",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "18": {
+  "groupes": [
+   {
+    "id": "ustensiles-brrabantia",
+    "groupe": "Brabantia",
+    "marques": [
+     "Brabantia",
+     "OXO",
+     "Joseph Joseph",
+     "Russell Hobbs"
+    ],
+    "siege": "Pays-Bas (Breda)",
+    "siege_pays": "NL",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Boîtes de conservation (1960). [370]",
+    "sources": [
+     370
+    ],
+    "lieux_production": [
+     "Pays-Bas",
+     "Chine",
+     "UK",
+     "USA"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "deco-centrakor",
+    "groupe": "Centrakor",
+    "marques": [
+     "Centrakor"
+    ],
+    "siege": "France",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Décoration (groupe Kingfisher? non — indépendant). [370]",
+    "sources": [
+     370
+    ],
+    "lieux_production": [
+     "France",
+     "Chine"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "19": {
+  "groupes": [
+   {
+    "id": "montres-piaget",
+    "groupe": "Piaget (Richemont)",
+    "marques": [
+     "Piaget"
+    ],
+    "siege": "Suisse (Genève)",
+    "siege_pays": "CH",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Montres ultra-plates (Richemont). [371]",
+    "sources": [
+     371
+    ],
+    "lieux_production": [
+     "Suisse"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "bijoux-tiffany",
+    "groupe": "Tiffany & Co. (LVMH)",
+    "marques": [
+     "Tiffany"
+    ],
+    "siege": "États-Unis (New York)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Joaillier américain (LVMH depuis 2021). [371]",
+    "sources": [
+     371
+    ],
+    "lieux_production": [
+     "USA"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "bijoux-bulgari",
+    "groupe": "Bulgari (LVMH)",
+    "marques": [
+     "Bulgari",
+     "Buccellati"
+    ],
+    "siege": "Italie (Rome)",
+    "siege_pays": "IT",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Joaillier romain (LVMH). [371]",
+    "sources": [
+     371
+    ],
+    "lieux_production": [
+     "Italie",
+     "Suisse"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "optique-marcolin",
+    "groupe": "Marcolin",
+    "marques": [
+     "Marcolin",
+     "Persol (EL)",
+     "Maui Jim"
+    ],
+    "siege": "Italie (Longarone)",
+    "siege_pays": "IT",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Lunettes italiennes (Tom Ford, Dolce). [371]",
+    "sources": [
+     371
+    ],
+    "lieux_production": [
+     "Italie",
+     "Chine",
+     "USA"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "20": {
+  "groupes": [
+   {
+    "id": "social-tiktok",
+    "groupe": "TikTok (ByteDance)",
+    "marques": [
+     "TikTok"
+    ],
+    "siege": "Chine (Pékin)",
+    "siege_pays": "CN",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Short vidéos (ByteDance). [320]",
+    "sources": [
+     320
+    ],
+    "lieux_production": [
+     "Chine",
+     "USA",
+     "Singapour"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "social-x",
+    "groupe": "X (Twitter)",
+    "marques": [
+     "X"
+    ],
+    "siege": "États-Unis",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Microblogging (Elon Musk). [320]",
+    "sources": [
+     320
+    ],
+    "lieux_production": [
+     "USA"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "social-snapchat",
+    "groupe": "Snapchat (Snap Inc.)",
+    "marques": [
+     "Snapchat"
+    ],
+    "siege": "États-Unis (Santa Monica)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Messages éphémères, AR. [320]",
+    "sources": [
+     320
+    ],
+    "lieux_production": [
+     "USA"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "social-meta",
+    "groupe": "Meta (Facebook, Instagram, WhatsApp)",
+    "marques": [
+     "Meta",
+     "Facebook",
+     "Instagram"
+    ],
+    "siege": "États-Unis (Menlo Park)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Facebook, Instagram, WhatsApp, Threads. [320]",
+    "sources": [
+     320
+    ],
+    "lieux_production": [
+     "USA",
+     "Irlande"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "social-pinterest",
+    "groupe": "Pinterest",
+    "marques": [
+     "Pinterest"
+    ],
+    "siege": "États-Unis (San Francisco)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Inspiration visuelle. [320]",
+    "sources": [
+     320
+    ],
+    "lieux_production": [
+     "USA"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "social-reddit",
+    "groupe": "Reddit",
+    "marques": [
+     "Reddit"
+    ],
+    "siege": "États-Unis (San Francisco)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Forums thématiques. [320]",
+    "sources": [
+     320
+    ],
+    "lieux_production": [
+     "USA"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "social-discord",
+    "groupe": "Discord",
+    "marques": [
+     "Discord"
+    ],
+    "siege": "États-Unis (San Francisco)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Chat communautés gaming. [320]",
+    "sources": [
+     320
+    ],
+    "lieux_production": [
+     "USA"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
+ "21": {
+  "groupes": [
+   {
+    "id": "resto-mcdonalds",
+    "groupe": "McDonald's",
+    "marques": [
+     "McDonald's"
+    ],
+    "siege": "États-Unis (Chicago)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "N°1 mondial du burger (Big Mac). [320]",
+    "sources": [
+     320
+    ],
+    "lieux_production": [
+     "USA",
+     "Monde"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "resto-kfc",
+    "groupe": "KFC (Yum!)",
+    "marques": [
+     "KFC"
+    ],
+    "siege": "États-Unis (Louisville)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Poulet frit (Yum! Brands). [320]",
+    "sources": [
+     320
+    ],
+    "lieux_production": [
+     "USA",
+     "Monde"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "resto-quick",
+    "groupe": "Quick (Groupe Bertrand)",
+    "marques": [
+     "Quick"
+    ],
+    "siege": "France (Paris)",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Chaîne française (1980, groupe Bertrand). [320]",
+    "sources": [
+     320
+    ],
+    "lieux_production": [
+     "France",
+     "Belgique",
+     "Suisse"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "resto-flunch",
+    "groupe": "Flunch (Auchan)",
+    "marques": [
+     "Flunch"
+    ],
+    "siege": "France",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Cafétéria du groupe Auchan/Mulliez. [320]",
+    "sources": [
+     320
+    ],
+    "lieux_production": [
+     "France",
+     "Italie",
+     "Espagne"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "resto-hippopotamus",
+    "groupe": "Hippopotamus (Groupe Flo)",
+    "marques": [
+     "Hippopotamus",
+     "Léon"
+    ],
+    "siege": "France",
+    "siege_pays": "FR",
+    "statut": "rang1",
+    "sous_categorie": "",
+    "commentaire": "Enseignes du Groupe Flo. [320]",
+    "sources": [
+     320
+    ],
+    "lieux_production": [
+     "France",
+     "Belgique"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "resto-buffalogrill",
+    "groupe": "Buffalo Grill",
+    "marques": [
+     "Buffalo Grill",
+     "La Pataterie"
+    ],
+    "siege": "France",
+    "siege_pays": "FR",
+    "statut": "vigilance",
+    "sous_categorie": "",
+    "commentaire": "Grill (actionnariat étranger). [320]",
+    "sources": [
+     320
+    ],
+    "lieux_production": [
+     "France"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "resto-chipotle",
+    "groupe": "Chipotle",
+    "marques": [
+     "Chipotle"
+    ],
+    "siege": "États-Unis (Denver)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Mexicain frais. [320]",
+    "sources": [
+     320
+    ],
+    "lieux_production": [
+     "USA",
+     "Europe"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "resto-subway",
+    "groupe": "Subway",
+    "marques": [
+     "Subway"
+    ],
+    "siege": "États-Unis (Milford)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Sandwiches sur mesure. [320]",
+    "sources": [
+     320
+    ],
+    "lieux_production": [
+     "USA",
+     "Monde"
+    ],
+    "certifications": [],
+    "produits": []
+   },
+   {
+    "id": "pizza-dominos",
+    "groupe": "Domino's Pizza",
+    "marques": [
+     "Domino's",
+     "Pizza Hut"
+    ],
+    "siege": "États-Unis (Ann Arbor)",
+    "siege_pays": "US",
+    "statut": "hors_zones",
+    "sous_categorie": "",
+    "commentaire": "Livraison de pizza (Yum! pour Pizza Hut). [320]",
+    "sources": [
+     320
+    ],
+    "lieux_production": [
+     "USA",
+     "Monde"
+    ],
+    "certifications": [],
+    "produits": []
+   }
+  ]
+ },
  "03": {
   "groupes": [
    {
@@ -1442,1092 +2528,6 @@
      "France",
      "USA",
      "Japon"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "10": {
-  "groupes": [
-   {
-    "id": "fashion-barbour",
-    "groupe": "Barbour",
-    "marques": [
-     "Barbour"
-    ],
-    "siege": "Royaume-Uni (Northumberland)",
-    "siege_pays": "GB",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Vestes cirées anglaises (1894). [362, 320]",
-    "sources": [
-     362,
-     320
-    ],
-    "lieux_production": [
-     "Royaume-Uni",
-     "Chine",
-     "Moldavie"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "fashion-belstaff",
-    "groupe": "Belstaff",
-    "marques": [
-     "Belstaff"
-    ],
-    "siege": "Royaume-Uni (Londres)",
-    "siege_pays": "GB",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Vestes moto luxe (groupe italien). [362, 320]",
-    "sources": [
-     362,
-     320
-    ],
-    "lieux_production": [
-     "Royaume-Uni",
-     "Italie",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "fashion-hackett",
-    "groupe": "Hackett",
-    "marques": [
-     "Hackett"
-    ],
-    "siege": "Royaume-Uni (Londres)",
-    "siege_pays": "GB",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Prêt-à-porter britannique. [362, 320]",
-    "sources": [
-     362,
-     320
-    ],
-    "lieux_production": [
-     "Royaume-Uni",
-     "Italie"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "fashion-fredperry",
-    "groupe": "Fred Perry",
-    "marques": [
-     "Fred Perry"
-    ],
-    "siege": "Royaume-Uni (Londres)",
-    "siege_pays": "GB",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Polo à laurier (tennis). [362, 320]",
-    "sources": [
-     362,
-     320
-    ],
-    "lieux_production": [
-     "Royaume-Uni",
-     "Japon",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "fashion-isabelmarant",
-    "groupe": "Isabel Marant",
-    "marques": [
-     "Isabel Marant",
-     "Ami",
-     "Étoile"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Créatrice parisienne (Ami, Étoile). [362, 320]",
-    "sources": [
-     362,
-     320
-    ],
-    "lieux_production": [
-     "France",
-     "Italie",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "fashion-jacquemus",
-    "groupe": "Jacquemus",
-    "marques": [
-     "Jacquemus"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Créateur marseillais (Le Chiquito). [362, 320]",
-    "sources": [
-     362,
-     320
-    ],
-    "lieux_production": [
-     "France",
-     "Italie",
-     "Portugal"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "fashion-alaia",
-    "groupe": "Alaïa (Richemont)",
-    "marques": [
-     "Alaïa",
-     "Jil Sander (OTB), Miu Miu"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Maison d'Azzedine Alaïa (Richemont). [362, 320]",
-    "sources": [
-     362,
-     320
-    ],
-    "lieux_production": [
-     "France",
-     "Italie"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "11": {
-  "groupes": [
-   {
-    "id": "poussette-bugaboo",
-    "groupe": "Bugaboo",
-    "marques": [
-     "Bugaboo"
-    ],
-    "siege": "Pays-Bas (Amsterdam)",
-    "siege_pays": "NL",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Poussettes design néerlandaises. [363]",
-    "sources": [
-     363
-    ],
-    "lieux_production": [
-     "Pays-Bas",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "poussette-stokke",
-    "groupe": "Stokke",
-    "marques": [
-     "Stokke"
-    ],
-    "siege": "Norvège (Ålesund)",
-    "siege_pays": "NO",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Tripp Trapp, poussettes scandinaves. [363]",
-    "sources": [
-     363
-    ],
-    "lieux_production": [
-     "Norvège",
-     "Pays-Bas",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "siege-maxicosi",
-    "groupe": "Maxi-Cosi / Bébé Confort",
-    "marques": [
-     "Maxi-Cosi",
-     "Bébé Confort",
-     "Dorel"
-    ],
-    "siege": "Pays-Bas/France",
-    "siege_pays": "NL",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Sièges auto (Dorel Juvenile). [363]",
-    "sources": [
-     363
-    ],
-    "lieux_production": [
-     "Pays-Bas",
-     "France",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "maroquinerie-lancel",
-    "groupe": "Lancel",
-    "marques": [
-     "Lancel",
-     "Lipault"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Maroquinerie parisienne (1876). [363]",
-    "sources": [
-     363
-    ],
-    "lieux_production": [
-     "France",
-     "Italie",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "12": {
-  "groupes": [
-   {
-    "id": "mode-enfant-orchestra",
-    "groupe": "Orchestra (Kiabi? non — groupe)",
-    "marques": [
-     "Orchestra",
-     "Sergent Major",
-     "Cyrillus",
-     "Tape à l'œil"
-    ],
-    "siege": "France",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Mode enfant française. [364]",
-    "sources": [
-     364
-    ],
-    "lieux_production": [
-     "France",
-     "Asie"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "mode-enfant-gemo",
-    "groupe": "Gémo / La Halle",
-    "marques": [
-     "Gémo",
-     "La Halle"
-    ],
-    "siege": "France",
-    "siege_pays": "FR",
-    "statut": "vigilance",
-    "sous_categorie": "",
-    "commentaire": "Enseignes du groupe (actionnariat à vérifier). [364]",
-    "sources": [
-     364
-    ],
-    "lieux_production": [
-     "France",
-     "Asie"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "auto-euromaster",
-    "groupe": "Euromaster (Michelin)",
-    "marques": [
-     "Euromaster",
-     "Point S",
-     "Speedy",
-     "Vulco"
-    ],
-    "siege": "France (Clermont)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Réseau de centres pneus (Michelin). [364]",
-    "sources": [
-     364
-    ],
-    "lieux_production": [
-     "France",
-     "Europe"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "13": {
-  "groupes": [
-   {
-    "id": "gaz-antargaz",
-    "groupe": "Antargaz / Primagaz",
-    "marques": [
-     "Antargaz",
-     "Primagaz"
-    ],
-    "siege": "France",
-    "siege_pays": "FR",
-    "statut": "vigilance",
-    "sous_categorie": "",
-    "commentaire": "Gaz en bouteille (groupe américain? vérifier). [365]",
-    "sources": [
-     365
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "14": {
-  "groupes": [
-   {
-    "id": "banque-hsbc-fr",
-    "groupe": "HSBC France (CCF)",
-    "marques": [
-     "HSBC France",
-     "CCF"
-    ],
-    "siege": "Royaume-Uni (Londres)",
-    "siege_pays": "GB",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Ex-CCF, filiale du groupe britannique HSBC. [366]",
-    "sources": [
-     366
-    ],
-    "lieux_production": [
-     "France",
-     "Royaume-Uni"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "bourse-etoro",
-    "groupe": "eToro",
-    "marques": [
-     "eToro"
-    ],
-    "siege": "Israël (Tel Aviv)",
-    "siege_pays": "IL",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Plateforme de trading social. [366]",
-    "sources": [
-     366
-    ],
-    "lieux_production": [
-     "Israël",
-     "UK"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "15": {
-  "groupes": [
-   {
-    "id": "croisiere-costa",
-    "groupe": "Costa (Carnival)",
-    "marques": [
-     "Costa",
-     "Cunard"
-    ],
-    "siege": "Royaume-Uni/Italie",
-    "siege_pays": "GB",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Croisières européennes (Carnival). [367]",
-    "sources": [
-     367
-    ],
-    "lieux_production": [
-     "Italie",
-     "Europe"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "croisiere-princess",
-    "groupe": "Princess Cruises",
-    "marques": [
-     "Princess",
-     "Celebrity",
-     "Norwegian Cruise Line"
-    ],
-    "siege": "États-Unis (Santa Clarita)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Croisières premium (Carnival Corp). [367]",
-    "sources": [
-     367
-    ],
-    "lieux_production": [
-     "USA",
-     "Europe"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "velo-winora",
-    "groupe": "Winora (Derby Cycle)",
-    "marques": [
-     "Winora"
-    ],
-    "siege": "Allemagne",
-    "siege_pays": "DE",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "VAE (groupe Derby Cycle). [367]",
-    "sources": [
-     367
-    ],
-    "lieux_production": [
-     "Allemagne",
-     "Taïwan"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "16": {
-  "groupes": [
-   {
-    "id": "hotellerie-barcelo",
-    "groupe": "Barceló Hotels",
-    "marques": [
-     "Barceló"
-    ],
-    "siege": "Espagne (Palma)",
-    "siege_pays": "ES",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Groupe hôtelier espagnol familial. [368]",
-    "sources": [
-     368
-    ],
-    "lieux_production": [
-     "Espagne",
-     "Monde"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "ota-expedia",
-    "groupe": "Expedia (Vrbo, Hotels.com)",
-    "marques": [
-     "Expedia",
-     "Vrbo",
-     "Hotels.com"
-    ],
-    "siege": "États-Unis (Seattle)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "OTA américaine. [368]",
-    "sources": [
-     368
-    ],
-    "lieux_production": [
-     "USA",
-     "Europe"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "palace-raffles",
-    "groupe": "Raffles (Accor)",
-    "marques": [
-     "Raffles",
-     "Peninsula",
-     "Shangri-La",
-     "Rosewood",
-     "One&Only"
-    ],
-    "siege": "Singapour/France",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Palaces asiatiques (Accor pour Raffles). [368]",
-    "sources": [
-     368
-    ],
-    "lieux_production": [
-     "Singapour",
-     "France",
-     "Monde"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "hotellerie-wyndham",
-    "groupe": "Wyndham (Choice)",
-    "marques": [
-     "Wyndham",
-     "Choice Hotels"
-    ],
-    "siege": "États-Unis",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Groupes hôteliers américains. [368]",
-    "sources": [
-     368
-    ],
-    "lieux_production": [
-     "USA",
-     "Monde"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "17": {
-  "groupes": [
-   {
-    "id": "jeux-goliath",
-    "groupe": "Goliath (Time's Up)",
-    "marques": [
-     "Goliath",
-     "Dujardin",
-     "Nathan"
-    ],
-    "siege": "France",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Time's Up!, 1000 Bornes (Dujardin), Nathan. [369]",
-    "sources": [
-     369
-    ],
-    "lieux_production": [
-     "France",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "18": {
-  "groupes": [
-   {
-    "id": "ustensiles-brrabantia",
-    "groupe": "Brabantia",
-    "marques": [
-     "Brabantia",
-     "OXO",
-     "Joseph Joseph",
-     "Russell Hobbs"
-    ],
-    "siege": "Pays-Bas (Breda)",
-    "siege_pays": "NL",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Boîtes de conservation (1960). [370]",
-    "sources": [
-     370
-    ],
-    "lieux_production": [
-     "Pays-Bas",
-     "Chine",
-     "UK",
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "deco-centrakor",
-    "groupe": "Centrakor",
-    "marques": [
-     "Centrakor"
-    ],
-    "siege": "France",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Décoration (groupe Kingfisher? non — indépendant). [370]",
-    "sources": [
-     370
-    ],
-    "lieux_production": [
-     "France",
-     "Chine"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "19": {
-  "groupes": [
-   {
-    "id": "montres-piaget",
-    "groupe": "Piaget (Richemont)",
-    "marques": [
-     "Piaget"
-    ],
-    "siege": "Suisse (Genève)",
-    "siege_pays": "CH",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Montres ultra-plates (Richemont). [371]",
-    "sources": [
-     371
-    ],
-    "lieux_production": [
-     "Suisse"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "bijoux-tiffany",
-    "groupe": "Tiffany & Co. (LVMH)",
-    "marques": [
-     "Tiffany"
-    ],
-    "siege": "États-Unis (New York)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Joaillier américain (LVMH depuis 2021). [371]",
-    "sources": [
-     371
-    ],
-    "lieux_production": [
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "bijoux-bulgari",
-    "groupe": "Bulgari (LVMH)",
-    "marques": [
-     "Bulgari",
-     "Buccellati"
-    ],
-    "siege": "Italie (Rome)",
-    "siege_pays": "IT",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Joaillier romain (LVMH). [371]",
-    "sources": [
-     371
-    ],
-    "lieux_production": [
-     "Italie",
-     "Suisse"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "optique-marcolin",
-    "groupe": "Marcolin",
-    "marques": [
-     "Marcolin",
-     "Persol (EL)",
-     "Maui Jim"
-    ],
-    "siege": "Italie (Longarone)",
-    "siege_pays": "IT",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Lunettes italiennes (Tom Ford, Dolce). [371]",
-    "sources": [
-     371
-    ],
-    "lieux_production": [
-     "Italie",
-     "Chine",
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "20": {
-  "groupes": [
-   {
-    "id": "social-tiktok",
-    "groupe": "TikTok (ByteDance)",
-    "marques": [
-     "TikTok"
-    ],
-    "siege": "Chine (Pékin)",
-    "siege_pays": "CN",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Short vidéos (ByteDance). [320]",
-    "sources": [
-     320
-    ],
-    "lieux_production": [
-     "Chine",
-     "USA",
-     "Singapour"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "social-x",
-    "groupe": "X (Twitter)",
-    "marques": [
-     "X"
-    ],
-    "siege": "États-Unis",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Microblogging (Elon Musk). [320]",
-    "sources": [
-     320
-    ],
-    "lieux_production": [
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "social-snapchat",
-    "groupe": "Snapchat (Snap Inc.)",
-    "marques": [
-     "Snapchat"
-    ],
-    "siege": "États-Unis (Santa Monica)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Messages éphémères, AR. [320]",
-    "sources": [
-     320
-    ],
-    "lieux_production": [
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "social-meta",
-    "groupe": "Meta (Facebook, Instagram, WhatsApp)",
-    "marques": [
-     "Meta",
-     "Facebook",
-     "Instagram"
-    ],
-    "siege": "États-Unis (Menlo Park)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Facebook, Instagram, WhatsApp, Threads. [320]",
-    "sources": [
-     320
-    ],
-    "lieux_production": [
-     "USA",
-     "Irlande"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "social-pinterest",
-    "groupe": "Pinterest",
-    "marques": [
-     "Pinterest"
-    ],
-    "siege": "États-Unis (San Francisco)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Inspiration visuelle. [320]",
-    "sources": [
-     320
-    ],
-    "lieux_production": [
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "social-reddit",
-    "groupe": "Reddit",
-    "marques": [
-     "Reddit"
-    ],
-    "siege": "États-Unis (San Francisco)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Forums thématiques. [320]",
-    "sources": [
-     320
-    ],
-    "lieux_production": [
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "social-discord",
-    "groupe": "Discord",
-    "marques": [
-     "Discord"
-    ],
-    "siege": "États-Unis (San Francisco)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Chat communautés gaming. [320]",
-    "sources": [
-     320
-    ],
-    "lieux_production": [
-     "USA"
-    ],
-    "certifications": [],
-    "produits": []
-   }
-  ]
- },
- "21": {
-  "groupes": [
-   {
-    "id": "resto-mcdonalds",
-    "groupe": "McDonald's",
-    "marques": [
-     "McDonald's"
-    ],
-    "siege": "États-Unis (Chicago)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "N°1 mondial du burger (Big Mac). [320]",
-    "sources": [
-     320
-    ],
-    "lieux_production": [
-     "USA",
-     "Monde"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "resto-kfc",
-    "groupe": "KFC (Yum!)",
-    "marques": [
-     "KFC"
-    ],
-    "siege": "États-Unis (Louisville)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Poulet frit (Yum! Brands). [320]",
-    "sources": [
-     320
-    ],
-    "lieux_production": [
-     "USA",
-     "Monde"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "resto-quick",
-    "groupe": "Quick (Groupe Bertrand)",
-    "marques": [
-     "Quick"
-    ],
-    "siege": "France (Paris)",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Chaîne française (1980, groupe Bertrand). [320]",
-    "sources": [
-     320
-    ],
-    "lieux_production": [
-     "France",
-     "Belgique",
-     "Suisse"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "resto-flunch",
-    "groupe": "Flunch (Auchan)",
-    "marques": [
-     "Flunch"
-    ],
-    "siege": "France",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Cafétéria du groupe Auchan/Mulliez. [320]",
-    "sources": [
-     320
-    ],
-    "lieux_production": [
-     "France",
-     "Italie",
-     "Espagne"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "resto-hippopotamus",
-    "groupe": "Hippopotamus (Groupe Flo)",
-    "marques": [
-     "Hippopotamus",
-     "Léon"
-    ],
-    "siege": "France",
-    "siege_pays": "FR",
-    "statut": "rang1",
-    "sous_categorie": "",
-    "commentaire": "Enseignes du Groupe Flo. [320]",
-    "sources": [
-     320
-    ],
-    "lieux_production": [
-     "France",
-     "Belgique"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "resto-buffalogrill",
-    "groupe": "Buffalo Grill",
-    "marques": [
-     "Buffalo Grill",
-     "La Pataterie"
-    ],
-    "siege": "France",
-    "siege_pays": "FR",
-    "statut": "vigilance",
-    "sous_categorie": "",
-    "commentaire": "Grill (actionnariat étranger). [320]",
-    "sources": [
-     320
-    ],
-    "lieux_production": [
-     "France"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "resto-chipotle",
-    "groupe": "Chipotle",
-    "marques": [
-     "Chipotle"
-    ],
-    "siege": "États-Unis (Denver)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Mexicain frais. [320]",
-    "sources": [
-     320
-    ],
-    "lieux_production": [
-     "USA",
-     "Europe"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "resto-subway",
-    "groupe": "Subway",
-    "marques": [
-     "Subway"
-    ],
-    "siege": "États-Unis (Milford)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Sandwiches sur mesure. [320]",
-    "sources": [
-     320
-    ],
-    "lieux_production": [
-     "USA",
-     "Monde"
-    ],
-    "certifications": [],
-    "produits": []
-   },
-   {
-    "id": "pizza-dominos",
-    "groupe": "Domino's Pizza",
-    "marques": [
-     "Domino's",
-     "Pizza Hut"
-    ],
-    "siege": "États-Unis (Ann Arbor)",
-    "siege_pays": "US",
-    "statut": "hors_zones",
-    "sous_categorie": "",
-    "commentaire": "Livraison de pizza (Yum! pour Pizza Hut). [320]",
-    "sources": [
-     320
-    ],
-    "lieux_production": [
-     "USA",
-     "Monde"
     ],
     "certifications": [],
     "produits": []

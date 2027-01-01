@@ -680,6 +680,1206 @@
    "quarantaine": true,
    "raison": "validation-officielle-ou-humaine-requise",
    "dateQuarantaine": "2026-12-21"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-nissan",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-mazda",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-suzuki",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-subaru",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-porsche",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-ferrari",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-lamborghini",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-maserati",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-alfa-romeo",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-nio",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-xpeng",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-geely",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-mitsubishi",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-rivian",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-lucid",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-gwm",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-chery",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-fiat",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-cupra",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-skoda",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-seat",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-audi",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "auto-alpine",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "auto-dacia",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "auto-zeekr",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "auto-neta",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-ford",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-gm",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "automobile-byd",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "motos-et-scooters-piaggio-group",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "motos-et-scooters-bmw-motorrad",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "motos-et-scooters-ducati",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "motos-et-scooters-peugeot-motocycles",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "motos-et-scooters-mv-agusta",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "motos-et-scooters-energica",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "motos-et-scooters-royal-enfield",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "motos-et-scooters-yamaha",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "motos-et-scooters-kawasaki",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "motos-et-scooters-suzuki",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "produits",
+   "gid": "motos-et-scooters-kymco",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Produit réel avec source officielle ou Open Food Facts requis"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-et-scooters-benelli",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-et-scooters-qianjiang-qjmotor-keeway",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-et-scooters-moto-morini",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-et-scooters-swm",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-et-scooters-segway-ninebot",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-et-scooters-niu",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-et-scooters-yadea",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-scorpa",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-beta",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-rieju",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-cake",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-zero",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-cfmoto",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-bajaj",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-indian",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-bultaco",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-montesa",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-gasgas",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-derbi",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-tvs",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "motos-hero",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "pneumatiques-nokian-tyres",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "pneumatiques-pirelli",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "pneumatiques-yokohama",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "pneumatiques-toyo-tires",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "pneumatiques-hankook",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "pneumatiques-nexen-tire",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "pneumatiques-falken",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "pneumatiques-giti",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "pneumatiques-vredestein",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "pneumatiques-apollo",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "pneumatiques-mrf",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "pneumatiques-ceat",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "pneus-dunlop",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "pneus-matador",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "pneus-uniroyal",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "pneus-kormoran",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "pneus-general-tire",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "pneus-bfg",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "fiche",
+   "gid": "pneus-debica",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Domaine officiel et histoire sourcée à valider"
+  },
+  {
+   "type": "source",
+   "gid": "voyage-et-plein-air-longchamp",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "voyage-et-plein-air-victorinox",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "voyage-et-plein-air-vaude",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "voyage-et-plein-air-petzl",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "voyage-et-plein-air-decathlon",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "voyage-et-plein-air-meindl",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "voyage-et-plein-air-scarpa",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "voyage-et-plein-air-la-sportiva",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "voyage-et-plein-air-asics",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "voyage-et-plein-air-deckers",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "voyage-et-plein-air-trangia",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "voyage-et-plein-air-newell-brands",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "voyage-et-plein-air-foxconn",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "voyage-et-plein-air-gopro",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "voyage-et-plein-air-anker-innovations",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "voyage-et-plein-air-dji",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "voyage-et-plein-air-arashi-vision",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "distribution-et-paiement-les-mousquetaires",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "distribution-et-paiement-cooperative-u",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "distribution-et-paiement-auchan",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "distribution-et-paiement-schwarz-gruppe",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "distribution-et-paiement-aldi",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "distribution-et-paiement-boulanger",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "distribution-et-paiement-adeo",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "distribution-et-paiement-ikea",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "distribution-et-paiement-zalando",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "distribution-et-paiement-vinted",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "distribution-et-paiement-back-market",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "distribution-et-paiement-amazon",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "distribution-et-paiement-cartes-bancaires-cb",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "distribution-et-paiement-sarenza",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "distribution-paiement-action",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "telecoms-numerique-et-energie-bouygues-telecom",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "telecoms-numerique-et-energie-iliad",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "telecoms-numerique-et-energie-scaleway-groupe-iliad",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "telecoms-numerique-et-energie-spotify",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "telecoms-numerique-et-energie-deezer",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "telecoms-numerique-et-energie-edf",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "telecoms-numerique-et-energie-engie",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
+  },
+  {
+   "type": "source",
+   "gid": "banque-assurance-et-epargne-societe-generale",
+   "fait": false,
+   "quarantaine": true,
+   "validation": {
+    "statut": "requis"
+   },
+   "raison": "Source officielle ou page Wikipedia existante à valider"
   }
  ]
 }
